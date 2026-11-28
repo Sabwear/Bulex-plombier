@@ -1,3 +1,4 @@
+import { customerReviews, type CustomerReview } from './reviews';
 import { serviceSlugs, solutionSlugs, type BulexLocale } from './routes';
 export const copy = {
  en: {
@@ -48,4 +49,4 @@ export function getServices(locale:BulexLocale) {return (locale==='nl'?servicesN
 export function getSolutions(locale:BulexLocale) {return (locale==='nl' ? [
  ['Gasketels','Verwarming en warm water, afgestemd op uw woning.','We bespreken welk Bulex-toestel bij uw bestaande installatie en uw warmwaterbehoefte past.'],['Warmtepompen','Een toekomstgerichte oplossing voor uw comfort.','Een warmtepomp vraagt een goede afstemming op uw woning, isolatie en afgiftesysteem. We helpen u de mogelijkheden te beoordelen.'],['Boilers','Comfortabel warm water, elke dag.','We bekijken uw warmwaterverbruik en de beschikbare ruimte om een passende boiler te bespreken.']
  ]:[['Gas boilers','Efficient heating and hot water for your home.','We discuss which Bulex appliance suits your existing installation and hot-water needs.'],['Heat pumps','A forward-looking solution for your comfort.','A heat pump needs to suit your property, insulation and heating system. We help you assess the options.'],['Water heaters','Comfortable hot water, every day.','We consider your hot-water usage and the available space to discuss a suitable water heater.']]).map((s,i)=>({slug:solutionSlugs[i][locale==='nl'?0:1],title:s[0],short:s[1],body:[s[2]],index:i,image:['boiler','heat-pump','water-heater'][i]}));}
-export const reviews: {name:string; text:Record<BulexLocale,string>; rating:number; sourceUrl:string; verified:boolean}[] = [];
+export const reviews: CustomerReview[] = [...customerReviews];

@@ -7,6 +7,7 @@ export async function GET(){
  return new Response(`# Bulex Plombier
 
 > Authorized Bulex partner for heating and plumbing services in Belgium.
+> Address: Chaussée de Charleroi 112, 5000 Namur, Belgium (https://maps.app.goo.gl/yxASuzZAjbo9xV3u7)
 
 Dutch pages use unprefixed URLs. English pages use /en. Contact the team to confirm availability; an enquiry does not confirm an appointment.
 
@@ -15,6 +16,7 @@ Dutch pages use unprefixed URLs. English pages use /en. Contact the team to conf
 - [Home](${origin}/): Heating and plumbing services.
 - [Diensten](${origin}/diensten): Repair, maintenance and installation.
 - [Werkgebied](${origin}/loodgieter): Published service areas.
+- [Klantervaringen](${origin}/klantervaringen): Published customer reviews.
 - [Blog en advies](${origin}/blog): Practical heating and hot-water guidance.
 - [Contact](${origin}/contact): Service enquiries.
 
@@ -23,6 +25,7 @@ Dutch pages use unprefixed URLs. English pages use /en. Contact the team to conf
 - [Home](${origin}/en): Heating and plumbing services.
 - [Services](${origin}/en/services): Repair, maintenance and installation.
 - [Service areas](${origin}/en/service-areas): Published service areas.
+- [Customer reviews](${origin}/en/reviews): Published customer reviews.
 - [Advice](${origin}/en/advice): Practical heating and hot-water guidance.
 - [Contact](${origin}/en/contact): Service enquiries.
 

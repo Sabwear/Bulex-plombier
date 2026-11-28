@@ -136,18 +136,42 @@ test('Legacy conversion events are blocked without valid marketing consent',()=>
   stored=null;trackFormSubmitConversion();assert.equal(calls.length,1);
  }finally{global.window=originalWindow;global.localStorage=originalStorage}
 });
-test('Reviews require a source and display an honest empty state',()=>{
- const React=require('react'),{renderToStaticMarkup}=require('react-dom/server'),Testimonials=require('../components/bulex/Testimonials.tsx').default;
+test('Published customer reviews render cleanly without leaking reviewer emails, while empty state stays honest',()=>{
+ const React=require('react'),{renderToStaticMarkup}=require('react-dom/server');
+ const Testimonials=require('../components/bulex/Testimonials.tsx').default;
+ const ReviewsHub=require('../components/bulex/ReviewsHub.tsx').default;
  const {reviews}=require('../config/bulex/content.ts');
- const sample=renderToStaticMarkup(React.createElement(Testimonials,{locale:'en'}));
- assert.equal((sample.match(/class="bx-testimonial-card"/g)||[]).length,0);
- assert.doesNotMatch(sample,/google-avis\.png|Verified customer|Thomas V\./);assert.match(sample,/No customer reviews/);
- reviews.push({name:'Test review fixture',text:{en:'A sourced review fixture',nl:'Een beoordelingsfixture'},rating:4,sourceUrl:'https://example.test/review',verified:false});
- try{const real=renderToStaticMarkup(React.createElement(Testimonials,{locale:'en',googleReviewUrl:'https://g.page/r/test/review'}));
- assert.equal((real.match(/class="bx-testimonial-card"/g)||[]).length,1);
- assert.doesNotMatch(real,/Thomas V\.|Sample homeowner/);
- assert.match(real,/https:\/\/g.page\/r\/test\/review/);
- }finally{reviews.pop()}
+ const {getReviewSummary,getReviewsForItem}=require('../config/bulex/reviews.ts');
+ assert.equal(reviews.length,30);
+ const summary=getReviewSummary(reviews);
+ assert.equal(summary.count,30);
+ assert.equal(summary.average,4.6);
+ for(const r of reviews){assert.doesNotMatch(r.name,/@/);assert.ok(r.subject&&r.body&&r.date);}
+ const empty=renderToStaticMarkup(React.createElement(Testimonials,{locale:'en',items:[]}));
+ assert.equal((empty.match(/class="bx-testimonial-card"/g)||[]).length,0);
+ assert.doesNotMatch(empty,/google-avis\.png|Verified customer|Thomas V\./);assert.match(empty,/No customer reviews/);
+ const populated=renderToStaticMarkup(React.createElement(Testimonials,{locale:'en',googleReviewUrl:'https://g.page/r/test/review'}));
+ assert.equal((populated.match(/class="bx-testimonial-card"/g)||[]).length,30);
+ assert.doesNotMatch(populated,/Thomas V\.|Sample homeowner|@hotmail|@gmail|@icloud|@outlook|@yahoo|@proton|@btinternet/i);
+ assert.match(populated,/4\.6 \/ 5/);
+ assert.match(populated,/https:\/\/g.page\/r\/test\/review/);
+ const hubNl=renderToStaticMarkup(React.createElement(ReviewsHub,{locale:'nl'}));
+ assert.equal((hubNl.match(/class="bx-review-card-full"/g)||[]).length,30);
+ assert.match(hubNl,/Gebaseerd op 30 klantbeoordelingen/);
+ assert.equal(getReviewsForItem('services','bulex-herstelling-belgie').length,5);
+ assert.equal(getReviewsForItem('solutions','warmtepompen').length,5);
+});
+test('Published business address and Google Maps link appear across footer, contact, legal and JSON-LD',async()=>{
+ const {renderToStaticMarkup}=require('react-dom/server');
+ const Page=require('../app/bulex/[locale]/[[...path]]/page.tsx').default;
+ const {BULEX_MAPS_URL}=require('../config/bulex/address.ts');
+ for(const locale of ['nl','en']){
+  for(const key of ['home','contact','legal','reviews']){
+   const html=renderToStaticMarkup(await Page({params:Promise.resolve({locale,path:parsePublicPath(href(locale,key)).segments})}));
+   assert.ok(html.includes('Chaussée de Charleroi 112, 5000 Namur'),`${locale}/${key} address`);
+   assert.ok(html.includes(BULEX_MAPS_URL),`${locale}/${key} maps url`);
+  }
+ }
 });
 
 test('SMTP configuration uses the sending mailbox and ignores retired forwarding overrides',()=>{
