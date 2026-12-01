@@ -1,6 +1,7 @@
 import EmailLink from '@/components/bulex/EmailLink';
 import {BULEX_GEO,BULEX_MAPS_URL,BULEX_POSTAL_ADDRESS,getBusinessAddress} from '@/config/bulex/address';
 import ReviewsHub,{ItemReviewsSection} from '@/components/bulex/ReviewsHub';
+import { googleBusinessProfileUrl } from '@/config/bulex/google-business';
 import {customerReviews,getReviewsForItem,getReviewSummary} from '@/config/bulex/reviews';
 import {isIndexableArea} from '@/config/bulex/indexability';
 import {getPublicPhoneE164Digits} from '@/config/public-phone';
@@ -48,7 +49,7 @@ export default async function Page({params}:Props){const bulexOrigin=await getBu
  const overallSummary = getReviewSummary(customerReviews);
  const schemaReviews = (list:typeof customerReviews)=>list.map(rv=>({'@type':'Review',author:{'@type':'Person',name:rv.name},datePublished:rv.date,name:rv.subject,reviewBody:rv.body,inLanguage:rv.lang,reviewRating:{'@type':'Rating',ratingValue:rv.rating,bestRating:5,worstRating:1}}));
  const jsonLd = {'@context':'https://schema.org','@graph':[
-   {'@type':['Organization','HomeAndConstructionBusiness'],'@id':businessId,name:process.env.BULEX_COMPANY_NAME?.trim()||'Bulex Plombier',url:bulexOrigin,logo:bulexOrigin+'/bulex/logo.png',image:bulexOrigin+'/bulex/hero.webp',address:{'@type':'PostalAddress',...BULEX_POSTAL_ADDRESS},geo:{'@type':'GeoCoordinates',...BULEX_GEO},hasMap:BULEX_MAPS_URL,...(phone?{telephone:'+'+phone}:{}),...(process.env.NEXT_PUBLIC_SUPPORT_EMAIL?{email:process.env.NEXT_PUBLIC_SUPPORT_EMAIL}:{}),...(key==='reviews'&&overallSummary.count?{aggregateRating:{'@type':'AggregateRating',ratingValue:overallSummary.average,reviewCount:overallSummary.count,bestRating:5,worstRating:1},review:schemaReviews(customerReviews)}:{})},
+   {'@type':['Organization','HomeAndConstructionBusiness'],'@id':businessId,name:process.env.BULEX_COMPANY_NAME?.trim()||'Bulex Plombier',url:bulexOrigin,logo:bulexOrigin+'/bulex/logo.png',image:bulexOrigin+'/bulex/hero.webp',address:{'@type':'PostalAddress',...BULEX_POSTAL_ADDRESS},geo:{'@type':'GeoCoordinates',...BULEX_GEO},hasMap:BULEX_MAPS_URL,sameAs:[googleBusinessProfileUrl],...(phone?{telephone:'+'+phone}:{}),...(process.env.NEXT_PUBLIC_SUPPORT_EMAIL?{email:process.env.NEXT_PUBLIC_SUPPORT_EMAIL}:{}),...(key==='reviews'&&overallSummary.count?{aggregateRating:{'@type':'AggregateRating',ratingValue:overallSummary.average,reviewCount:overallSummary.count,bestRating:5,worstRating:1},review:schemaReviews(customerReviews)}:{})},
    {'@type':'WebSite','@id':`${bulexOrigin}/#website`,name:'Bulex Plombier',url:bulexOrigin,inLanguage:language,publisher:{'@id':businessId}},
    ...(key!=='home'?[{'@type':'BreadcrumbList',itemListElement:[
      {'@type':'ListItem',position:1,name:'Home',item:bulexOrigin+href(locale,'home')},

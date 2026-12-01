@@ -1,7 +1,9 @@
 'use client';
 import { useMemo, useState } from 'react';
 import Link from 'next/link';
-import { Star, ExternalLink } from 'lucide-react';
+import { Star } from 'lucide-react';
+import GoogleReviewActions from './GoogleReviewActions';
+import { getSourcedReviewRatings } from '@/config/bulex/google-business';
 import {
   customerReviews,
   formatReviewDate,
@@ -43,10 +45,13 @@ export default function ReviewsHub({
     [items, category]
   );
 
+  const sourcedRatings = getSourcedReviewRatings(items);
+
   if (!items.length) {
     return (
       <div className="bx-reviews-hub">
         <p>{nl ? 'Er zijn nog geen klantbeoordelingen op deze website gepubliceerd.' : 'No customer reviews have been published on this website yet.'}</p>
+        <GoogleReviewActions locale={locale} ratings={sourcedRatings} reviewUrl={googleReviewUrl} />
       </div>
     );
   }
@@ -80,15 +85,13 @@ export default function ReviewsHub({
             );
           })}
         </div>
-        {googleReviewUrl && /^https:\/\//.test(googleReviewUrl) && (
-          <div className="bx-reviews-cta-col">
-            <a className="bx-google-review" href={googleReviewUrl} target="_blank" rel="noopener noreferrer">
-              {nl ? 'Schrijf een Google-review' : 'Leave a Google review'}
-              <ExternalLink size={14} />
-            </a>
-          </div>
-        )}
       </div>
+      <GoogleReviewActions
+        locale={locale}
+        ratings={sourcedRatings}
+        reviewUrl={googleReviewUrl}
+        displayedCount={summary.count}
+      />
 
       <div className="bx-blog-toolbar">
         <div className="bx-blog-filters" role="group" aria-label={nl ? 'Filter op categorie' : 'Filter by category'}>

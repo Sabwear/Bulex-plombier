@@ -1,7 +1,9 @@
 'use client';
 import { useCallback, useEffect, useRef, useState, type PointerEvent } from 'react';
 import Link from 'next/link';
-import { Star, ExternalLink, ChevronRight } from 'lucide-react';
+import { Star, ChevronRight } from 'lucide-react';
+import GoogleReviewActions from './GoogleReviewActions';
+import { getSourcedReviewRatings } from '@/config/bulex/google-business';
 import { reviews } from '@/config/bulex/content';
 import {
   formatReviewDate,
@@ -33,7 +35,7 @@ export default function Testimonials({
   const entries = (items ?? reviews).filter(
     r => Boolean(r.text?.[locale] || r.body) && (!r.sourceUrl || /^https:\/\//.test(r.sourceUrl))
   );
-  const validGoogleUrl = googleReviewUrl && /^https:\/\//.test(googleReviewUrl) ? googleReviewUrl : undefined;
+  const sourcedRatings = getSourcedReviewRatings(entries);
   const summary = getReviewSummary(entries);
   const track = useRef<HTMLDivElement>(null),
     stops = useRef<number[]>([0]),
@@ -141,12 +143,7 @@ export default function Testimonials({
               ? 'Er zijn nog geen klantbeoordelingen op deze website gepubliceerd.'
               : 'No customer reviews have been published on this website yet.'}
           </p>
-          {validGoogleUrl && (
-            <a className="bx-google-review" href={validGoogleUrl} target="_blank" rel="noopener noreferrer">
-              {nl ? 'Deel uw ervaring op Google' : 'Share your experience on Google'}
-              <ExternalLink size={14} />
-            </a>
-          )}
+          <GoogleReviewActions locale={locale} ratings={sourcedRatings} reviewUrl={googleReviewUrl} />
         </div>
       </section>
     );
@@ -173,12 +170,6 @@ export default function Testimonials({
               {nl ? `Alle ${summary.count} ervaringen` : `All ${summary.count} reviews`}
               <ChevronRight size={14} />
             </Link>
-            {validGoogleUrl && (
-              <a className="bx-google-review" href={validGoogleUrl} target="_blank" rel="noopener noreferrer">
-                {nl ? 'Schrijf een Google-review' : 'Leave a Google review'}
-                <ExternalLink size={14} />
-              </a>
-            )}
           </div>
         </div>
         <div
@@ -301,6 +292,12 @@ export default function Testimonials({
             ))}
           </div>
         </div>
+        <GoogleReviewActions
+          locale={locale}
+          ratings={sourcedRatings}
+          reviewUrl={googleReviewUrl}
+          displayedCount={summary.count}
+        />
       </div>
     </section>
   );

@@ -32,6 +32,8 @@ Mail defaults to port 587 (STARTTLS). Use `SMTP_PORT=465` for implicit TLS. The 
 
 Public social and Google review links use a single `NEXT_PUBLIC_*` naming scheme, listed in the example. `BULEX_GOOGLE_SITE_VERIFICATION` is an optional Search Console token. Analytics and Google Ads configuration fields are retained in the example. These environment fields do not activate tags on their own. The shared layout now installs Google Ads AW-11417443258 only after advertising consent; Google Analytics remains uninstalled.
 
+The homepage and reviews page link to the official Bulex Loodgieter Google Maps listing and its write-a-review form. `NEXT_PUBLIC_GOOGLE_REVIEW_URL` can override the write link. The Google review bar reports the number of reviews shown on the site. It shows an average only when reviews displayed on the site have HTTPS source links. The Google Maps link opens the live Google listing.
+
 ### Deploy
 
 1. Configure the variables before running `npm run build`; `NEXT_PUBLIC_*` values are included at build time, so rebuild when they change.

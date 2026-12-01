@@ -150,8 +150,18 @@ test('Published customer reviews render cleanly without leaking reviewer emails,
  const empty=renderToStaticMarkup(React.createElement(Testimonials,{locale:'en',items:[]}));
  assert.equal((empty.match(/class="bx-testimonial-card"/g)||[]).length,0);
  assert.doesNotMatch(empty,/google-avis\.png|Verified customer|Thomas V\./);assert.match(empty,/No customer reviews/);
+ assert.match(empty,/https:\/\/g\.page\/r\/CQfulwtj3e7uEBI\/review/);
+ assert.match(empty,/maps\?cid=17216941842949991943/);
+ assert.match(empty,/\/bulex\/google-g\.png/);
+ assert.doesNotMatch(empty,/bx-google-review-rating/);
  const populated=renderToStaticMarkup(React.createElement(Testimonials,{locale:'en',googleReviewUrl:'https://g.page/r/test/review'}));
  assert.equal((populated.match(/class="bx-testimonial-card"/g)||[]).length,30);
+ assert.ok(populated.indexOf('bx-review-dots') < populated.indexOf('bx-google-review-bar'));
+ assert.match(populated,/30 reviews shown on this site/);
+ assert.doesNotMatch(populated,/bx-google-review-rating/);
+ const sourced=renderToStaticMarkup(React.createElement(Testimonials,{locale:'en',items:[{...reviews[0],rating:4,sourceUrl:'https://example.test/review'}]}));
+ assert.match(sourced,/4\.0\/5/);
+ assert.match(sourced,/Based on 1 review shown on this site/);
  assert.doesNotMatch(populated,/Thomas V\.|Sample homeowner|@hotmail|@gmail|@icloud|@outlook|@yahoo|@proton|@btinternet/i);
  assert.match(populated,/4\.6 \/ 5/);
  assert.match(populated,/https:\/\/g.page\/r\/test\/review/);
