@@ -208,19 +208,19 @@ export default function BelgiumAuthority({ locale }: { locale: BulexLocale }) {
           <p>{t.intro}</p>
         </div>
 
-        <div className="bx-process-grid" style={{ marginBottom: 40 }}>
+        <div className="bx-authority-grid">
           {t.cards.map((card, i) => {
             const Icon = icons[i];
             return (
-              <article key={card.title}>
-                <Icon size={28} strokeWidth={1.7} aria-hidden="true" style={{ marginBottom: 10 }} />
+              <article key={card.title} className="bx-authority-card">
+                <span className="bx-authority-icon" aria-hidden="true">
+                  <Icon size={24} strokeWidth={1.8} />
+                </span>
                 <h3>{card.title}</h3>
                 <p>{card.body}</p>
-                <ul style={{ marginTop: 12, paddingLeft: 18 }}>
+                <ul className="bx-authority-points">
                   {card.points.map((pt) => (
-                    <li key={pt} style={{ marginBottom: 6 }}>
-                      {pt}
-                    </li>
+                    <li key={pt}>{pt}</li>
                   ))}
                 </ul>
               </article>
@@ -228,28 +228,32 @@ export default function BelgiumAuthority({ locale }: { locale: BulexLocale }) {
           })}
         </div>
 
-        <div className="bx-prose" style={{ maxWidth: '100%' }}>
-          <h3 style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-            <AlertTriangle size={20} aria-hidden="true" />
-            {t.faultTitle}
-          </h3>
-          <p>{t.faultIntro}</p>
-          <dl className="bx-fault-list">
+        <div className="bx-authority-faults">
+          <div className="bx-authority-faults-head">
+            <h3>
+              <AlertTriangle size={20} aria-hidden="true" />
+              <span>{t.faultTitle}</span>
+            </h3>
+            <p>{t.faultIntro}</p>
+          </div>
+          <dl className="bx-authority-fault-list">
             {t.faults.map((f) => (
-              <div key={f.code}>
-                <dt>
-                  {f.code} — {f.meaning}
+              <div key={f.code} className="bx-authority-fault-row">
+                <dt className="bx-authority-fault-term">
+                  <span className="bx-fault-badge">{f.code}</span>
+                  <span className="bx-fault-meaning">{f.meaning}</span>
                 </dt>
-                <dd>{f.check}</dd>
+                <dd className="bx-authority-fault-desc">{f.check}</dd>
               </div>
             ))}
           </dl>
-          <p style={{ marginTop: 16 }}>
-            <Link href={href(locale, 'blog', t.faultSlug)} style={{ display: 'inline-flex', alignItems: 'center', gap: 6, fontWeight: 600 }}>
-              {t.faultLink} <ArrowRight size={16} />
+          <div className="bx-authority-faults-foot">
+            <Link href={href(locale, 'blog', t.faultSlug)} className="bx-authority-fault-link">
+              <span>{t.faultLink}</span>
+              <ArrowRight size={16} aria-hidden="true" />
             </Link>
-          </p>
-          <p style={{ fontSize: '0.9rem', opacity: 0.8, marginTop: 10 }}>{t.priceNote}</p>
+            <p className="bx-authority-note">{t.priceNote}</p>
+          </div>
         </div>
       </div>
     </section>
