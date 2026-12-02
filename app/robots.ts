@@ -10,11 +10,11 @@ export default async function robots(): Promise<MetadataRoute.Robots> {
     rules: {
       userAgent: "*",
       ...(bulexIndexable
-        ? { allow: "/", disallow: ["/bulex/nl", "/bulex/en", "/api/"] }
+        ? { allow: "/", disallow: ["/bulex/nl", "/bulex/en", "/bulex/fr", "/api/"] }
         : { disallow: "/" }),
     },
     ...(bulexIndexable
-      ? { host: bulexOrigin, sitemap: `${bulexOrigin}/sitemap.xml` }
+      ? { sitemap: `${bulexOrigin}/sitemap.xml` }
       : {}),
   };
 }

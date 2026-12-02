@@ -1,52 +1,276 @@
-import { customerReviews, type CustomerReview } from './reviews';
 import { serviceSlugs, solutionSlugs, type BulexLocale } from './routes';
+
 export const copy = {
- en: {
- partner:'Authorized Bulex Partner', belgium:'Belgium', nav:['Home','Our services','Bulex solutions','Service areas','About us','Contact'], book:'Book a technician', call:'Call us now', menu:'Menu', close:'Close menu', skip:'Skip to content',
- heroTitle:"Relax, it’s Bulex.",heroSub:'Your expert for heating and plumbing services',heroText:'Installation, maintenance and repair of Bulex boilers, heat pumps and water heaters. Personal advice for a comfortable home.',
- trust:['Authorized partner','Heating & plumbing','Personal advice'], help:'How can we help you?',helpText:'Complete heating and plumbing services for your home, specialized in Bulex systems.',
- partnerTitle:'Your authorized Bulex partner',partnerText:'Comfort starts with a team you can talk to. As an authorized Bulex partner, we help you choose, maintain and look after the heating solution that suits your home.',credentials:['Official partner','Careful diagnosis','Advice for your home'],
- solutionsTitle:'Bulex heating solutions for your home',solutionsText:'Comfortable, efficient solutions for heating, hot water and more.', discover:'Discover',why:'Why choose us?', advantages:['Specialized in Bulex heating systems','Clear communication, from the first call','Heating and plumbing in one place','Personal advice for your home','Appointments planned with you'],
- areasTitle:'Our service areas',areasText:'Find your town and contact our team to confirm availability for your address.',areasButton:'View our service areas',
- ctaTitle:'Need a Bulex technician?',ctaText:'Book an intervention or contact our team for personal advice.',footerText:'Your authorized Bulex partner for heating and plumbing in Belgium.',rights:'All rights reserved.',
- about:'About us',advice:'Advice & guidance',faq:'Frequently asked questions',privacy:'Privacy policy',terms:'Terms of use',cookies:'Cookie policy',legal:'Legal information',more:'Learn more',back:'Back to home',
- process:'From your first call to a comfortable home',steps:[['Tell us what you need','Describe the issue, your equipment and your address.'],['We discuss the next step','Our team confirms availability and the right approach for your home.'],['Your intervention','We explain the planned work and arrange the appointment with you.']],
- contactTitle:'Let’s take care of your home.',contactText:'A repair, an installation or a question? Tell us how we can help. Our team will contact you to discuss your request.',contactInfo:'Talk to our team',availability:'Appointments and emergency visits are subject to availability. A request is not a confirmed booking.',formTitle:'Tell us what you need',
- faqItems:[['How do I book a technician?','Send the enquiry form with your contact details, address and a description of the work. Our team will contact you to confirm the appointment.'],['Can you help me choose a new heating system?','Yes. We discuss your home, hot-water needs and existing installation before recommending a suitable solution.'],['Do you cover my town?','View our service areas and provide your postcode when contacting us. We confirm availability for your address before scheduling.'],['What should I include in my request?','The appliance model, a description of the issue, any displayed error code and a photograph can help us prepare. Never dismantle the appliance yourself.']],
- },
- nl: {
- partner:'Erkend Bulex-partner',belgium:'België',nav:['Home','Onze diensten','Bulex-oplossingen','Werkgebied','Over ons','Contact'],book:'Boek een technieker',call:'Bel ons nu',menu:'Menu',close:'Menu sluiten',skip:'Naar de inhoud',
- heroTitle:'Relax, het is Bulex.',heroSub:'Uw expert in verwarming en loodgieterij',heroText:'Installatie, onderhoud en herstelling van Bulex-ketels, warmtepompen en boilers. Persoonlijk advies voor een comfortabel thuis.',trust:['Erkend partner','Verwarming & sanitair','Persoonlijk advies'],
- help:'Hoe kunnen we u helpen?',helpText:'Verwarming en loodgieterij voor uw woning, gespecialiseerd in Bulex-systemen.',partnerTitle:'Uw erkende Bulex-partner',partnerText:'Comfort begint met een team dat naar u luistert. Als erkend Bulex-partner helpen we u bij de keuze, het onderhoud en de zorg voor een verwarmingsoplossing die bij uw woning past.',credentials:['Erkend partner','Zorgvuldige diagnose','Advies op maat'],
- solutionsTitle:'Bulex-verwarming voor uw woning',solutionsText:'Comfortabele, efficiënte oplossingen voor verwarming, warm water en meer.',discover:'Ontdek',why:'Waarom voor ons kiezen?',advantages:['Gespecialiseerd in Bulex-verwarming','Duidelijke communicatie vanaf het eerste contact','Verwarming en sanitair onder één dak','Persoonlijk advies voor uw woning','Afspraken in overleg met u'],areasTitle:'Ons werkgebied',areasText:'Zoek uw gemeente en neem contact op om de beschikbaarheid voor uw adres te bevestigen.',areasButton:'Bekijk ons werkgebied',
- ctaTitle:'Een Bulex-technieker nodig?',ctaText:'Vraag een interventie aan of neem contact op voor persoonlijk advies.',footerText:'Uw erkende Bulex-partner voor verwarming en loodgieterij in België.',rights:'Alle rechten voorbehouden.',about:'Over ons',advice:'Advies & tips',faq:'Veelgestelde vragen',privacy:'Privacybeleid',terms:'Gebruiksvoorwaarden',cookies:'Cookiebeleid',legal:'Juridische informatie',more:'Meer informatie',back:'Terug naar home',
- process:'Van uw eerste contact tot een comfortabel thuis',steps:[['Vertel ons wat u nodig heeft','Beschrijf het probleem, uw toestel en uw adres.'],['Samen bepalen we de volgende stap','Ons team bevestigt de beschikbaarheid en bespreekt de juiste aanpak.'],['Uw interventie','We lichten de geplande werken toe en maken samen een afspraak.']],
- contactTitle:'Samen zorgen we voor uw woning.',contactText:'Een herstelling, een installatie of een vraag? Vertel ons waarmee we u kunnen helpen. Ons team neemt contact op om uw aanvraag te bespreken.',contactInfo:'Spreek met ons team',availability:'Afspraken en dringende interventies zijn afhankelijk van beschikbaarheid. Een aanvraag is nog geen bevestigde afspraak.',formTitle:'Vertel ons wat u nodig heeft',
- faqItems:[['Hoe boek ik een technieker?','Vul het aanvraagformulier in met uw contactgegevens, adres en een beschrijving van de werken. Ons team neemt contact op om de afspraak te bevestigen.'],['Helpen jullie bij de keuze van een nieuwe verwarming?','Ja. We bespreken uw woning, warmwaterbehoefte en bestaande installatie voordat we een passende oplossing voorstellen.'],['Werken jullie in mijn gemeente?','Bekijk ons werkgebied en vermeld uw postcode bij uw aanvraag. We bevestigen de beschikbaarheid voor uw adres voordat we een afspraak plannen.'],['Wat vermeld ik in mijn aanvraag?','Het toestelmodel, een omschrijving van het probleem, een eventuele foutcode en een foto helpen ons bij de voorbereiding. Demonteer het toestel nooit zelf.']],
- }
+  en: {
+    partner: 'Authorized Bulex Partner',
+    belgium: 'Belgium',
+    nav: ['Home', 'Our services', 'Bulex solutions', 'Service areas', 'About us', 'Contact'],
+    book: 'Book a technician',
+    call: 'Call us now',
+    menu: 'Menu',
+    close: 'Close menu',
+    skip: 'Skip to content',
+    heroTitle: 'Relax, it’s Bulex.',
+    heroSub: 'Your expert for heating and plumbing services',
+    heroText: 'Installation, maintenance and repair of Bulex boilers, heat pumps and water heaters. Personal advice for a comfortable home.',
+    trust: ['Authorized partner', 'Heating & plumbing', 'Personal advice'],
+    help: 'How can we help you?',
+    helpText: 'Complete heating and plumbing services for your home, specialized in Bulex systems.',
+    partnerTitle: 'Your authorized Bulex partner',
+    partnerText: 'Comfort starts with a team you can talk to. As an authorized Bulex partner, we help you choose, maintain and look after the heating solution that suits your home.',
+    credentials: ['Official partner', 'Careful diagnosis', 'Advice for your home'],
+    solutionsTitle: 'Bulex heating solutions for your home',
+    solutionsText: 'Comfortable, efficient solutions for heating, hot water and more.',
+    discover: 'Discover',
+    why: 'Why choose us?',
+    advantages: [
+      'Specialized in Bulex heating systems',
+      'Clear communication, from the first call',
+      'Heating and plumbing in one place',
+      'Personal advice for your home',
+      'Appointments planned with you',
+    ],
+    areasTitle: 'Our service areas',
+    areasText: 'Find your town and contact our team to confirm availability for your address.',
+    areasButton: 'View our service areas',
+    ctaTitle: 'Need a Bulex technician?',
+    ctaText: 'Book an intervention or contact our team for personal advice.',
+    footerText: 'Your authorized Bulex partner for heating and plumbing in Belgium.',
+    rights: 'All rights reserved.',
+    about: 'About us',
+    advice: 'Advice & guidance',
+    faq: 'Frequently asked questions',
+    privacy: 'Privacy policy',
+    terms: 'Terms of use',
+    cookies: 'Cookie policy',
+    legal: 'Legal information',
+    more: 'Learn more',
+    back: 'Back to home',
+    process: 'From your first call to a comfortable home',
+    steps: [
+      ['Tell us what you need', 'Describe the issue, your equipment and your address.'],
+      ['We discuss the next step', 'Our team confirms availability and the right approach for your home.'],
+      ['Your intervention', 'We explain the planned work and arrange the appointment with you.'],
+    ],
+    contactTitle: 'Let’s take care of your home.',
+    contactText: 'A repair, an installation or a question? Tell us how we can help. Our team will contact you to discuss your request.',
+    contactInfo: 'Talk to our team',
+    availability: 'Appointments and emergency visits are subject to availability. A request is not a confirmed booking.',
+    formTitle: 'Tell us what you need',
+    faqItems: [
+      ['How do I book a technician?', 'Send the enquiry form with your contact details, address and a description of the work. Our team will contact you to confirm the appointment.'],
+      ['Can you help me choose a new heating system?', 'Yes. We discuss your home, hot-water needs and existing installation before recommending a suitable solution.'],
+      ['Do you cover my town?', 'View our service areas and provide your postcode when contacting us. We confirm availability for your address before scheduling.'],
+      ['What should I include in my request?', 'The appliance model, a description of the issue, any displayed error code and a photograph can help us prepare. Never dismantle the appliance yourself.'],
+    ],
+  },
+  nl: {
+    partner: 'Erkend Bulex-partner',
+    belgium: 'België',
+    nav: ['Home', 'Onze diensten', 'Bulex-oplossingen', 'Werkgebied', 'Over ons', 'Contact'],
+    book: 'Boek een technieker',
+    call: 'Bel ons nu',
+    menu: 'Menu',
+    close: 'Menu sluiten',
+    skip: 'Naar de inhoud',
+    heroTitle: 'Relax, het is Bulex.',
+    heroSub: 'Uw expert in verwarming en loodgieterij',
+    heroText: 'Installatie, onderhoud en herstelling van Bulex-ketels, warmtepompen en boilers. Persoonlijk advies voor een comfortabel thuis.',
+    trust: ['Erkend partner', 'Verwarming & sanitair', 'Persoonlijk advies'],
+    help: 'Hoe kunnen we u helpen?',
+    helpText: 'Verwarming en loodgieterij voor uw woning, gespecialiseerd in Bulex-systemen.',
+    partnerTitle: 'Uw erkende Bulex-partner',
+    partnerText: 'Comfort begint met een team dat naar u luistert. Als erkend Bulex-partner helpen we u bij de keuze, het onderhoud en de zorg voor een verwarmingsoplossing die bij uw woning past.',
+    credentials: ['Erkend partner', 'Zorgvuldige diagnose', 'Advies op maat'],
+    solutionsTitle: 'Bulex-verwarming voor uw woning',
+    solutionsText: 'Comfortabele, efficiënte oplossingen voor verwarming, warm water en meer.',
+    discover: 'Ontdek',
+    why: 'Waarom voor ons kiezen?',
+    advantages: [
+      'Gespecialiseerd in Bulex-verwarming',
+      'Duidelijke communicatie vanaf het eerste contact',
+      'Verwarming en sanitair onder één dak',
+      'Persoonlijk advies voor uw woning',
+      'Afspraken in overleg met u',
+    ],
+    areasTitle: 'Ons werkgebied',
+    areasText: 'Zoek uw gemeente en neem contact op om de beschikbaarheid voor uw adres te bevestigen.',
+    areasButton: 'Bekijk ons werkgebied',
+    ctaTitle: 'Een Bulex-technieker nodig?',
+    ctaText: 'Vraag een interventie aan of neem contact op voor persoonlijk advies.',
+    footerText: 'Uw erkende Bulex-partner voor verwarming en loodgieterij in België.',
+    rights: 'Alle rechten voorbehouden.',
+    about: 'Over ons',
+    advice: 'Advies & tips',
+    faq: 'Veelgestelde vragen',
+    privacy: 'Privacybeleid',
+    terms: 'Gebruiksvoorwaarden',
+    cookies: 'Cookiebeleid',
+    legal: 'Juridische informatie',
+    more: 'Meer informatie',
+    back: 'Terug naar home',
+    process: 'Van uw eerste contact tot een comfortabel thuis',
+    steps: [
+      ['Vertel ons wat u nodig heeft', 'Beschrijf het probleem, uw toestel en uw adres.'],
+      ['Samen bepalen we de volgende stap', 'Ons team bevestigt de beschikbaarheid en bespreekt de juiste aanpak.'],
+      ['Uw interventie', 'We lichten de geplande werken toe en maken samen een afspraak.'],
+    ],
+    contactTitle: 'Samen zorgen we voor uw woning.',
+    contactText: 'Een herstelling, een installatie of een vraag? Vertel ons waarmee we u kunnen helpen. Ons team neemt contact op om uw aanvraag te bespreken.',
+    contactInfo: 'Spreek met ons team',
+    availability: 'Afspraken en dringende interventies zijn afhankelijk van beschikbaarheid. Een aanvraag is nog geen bevestigde afspraak.',
+    formTitle: 'Vertel ons wat u nodig heeft',
+    faqItems: [
+      ['Hoe boek ik een technieker?', 'Vul het aanvraagformulier in met uw contactgegevens, adres en een beschrijving van de werken. Ons team neemt contact op om de afspraak te bevestigen.'],
+      ['Helpen jullie bij de keuze van een nieuwe verwarming?', 'Ja. We bespreken uw woning, warmwaterbehoefte en bestaande installatie voordat we een passende oplossing voorstellen.'],
+      ['Werken jullie in mijn gemeente?', 'Bekijk ons werkgebied en vermeld uw postcode bij uw aanvraag. We bevestigen de beschikbaarheid voor uw adres voordat we een afspraak plannen.'],
+      ['Wat vermeld ik in mijn aanvraag?', 'Het toestelmodel, een omschrijving van het probleem, een eventuele foutcode en een foto helpen ons bij de voorbereiding. Demonteer het toestel nooit zelf.'],
+    ],
+  },
+  fr: {
+    partner: 'Partenaire Bulex agréé',
+    belgium: 'Belgique',
+    nav: ['Accueil', 'Nos services', 'Solutions Bulex', 'Zones d’intervention', 'À propos', 'Contact'],
+    book: 'Demander un technicien',
+    call: 'Appelez-nous',
+    menu: 'Menu',
+    close: 'Fermer le menu',
+    skip: 'Aller au contenu',
+    heroTitle: 'Relax, c’est Bulex.',
+    heroSub: 'Votre expert en chauffage et plomberie',
+    heroText: 'Installation, entretien périodique et dépannage de chaudières, pompes à chaleur et chauffe-eau Bulex. Conseils personnalisés pour votre confort.',
+    trust: ['Partenaire agréé', 'Chauffage & sanitaire', 'Conseil personnalisé'],
+    help: 'Comment pouvons-nous vous aider ?',
+    helpText: 'Services complets de chauffage et de plomberie pour votre logement, spécialisés sur les systèmes Bulex.',
+    partnerTitle: 'Votre partenaire Bulex agréé',
+    partnerText: 'Le confort commence par une équipe à votre écoute. En tant que partenaire Bulex agréé, nous vous accompagnons dans le choix, l’entretien obligatoire et le dépannage de votre installation.',
+    credentials: ['Partenaire officiel', 'Diagnostic soigné', 'Conseil sur mesure'],
+    solutionsTitle: 'Solutions de chauffage Bulex pour votre logement',
+    solutionsText: 'Des solutions confortables et performantes pour le chauffage et l’eau chaude sanitaire.',
+    discover: 'Découvrir',
+    why: 'Pourquoi nous choisir ?',
+    advantages: [
+      'Spécialisés sur les systèmes de chauffage Bulex',
+      'Communication claire dès le premier appel',
+      'Chauffage et plomberie sous un même toit',
+      'Conseils personnalisés pour votre logement',
+      'Rendez-vous planifiés avec vous',
+    ],
+    areasTitle: 'Nos zones d’intervention',
+    areasText: 'Trouvez votre commune et contactez notre équipe pour confirmer la disponibilité à votre adresse.',
+    areasButton: 'Voir nos zones d’intervention',
+    ctaTitle: 'Besoin d’un technicien Bulex ?',
+    ctaText: 'Planifiez une intervention ou contactez notre équipe pour un conseil personnalisé.',
+    footerText: 'Votre partenaire Bulex agréé pour le chauffage et la plomberie en Belgique.',
+    rights: 'Tous droits réservés.',
+    about: 'À propos',
+    advice: 'Conseils & guides',
+    faq: 'Questions fréquentes',
+    privacy: 'Confidentialité',
+    terms: 'Conditions d’utilisation',
+    cookies: 'Politique cookies',
+    legal: 'Mentions légales',
+    more: 'En savoir plus',
+    back: 'Retour à l’accueil',
+    process: 'De votre premier appel au retour du confort',
+    steps: [
+      ['Décrivez votre besoin', 'Indiquez le problème, votre appareil Bulex et votre adresse.'],
+      ['Nous définissons la suite', 'Notre équipe confirme la disponibilité et l’approche adaptée à votre logement.'],
+      ['Votre intervention', 'Nous expliquons les travaux prévus et fixons le rendez-vous avec vous.'],
+    ],
+    contactTitle: 'Prenons soin de votre logement.',
+    contactText: 'Un dépannage, un entretien ou une installation ? Expliquez-nous votre besoin. Notre équipe vous recontacte pour convenir de la suite.',
+    contactInfo: 'Parler à notre équipe',
+    availability: 'Les rendez-vous et dépannages urgents dépendent de la disponibilité. Une demande ne vaut pas réservation confirmée.',
+    formTitle: 'Expliquez-nous votre besoin',
+    faqItems: [
+      ['Comment réserver un technicien ?', 'Envoyez le formulaire avec vos coordonnées, votre adresse et la description du besoin. Notre équipe vous contacte pour confirmer le rendez-vous.'],
+      ['Pouvez-vous m’aider à choisir une nouvelle chaudière ?', 'Oui. Nous évaluons votre logement, vos besoins en eau chaude et votre installation existante avant de recommander une solution Bulex adaptée.'],
+      ['Intervenez-vous dans ma commune ?', 'Consultez nos zones d’intervention et indiquez votre code postal lors de votre demande. Nous confirmons la disponibilité avant de planifier.'],
+      ['Que dois-je indiquer dans ma demande ?', 'Le modèle de l’appareil, la description du souci, tout code erreur affiché (F28, F22, F75…) et une photo nous aident à préparer la visite. Ne démontez jamais l’appareil.'],
+    ],
+  },
 };
-const servicesEn=[
- ['Boiler repair','A problem with your Bulex boiler? We assess the fault and discuss the repair with you.','If your heating stops working or your boiler displays an error, note the model and error code. Our team checks the installation, explains the diagnosis and discusses the work before proceeding.','The repair depends on the appliance, the fault and the availability of suitable parts. We will explain the options if replacement is more appropriate.'],
- ['Boiler maintenance','Help keep your heating system running well with professional maintenance.','Regular maintenance helps identify wear and supports reliable operation. We review your appliance and discuss the appropriate maintenance for its model and your installation.','Keep your service records and appliance documentation available for the technician. Ask us which maintenance schedule applies to your system.'],
- ['Boiler installation','A heating solution chosen around your home and hot-water needs.','Replacing a boiler starts with understanding your property. We consider your existing system, available space and hot-water needs to discuss a suitable Bulex solution.','We explain the proposed installation and commissioning before arranging the work. Contact us with your current appliance details to begin.'],
- ['Heating systems','Installation and care for radiators, controls and central heating.','Uneven warmth, radiators that stay cold or controls that no longer respond can have different causes. We assess the system as a whole instead of assuming that the boiler alone is responsible.','For a new installation, we discuss comfort, room use and the compatibility of the proposed equipment.'],
- ['Water heaters & hot water','Hot-water solutions for everyday comfort.','From choosing a water heater to investigating inconsistent hot water, our team helps you understand the available options. Your household size and usage are part of the assessment.','Tell us the appliance model and describe the issue so we can prepare your visit.'],
- ['Emergency service','Contact our team about an urgent heating or plumbing problem.','Call us to explain your situation and address. We confirm whether a technician is available and discuss the next step. We do not guarantee a fixed response time.','For an immediate danger, contact the appropriate emergency service. Do not attempt repairs to gas or electrical equipment.'],
- ['Water leak repair','Find the cause of a water leak and discuss a suitable repair.','Tell us where you have noticed water or damp, when the problem started and whether it is continuing. Photos can help us prepare for the assessment.','We discuss the access needed and the repair before starting. A follow-up may be necessary if the source is concealed.'],
- ['Plumbing installation','Practical plumbing solutions for your kitchen and bathroom.','From replacing a tap to planning sanitary equipment, we discuss the connections, space and intended use before proposing the installation.','Send a description and photographs of the existing area with your enquiry.']
+
+const servicesEn = [
+  ['Boiler repair', 'A problem with your Bulex boiler? We assess the fault and discuss the repair with you.', 'If your heating stops working or your boiler displays an error, note the model and error code. Our team checks the installation, explains the diagnosis and discusses the work before proceeding.', 'The repair depends on the appliance, the fault and the availability of suitable parts. We will explain the options if replacement is more appropriate.'],
+  ['Boiler maintenance', 'Help keep your heating system running well with professional maintenance.', 'Regular maintenance helps identify wear and supports reliable operation. We review your appliance and discuss the appropriate maintenance for its model and your installation.', 'Keep your service records and appliance documentation available for the technician. Ask us which maintenance schedule applies to your system.'],
+  ['Boiler installation', 'A heating solution chosen around your home and hot-water needs.', 'Replacing a boiler starts with understanding your property. We consider your existing system, available space and hot-water needs to discuss a suitable Bulex solution.', 'We explain the proposed installation and commissioning before arranging the work. Contact us with your current appliance details to begin.'],
+  ['Heating systems', 'Installation and care for radiators, controls and central heating.', 'Uneven warmth, radiators that stay cold or controls that no longer respond can have different causes. We assess the system as a whole instead of assuming that the boiler alone is responsible.', 'For a new installation, we discuss comfort, room use and the compatibility of the proposed equipment.'],
+  ['Water heaters & hot water', 'Hot-water solutions for everyday comfort.', 'From choosing a water heater to investigating inconsistent hot water, our team helps you understand the available options. Your household size and usage are part of the assessment.', 'Tell us the appliance model and describe the issue so we can prepare your visit.'],
+  ['Emergency service', 'Contact our team about an urgent heating or plumbing problem.', 'Call us to explain your situation and address. We confirm whether a technician is available and discuss the next step. We do not guarantee a fixed response time.', 'For an immediate danger, contact the appropriate emergency service. Do not attempt repairs to gas or electrical equipment.'],
+  ['Water leak repair', 'Find the cause of a water leak and discuss a suitable repair.', 'Tell us where you have noticed water or damp, when the problem started and whether it is continuing. Photos can help us prepare for the assessment.', 'We discuss the access needed and the repair before starting. A follow-up may be necessary if the source is concealed.'],
+  ['Plumbing installation', 'Practical plumbing solutions for your kitchen and bathroom.', 'From replacing a tap to planning sanitary equipment, we discuss the connections, space and intended use before proposing the installation.', 'Send a description and photographs of the existing area with your enquiry.'],
 ];
-const servicesNl=[
- ['Ketelherstelling','Een probleem met uw Bulex-ketel? We onderzoeken de storing en bespreken de herstelling.','Stopt uw verwarming of toont uw ketel een foutcode? Noteer het model en de code. Ons team controleert de installatie, licht de diagnose toe en bespreekt de werken vooraf.','De herstelling hangt af van het toestel, de storing en de beschikbaarheid van passende onderdelen. We bespreken de mogelijkheden wanneer vervanging geschikter is.'],
- ['Ketelonderhoud','Houd uw verwarmingsinstallatie in goede staat met professioneel onderhoud.','Regelmatig onderhoud helpt slijtage op te merken en ondersteunt een betrouwbare werking. We bekijken welk onderhoud bij uw toestel en installatie past.','Houd onderhoudsattesten en toesteldocumentatie klaar voor de technieker. Vraag ons welk onderhoudsschema van toepassing is.'],
- ['Ketelinstallatie','Een verwarmingsoplossing op maat van uw woning en warmwaterbehoefte.','Een ketel vervangen begint bij uw woning. We bekijken de bestaande installatie, de beschikbare ruimte en uw warmwaterbehoefte om een passende Bulex-oplossing te bespreken.','We lichten de voorgestelde installatie en ingebruikname toe voordat we de werken inplannen. Bezorg ons de gegevens van uw huidige toestel.'],
- ['Verwarmingssystemen','Installatie en zorg voor radiatoren, regeling en centrale verwarming.','Ongelijke warmte, koude radiatoren of een regeling die niet reageert kunnen verschillende oorzaken hebben. We bekijken het volledige systeem.','Bij een nieuwe installatie bespreken we uw comfortwensen, het gebruik van de kamers en de compatibiliteit van de toestellen.'],
- ['Boilers & warm water','Warmwateroplossingen voor dagelijks comfort.','Van de keuze van een boiler tot wisselende watertemperaturen: ons team helpt u de mogelijkheden te begrijpen. Uw gezinsgrootte en gebruik maken deel uit van de beoordeling.','Vermeld het toestelmodel en beschrijf het probleem zodat we uw bezoek kunnen voorbereiden.'],
- ['Spoeddienst','Neem contact op bij een dringend verwarmings- of sanitair probleem.','Bel ons met een beschrijving van de situatie en uw adres. We bevestigen of een technieker beschikbaar is en bespreken de volgende stap. We beloven geen vaste aankomsttijd.','Neem bij direct gevaar contact op met de bevoegde hulpdienst. Voer zelf geen herstellingen uit aan gas- of elektrische toestellen.'],
- ['Waterlek herstellen','De oorzaak van een waterlek onderzoeken en een passende herstelling bespreken.','Vertel waar u water of vocht heeft opgemerkt, wanneer het begon en of het lek aanhoudt. Foto’s helpen ons om de beoordeling voor te bereiden.','We bespreken de benodigde toegang en de herstelling vooraf. Bij een verborgen oorzaak kan een vervolgbezoek nodig zijn.'],
- ['Sanitaire installatie','Praktische sanitaire oplossingen voor keuken en badkamer.','Van een kraan vervangen tot sanitaire toestellen plaatsen: we bespreken aansluitingen, ruimte en gebruik voordat we een installatie voorstellen.','Voeg een beschrijving en foto’s van de bestaande situatie toe aan uw aanvraag.']
+
+const servicesNl = [
+  ['Ketelherstelling', 'Een probleem met uw Bulex-ketel? We onderzoeken de storing en bespreken de herstelling.', 'Stopt uw verwarming of toont uw ketel een foutcode? Noteer het model en de code. Ons team controleert de installatie, licht de diagnose toe en bespreekt de werken vooraf.', 'De herstelling hangt af van het toestel, de storing en de beschikbaarheid van passende onderdelen. We bespreken de mogelijkheden wanneer vervanging geschikter is.'],
+  ['Ketelonderhoud', 'Houd uw verwarmingsinstallatie in goede staat met professioneel onderhoud.', 'Regelmatig onderhoud helpt slijtage op te merken en ondersteunt een betrouwbare werking. We bekijken welk onderhoud bij uw toestel en installatie past.', 'Houd onderhoudsattesten en toesteldocumentatie klaar voor de technieker. Vraag ons welk onderhoudsschema van toepassing is.'],
+  ['Ketelinstallatie', 'Een verwarmingsoplossing op maat van uw woning en warmwaterbehoefte.', 'Een ketel vervangen begint bij uw woning. We bekijken de bestaande installatie, de beschikbare ruimte en uw warmwaterbehoefte om een passende Bulex-oplossing te bespreken.', 'We lichten de voorgestelde installatie en ingebruikname toe voordat we de werken inplannen. Bezorg ons de gegevens van uw huidige toestel.'],
+  ['Verwarmingssystemen', 'Installatie en zorg voor radiatoren, regeling en centrale verwarming.', 'Ongelijke warmte, koude radiatoren of een regeling die niet reageert kunnen verschillende oorzaken hebben. We bekijken het volledige systeem.', 'Bij een nieuwe installatie bespreken we uw comfortwensen, het gebruik van de kamers en de compatibiliteit van de toestellen.'],
+  ['Boilers & warm water', 'Warmwateroplossingen voor dagelijks comfort.', 'Van de keuze van een boiler tot wisselende watertemperaturen: ons team helpt u de mogelijkheden te begrijpen. Uw gezinsgrootte en gebruik maken deel uit van de beoordeling.', 'Vermeld het toestelmodel en beschrijf het probleem zodat we uw bezoek kunnen voorbereiden.'],
+  ['Spoeddienst', 'Neem contact op bij een dringend verwarmings- of sanitair probleem.', 'Bel ons met een beschrijving van de situatie en uw adres. We bevestigen of een technieker beschikbaar is en bespreken de volgende stap. We beloven geen vaste aankomsttijd.', 'Neem bij direct gevaar contact op met de bevoegde hulpdienst. Voer zelf geen herstellingen uit aan gas- of elektrische toestellen.'],
+  ['Waterlek herstellen', 'De oorzaak van een waterlek onderzoeken en een passende herstelling bespreken.', 'Vertel waar u water of vocht heeft opgemerkt, wanneer het begon en of het lek aanhoudt. Foto’s helpen ons om de beoordeling voor te bereiden.', 'We bespreken de benodigde toegang en de herstelling vooraf. Bij een verborgen oorzaak kan een vervolgbezoek nodig zijn.'],
+  ['Sanitaire installatie', 'Praktische sanitaire oplossingen voor keuken en badkamer.', 'Van een kraan vervangen tot sanitaire toestellen plaatsen: we bespreken aansluitingen, ruimte en gebruik voordat we een installatie voorstellen.', 'Voeg een beschrijving en foto’s van de bestaande situatie toe aan uw aanvraag.'],
 ];
-export function getServices(locale:BulexLocale) {return (locale==='nl'?servicesNl:servicesEn).map((s,i)=>({slug:serviceSlugs[i][locale==='nl'?0:1],title:s[0],short:s[1],body:s.slice(2),index:i}));}
-export function getSolutions(locale:BulexLocale) {return (locale==='nl' ? [
- ['Gasketels','Verwarming en warm water, afgestemd op uw woning.','We bespreken welk Bulex-toestel bij uw bestaande installatie en uw warmwaterbehoefte past.'],['Warmtepompen','Een toekomstgerichte oplossing voor uw comfort.','Een warmtepomp vraagt een goede afstemming op uw woning, isolatie en afgiftesysteem. We helpen u de mogelijkheden te beoordelen.'],['Boilers','Comfortabel warm water, elke dag.','We bekijken uw warmwaterverbruik en de beschikbare ruimte om een passende boiler te bespreken.']
- ]:[['Gas boilers','Efficient heating and hot water for your home.','We discuss which Bulex appliance suits your existing installation and hot-water needs.'],['Heat pumps','A forward-looking solution for your comfort.','A heat pump needs to suit your property, insulation and heating system. We help you assess the options.'],['Water heaters','Comfortable hot water, every day.','We consider your hot-water usage and the available space to discuss a suitable water heater.']]).map((s,i)=>({slug:solutionSlugs[i][locale==='nl'?0:1],title:s[0],short:s[1],body:[s[2]],index:i,image:['boiler','heat-pump','water-heater'][i]}));}
-export const reviews: CustomerReview[] = [...customerReviews];
+
+const servicesFr = [
+  ['Dépannage chaudière Bulex', 'Un souci avec votre chaudière Bulex ? Nous diagnostiquons la panne et convenons de la réparation.', 'Si votre chauffage s’arrête ou affiche un code erreur (F28, F22, F75…), notez le modèle exact et le code. Notre technicien contrôle l’installation, explique le diagnostic et présente les travaux avant d’intervenir.', 'La réparation dépend de l’appareil, de la panne et de la disponibilité des pièces. Nous vous présentons aussi les options si un remplacement est plus pertinent.'],
+  ['Entretien chaudière Bulex', 'Assurez la sécurité et la longévité de votre chaudière avec un entretien périodique conforme.', 'En Belgique, l’entretien d’une chaudière gaz est obligatoire tous les 2 ans par un technicien agréé, avec remise de l’attestation de nettoyage et de combustion.', 'Préparez vos anciennes attestations et la notice de votre appareil Bulex lors de la visite.'],
+  ['Installation chaudière Bulex', 'Une solution de chauffage dimensionnée pour votre logement et vos besoins en eau chaude.', 'Remplacer une chaudière commence par l’analyse de votre logement : circuit existant, emplacement, évacuation et consommation d’eau chaude sanitaire.', 'Nous détaillons l’installation proposée et la mise en service avant de planifier les travaux.'],
+  ['Systèmes de chauffage', 'Installation et réglage de radiateurs, thermostats et chauffage central.', 'Des radiateurs froids ou une régulation imprécise peuvent avoir plusieurs origines. Nous évaluons l’ensemble du circuit et pas uniquement la chaudière.', 'Pour une nouvelle installation, nous étudions votre confort pièce par pièce et la compatibilité des régulations Bulex.'],
+  ['Chauffe-eau & eau chaude', 'Des solutions fiables d’eau chaude sanitaire pour le quotidien.', 'Du choix d’un chauffe-eau Opalia ou d’un boiler électrique au diagnostic d’une eau tiède, notre équipe vous conseille selon la taille de votre foyer.', 'Indiquez le modèle de votre appareil et décrivez le problème pour préparer la visite.'],
+  ['Dépannage d’urgence', 'Contactez notre équipe pour une panne urgente de chauffage ou une fuite.', 'Appelez-nous en précisant la situation et votre adresse. Nous confirmons la disponibilité d’un technicien et la marche à suivre sans promettre un délai irréaliste.', 'En cas de danger immédiat (odeur de gaz), contactez les services d’urgence compétents. Ne démontez jamais un appareil gaz ou électrique.'],
+  ['Réparation fuite d’eau', 'Identifier l’origine d’une fuite d’eau et convenir d’une réparation durable.', 'Indiquez où apparaît l’eau ou l’humidité, depuis quand et si l’écoulement continue. Des photos facilitent la préparation du diagnostic.', 'Nous discutons de l’accès nécessaire et de la réparation avant de commencer.'],
+  ['Installation sanitaire', 'Solutions pratiques de plomberie pour votre cuisine et votre salle de bain.', 'Du remplacement de robinetterie à l’installation d’équipements sanitaires, nous vérifions les raccordements et l’usage avant de proposer le devis.', 'Ajoutez une description et des photos de l’installation existante à votre demande.'],
+];
+
+const solutionsByLocale: Record<BulexLocale, [string, string, string][]> = {
+  nl: [
+    ['Gasketels', 'Verwarming en warm water, afgestemd op uw woning.', 'We bespreken welk Bulex-toestel bij uw bestaande installatie en uw warmwaterbehoefte past.'],
+    ['Warmtepompen', 'Een toekomstgerichte oplossing voor uw comfort.', 'Een warmtepomp vraagt een goede afstemming op uw woning, isolatie en afgiftesysteem. We helpen u de mogelijkheden te beoordelen.'],
+    ['Boilers', 'Comfortabel warm water, elke dag.', 'We bekijken uw warmwaterverbruik en de beschikbare ruimte om een passende boiler te bespreken.'],
+  ],
+  en: [
+    ['Gas boilers', 'Efficient heating and hot water for your home.', 'We discuss which Bulex appliance suits your existing installation and hot-water needs.'],
+    ['Heat pumps', 'A forward-looking solution for your comfort.', 'A heat pump needs to suit your property, insulation and heating system. We help you assess the options.'],
+    ['Water heaters', 'Comfortable hot water, every day.', 'We consider your hot-water usage and the available space to discuss a suitable water heater.'],
+  ],
+  fr: [
+    ['Chaudières gaz', 'Chauffage et eau chaude adaptés à votre logement.', 'Nous identifions la chaudière gaz à condensation Bulex adaptée à votre installation existante et à vos besoins en eau chaude.'],
+    ['Pompes à chaleur', 'Une solution d’avenir pour votre confort thermique.', 'Une pompe à chaleur GeniaAir demande une étude de l’isolation et des émetteurs. Nous vous aidons à évaluer les options.'],
+    ['Chauffe-eau & boilers', 'Une eau chaude confortable chaque jour.', 'Nous analysons votre consommation d’eau chaude et l’espace disponible pour proposer le chauffe-eau Bulex adapté.'],
+  ],
+};
+
+export function getServices(locale: BulexLocale) {
+  const list = locale === 'nl' ? servicesNl : locale === 'en' ? servicesEn : servicesFr;
+  const idx = locale === 'nl' ? 0 : locale === 'en' ? 1 : 2;
+  return list.map((s, i) => ({
+    slug: serviceSlugs[i][idx],
+    title: s[0],
+    short: s[1],
+    body: s.slice(2),
+    index: i,
+  }));
+}
+
+export function getSolutions(locale: BulexLocale) {
+  const idx = locale === 'nl' ? 0 : locale === 'en' ? 1 : 2;
+  return solutionsByLocale[locale].map((s, i) => ({
+    slug: solutionSlugs[i][idx],
+    title: s[0],
+    short: s[1],
+    body: [s[2]],
+    index: i,
+    image: ['boiler', 'heat-pump', 'water-heater'][i],
+  }));
+}
+
+export const reviews: {
+  name: string;
+  text: Record<BulexLocale, string>;
+  rating: number;
+  sourceUrl: string;
+  verified: boolean;
+}[] = [];

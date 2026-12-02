@@ -3,28 +3,34 @@
 > Authorized Bulex partner for heating and plumbing services in Belgium.
 > Address: Chaussée de Charleroi 112, 5000 Namur, Belgium (https://maps.app.goo.gl/yxASuzZAjbo9xV3u7)
 
-Dutch is the default language at unprefixed URLs. English pages use /en. Contact the team to confirm service availability. An enquiry does not confirm an appointment.
+Dutch pages use unprefixed URLs. French pages use /fr. English pages use /en. Contact the team to confirm availability; an enquiry does not confirm an appointment.
 
 ## Dutch
 
-- [Home](/): Heating and plumbing services.
-- [Diensten](/diensten): Repair, maintenance and installation.
-- [Werkgebied](/loodgieter): Published service areas.
-- [Klantervaringen](/klantervaringen): Published customer reviews.
-- [Blog en advies](/blog): Heating and hot-water guidance.
-- [Contact](/contact): Service enquiries.
+- [Home](https://bulex-loodgieter.com/): Heating and plumbing services.
+- [Diensten](https://bulex-loodgieter.com/diensten): Repair, maintenance and installation.
+- [Werkgebied](https://bulex-loodgieter.com/loodgieter): Published service areas.
+- [Blog en advies](https://bulex-loodgieter.com/blog): Practical heating and hot-water guidance.
+- [Contact](https://bulex-loodgieter.com/contact): Service enquiries.
+
+## French
+
+- [Accueil](https://bulex-loodgieter.com/fr): Dépannage, entretien obligatoire et installation Bulex en Belgique.
+- [Services](https://bulex-loodgieter.com/fr/services): Réparation, entretien chaudière avec attestation et plomberie.
+- [Zones d’intervention](https://bulex-loodgieter.com/fr/plombier): Communes desservies à Bruxelles et en Belgique.
+- [Conseils](https://bulex-loodgieter.com/fr/conseils): Codes erreur F28/F22/F75, pression et guides pratiques.
+- [Contact](https://bulex-loodgieter.com/fr/contact): Demandes d’intervention et devis.
 
 ## English
 
-- [Home](/en): Heating and plumbing services.
-- [Services](/en/services): Repair, maintenance and installation.
-- [Service areas](/en/service-areas): Published service areas.
-- [Customer reviews](/en/reviews): Published customer reviews.
-- [Advice](/en/advice): Heating and hot-water guidance.
-- [Contact](/en/contact): Service enquiries.
+- [Home](https://bulex-loodgieter.com/en): Heating and plumbing services.
+- [Services](https://bulex-loodgieter.com/en/services): Repair, maintenance and installation.
+- [Service areas](https://bulex-loodgieter.com/en/service-areas): Published service areas.
+- [Advice](https://bulex-loodgieter.com/en/advice): Practical heating and hot-water guidance.
+- [Contact](https://bulex-loodgieter.com/en/contact): Service enquiries.
 
 ## Website information
 
-- [Sitemap](/sitemap.xml): Published canonical pages and language alternatives.
-- [Legal information](/en/legal): Website operator information.
-- [Privacy policy](/en/privacy): Enquiry data processing.
+- [Sitemap](https://bulex-loodgieter.com/sitemap.xml): Published canonical pages and language alternatives.
+- [Legal information](https://bulex-loodgieter.com/en/legal): Website operator information.
+- [Privacy policy](https://bulex-loodgieter.com/en/privacy): How enquiry data is handled.

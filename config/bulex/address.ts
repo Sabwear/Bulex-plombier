@@ -17,6 +17,6 @@ export const BULEX_GEO = {
 export function getBusinessAddress(locale: BulexLocale): string {
   const configured = process.env.BULEX_COMPANY_ADDRESS?.trim();
   if (configured) return configured;
-  const country = locale === 'nl' ? 'België' : 'Belgium';
+  const country = locale === 'nl' ? 'België' : locale === 'fr' ? 'Belgique' : 'Belgium';
   return `${BULEX_POSTAL_ADDRESS.streetAddress}, ${BULEX_POSTAL_ADDRESS.postalCode} ${BULEX_POSTAL_ADDRESS.addressLocality}, ${country}`;
 }

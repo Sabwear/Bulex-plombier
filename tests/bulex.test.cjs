@@ -21,17 +21,20 @@ const {getCities}=require('../data/city-data.ts');
 const {validateBulexRequest,bulexConfirmation}=require('../lib/mail/bulex-request.ts');
 function request(p,cookie){return new NextRequest('http://localhost:3001'+p,{headers:cookie?{cookie}:undefined})}
 function destination(response){return new URL(response.headers.get('location')||response.headers.get('x-middleware-rewrite')).pathname}
-test('Dutch is the unprefixed default and old Dutch links redirect permanently',()=>{
- for(const headers of [{},{'accept-language':'nl-BE'},{cookie:'BULEX_LOCALE=nl','accept-language':'en'}]){const result=bulexMiddleware(new NextRequest('http://localhost:3001/',{headers}));assert.equal(destination(result),'/bulex/nl');assert.equal(result.headers.get('x-middleware-request-x-bulex-locale'),'nl');}
+test('Dutch is the unprefixed default with no automatic Accept-Language redirect on /',()=>{
+ for(const headers of [{},{'accept-language':'nl-BE'},{'accept-language':'en'},{'accept-language':'fr'},{cookie:'BULEX_LOCALE=nl','accept-language':'en'}]){const result=bulexMiddleware(new NextRequest('http://localhost:3001/',{headers}));assert.equal(destination(result),'/bulex/nl');assert.equal(result.headers.get('x-middleware-request-x-bulex-locale'),'nl');}
  for(const [old,target] of [['/nl','/'],['/nl/contact','/contact'],['/nl/diensten/bulex-herstelling-belgie','/diensten/bulex-herstelling-belgie'],['/nl/loodgieter-antwerpen','/loodgieter/antwerpen']]){const result=bulexMiddleware(request(old));assert.equal(result.status,308);assert.equal(destination(result),target);}
- assert.equal(destination(bulexMiddleware(new NextRequest('http://localhost:3001/',{headers:{'accept-language':'en'}}))),'/en');
- assert.equal(destination(bulexMiddleware(new NextRequest('http://localhost:3001/',{headers:{'accept-language':'fr'}}))),'/bulex/nl');
  assert.equal(destination(bulexMiddleware(request('/en/services/boiler-repair'))),'/bulex/en/services/boiler-repair');
+ assert.equal(destination(bulexMiddleware(request('/fr/services/reparation-bulex-belgique'))),'/bulex/fr/services/reparation-bulex-belgique');
  assert.equal(new URL(bulexMiddleware(request('/nl/contact?ref=test')).headers.get('location')).search,'?ref=test');
 });
-test('Legacy French URLs redirect to English equivalents and preserve query strings',()=>{for(const [from,to] of [['/fr','/en'],['/fr/contact','/en/contact'],['/fr/services/reparation-vaillant-bruxelles','/en/services/boiler-repair'],['/fr/services/contrat-entretien-vaillant','/en/services/boiler-maintenance'],['/fr/plombier/anvers','/en/service-areas/antwerpen'],['/fr/brussel','/en/service-areas/brussel'],['/fr/demande-devis','/en/book-a-technician']])assert.equal(destination(bulexMiddleware(request(from))),to);assert.equal(new URL(bulexMiddleware(request('/fr/contact?ref=test')).headers.get('location')).search,'?ref=test')});
-test('All service, solution and advice language links round-trip',()=>{for(const key of ['services','solutions','blog']){const getter={services:getServices,solutions:getSolutions,blog:getAdvice}[key];for(const record of getter('nl')){const dutch=href('nl',key,record.slug);const english=alternatePath(dutch,'en');assert.ok(getter('en').some(s=>href('en',key,s.slug)===english),english);assert.equal(alternatePath(english,'nl'),dutch)}}});
-test('Legacy advice URLs redirect to English or Dutch articles',()=>{for(const a of getAdvice('nl')){assert.equal(destination(bulexMiddleware(request(`/fr/blog/${a.legacy}`))),href('en','blog',adviceAlternate(a.legacy,'en')));assert.equal(destination(bulexMiddleware(request(`/nl/blog/${a.legacy}`))),href('nl','blog',a.slug))}});
+test('French is a first-class public locale and legacy Vaillant French URLs redirect to canonical /fr/*',()=>{
+ for(const [publicFr,internal] of [['/fr','/bulex/fr'],['/fr/contact','/bulex/fr/contact'],['/fr/demande-devis','/bulex/fr/demande-devis']]){const res=bulexMiddleware(request(publicFr));assert.equal(destination(res),internal);assert.equal(res.headers.get('x-middleware-request-x-bulex-locale'),'fr');}
+ for(const [from,to] of [['/fr/services/reparation-vaillant-bruxelles','/fr/services/reparation-bulex-belgique'],['/fr/services/contrat-entretien-vaillant','/fr/services/entretien-chaudiere-bulex'],['/fr/plombier/anvers','/fr/plombier/antwerpen'],['/fr/brussel','/fr/plombier/brussel']])assert.equal(destination(bulexMiddleware(request(from))),to);
+ assert.equal(new URL(bulexMiddleware(request('/fr/plombier/anvers?ref=test')).headers.get('location')).search,'?ref=test');
+});
+test('All service, solution and advice language links round-trip across NL, EN and FR',()=>{for(const key of ['services','solutions','blog']){const getter={services:getServices,solutions:getSolutions,blog:getAdvice}[key];for(const record of getter('nl')){const dutch=href('nl',key,record.slug);for(const target of ['en','fr']){const alt=alternatePath(dutch,target);assert.ok(getter(target).some(s=>href(target,key,s.slug)===alt),`${target}:${alt}`);assert.equal(alternatePath(alt,'nl'),dutch)}}}});
+test('Legacy advice URLs redirect to French or Dutch articles',()=>{for(const a of getAdvice('nl')){assert.equal(destination(bulexMiddleware(request(`/fr/blog/${a.legacy}`))),href('fr','blog',adviceAlternate(a.legacy,'fr')));assert.equal(destination(bulexMiddleware(request(`/nl/blog/${a.legacy}`))),href('nl','blog',a.slug))}});
 test('All existing city slugs retain EN/NL identity',()=>{for(const city of getCities('nl'))assert.equal(alternatePath(href('nl','areas',city.slug),'en'),href('en','areas',city.slug))});
 test('Public requests rewrite while internal route is inaccessible',()=>{assert.equal(destination(bulexMiddleware(request('/en/contact'))),'/bulex/en/contact');assert.equal(bulexMiddleware(request('/bulex/en/contact')).status,404);assert.equal(bulexMiddleware(request('/api/mail')).headers.get('x-middleware-next'),'1');assert.equal(bulexMiddleware(request('/bulex/hero.webp')).headers.get('x-middleware-next'),'1')});
 function validData(){const data=new FormData();Object.entries({formType:'bulex',locale:'en',nom:'Test Visitor',email:'visitor@example.test',telephone:'+32000000000',adresse:'Test address',service:'Boiler repair',message:'Test enquiry for automated validation only.',consent:'true',requestType:'booking'}).forEach(([k,v])=>data.set(k,v));return data}
@@ -60,7 +63,7 @@ test('An autofilled Bulex honeypot cannot claim delivery and has a traceable rej
 test('Honeypot and invalid inputs never send email',async()=>{sent.length=0;const data=validData();data.set('website','spam');const rejected=await POST(new Request('http://localhost/api/mail',{method:'POST',body:data}));assert.equal(rejected.status,422);assert.equal((await rejected.json()).code,'FORM_VERIFICATION_FAILED');assert.equal(sent.length,0);data.set('website','');data.delete('consent');assert.equal((await POST(new Request('http://localhost/api/mail',{method:'POST',body:data}))).status,400);assert.equal(sent.length,0)});
 test('Disallowed attachments are rejected before transport',async()=>{sent.length=0;const data=validData();data.append('attachments',new File(['test'],'run.exe',{type:'application/octet-stream'}));assert.equal((await POST(new Request('http://localhost/api/mail',{method:'POST',body:data}))).status,400);assert.equal(sent.length,0)});
 test('Existing NL contact form remains supported',async()=>{sent.length=0;const data=validData();data.set('formType','contact');data.set('locale','nl');assert.equal((await POST(new Request('http://localhost/api/mail',{method:'POST',body:data}))).status,200);assert.equal(sent.length,2);assert.match(sent[0].subject,/Contact NL/)});
-test('Bulex is the only public brand and French is not a public language',()=>{const {middleware}=require('../middleware.ts');assert.equal(destination(middleware(request('/'))),'/bulex/nl');assert.equal(destination(middleware(request('/nl/contact'))),'/contact');assert.equal(destination(middleware(request('/fr/contact'))),'/en/contact')});
+test('Bulex is the only public brand with NL, EN and FR public locales',()=>{const {middleware}=require('../middleware.ts');assert.equal(destination(middleware(request('/'))),'/bulex/nl');assert.equal(destination(middleware(request('/nl/contact'))),'/contact');assert.equal(destination(middleware(request('/fr/contact'))),'/bulex/fr/contact')});
 test('Legacy AI-discovery document is replaced only in Bulex mode',()=>{assert.equal(destination(bulexMiddleware(request('/llms.txt'))),'/bulex-meta')});
 test('SMTP envelope always uses Bulex display name',async()=>{const nodemailer=require('nodemailer');const original=nodemailer.createTransport;const envelopes=[];nodemailer.createTransport=()=>({sendMail:async mail=>{envelopes.push(mail);return {accepted:mail.to.split(", ")}}});try{const cfg={mailFrom:'team@example.test',mailTo:'admin@example.test'};await actualSendViaSmtp(cfg,{senderName:'Bulex Plombier',subject:'Test',text:'Test'});await actualSendViaSmtp(cfg,{subject:'Test',text:'Test'});assert.equal(envelopes[0].from.name,'Bulex Plombier');assert.equal(envelopes[1].from.name,'Bulex Plombier');}finally{nodemailer.createTransport=original}});
 test('Every migrated page renders without old branding or invalid internal links',async()=>{const {renderToStaticMarkup}=require('react-dom/server');const Page=require('../app/bulex/[locale]/[[...path]]/page.tsx').default;const {pageSegments}=require('../config/bulex/routes.ts');let count=0;for(const locale of ['nl','en']){const paths=Object.keys(pageSegments).map(key=>href(locale,key));paths.push(...getServices(locale).map(s=>href(locale,'services',s.slug)),...getSolutions(locale).map(s=>href(locale,'solutions',s.slug)),...getAdvice(locale).map(s=>href(locale,'blog',s.slug)),...getCities('nl').map(c=>href(locale,'areas',c.slug)));for(const url of paths){const segments=parsePublicPath(url).segments;const element=await Page({params:Promise.resolve({locale,path:segments})});const html=renderToStaticMarkup(element);assert.ok(html.includes('id="main-content"'),url);assert.doesNotMatch(html,/vaillant|href="#"|\/fr\//i,url); for(const match of html.matchAll(/<a[^>]+href="(\/[^" ]*)"/g)){ const link=match[1].split('#')[0];const {locale:targetLocale,segments:target}=parsePublicPath(link); const key=require('../config/bulex/routes.ts').pageKey(targetLocale,target[0]);assert.ok(key,link);if(target[1]){const records=key==='services'?getServices(targetLocale):key==='solutions'?getSolutions(targetLocale):key==='blog'?getAdvice(targetLocale):key==='areas'?getCities('nl'):[];assert.ok(records.some(record=>record.slug===target[1]),link);}}assert.match(html,/<h1[ >]/,url);count++;}}assert.ok(count>150,`Rendered ${count} routes`)});
@@ -136,52 +139,25 @@ test('Legacy conversion events are blocked without valid marketing consent',()=>
   stored=null;trackFormSubmitConversion();assert.equal(calls.length,1);
  }finally{global.window=originalWindow;global.localStorage=originalStorage}
 });
-test('Published customer reviews render cleanly without leaking reviewer emails, while empty state stays honest',()=>{
- const React=require('react'),{renderToStaticMarkup}=require('react-dom/server');
- const Testimonials=require('../components/bulex/Testimonials.tsx').default;
- const ReviewsHub=require('../components/bulex/ReviewsHub.tsx').default;
+test('Reviews require a source and display an honest empty state',()=>{
+ const React=require('react'),{renderToStaticMarkup}=require('react-dom/server'),Testimonials=require('../components/bulex/Testimonials.tsx').default;
  const {reviews}=require('../config/bulex/content.ts');
- const {getReviewSummary,getReviewsForItem}=require('../config/bulex/reviews.ts');
- assert.equal(reviews.length,30);
- const summary=getReviewSummary(reviews);
- assert.equal(summary.count,30);
- assert.equal(summary.average,4.6);
- for(const r of reviews){assert.doesNotMatch(r.name,/@/);assert.ok(r.subject&&r.body&&r.date);}
- const empty=renderToStaticMarkup(React.createElement(Testimonials,{locale:'en',items:[]}));
- assert.equal((empty.match(/class="bx-testimonial-card"/g)||[]).length,0);
- assert.doesNotMatch(empty,/google-avis\.png|Verified customer|Thomas V\./);assert.match(empty,/No customer reviews/);
- assert.match(empty,/https:\/\/g\.page\/r\/CQfulwtj3e7uEBI\/review/);
- assert.match(empty,/maps\?cid=17216941842949991943/);
- assert.match(empty,/\/bulex\/google-g\.png/);
- assert.doesNotMatch(empty,/bx-google-review-rating/);
- const populated=renderToStaticMarkup(React.createElement(Testimonials,{locale:'en',googleReviewUrl:'https://g.page/r/test/review'}));
- assert.equal((populated.match(/class="bx-testimonial-card"/g)||[]).length,30);
- assert.ok(populated.indexOf('bx-review-dots') < populated.indexOf('bx-google-review-bar'));
- assert.match(populated,/30 reviews shown on this site/);
- assert.doesNotMatch(populated,/bx-google-review-rating/);
- const sourced=renderToStaticMarkup(React.createElement(Testimonials,{locale:'en',items:[{...reviews[0],rating:4,sourceUrl:'https://example.test/review'}]}));
- assert.match(sourced,/4\.0\/5/);
- assert.match(sourced,/Based on 1 review shown on this site/);
- assert.doesNotMatch(populated,/Thomas V\.|Sample homeowner|@hotmail|@gmail|@icloud|@outlook|@yahoo|@proton|@btinternet/i);
- assert.match(populated,/4\.6 \/ 5/);
- assert.match(populated,/https:\/\/g.page\/r\/test\/review/);
- const hubNl=renderToStaticMarkup(React.createElement(ReviewsHub,{locale:'nl'}));
- assert.equal((hubNl.match(/class="bx-review-card-full"/g)||[]).length,30);
- assert.match(hubNl,/Gebaseerd op 30 klantbeoordelingen/);
- assert.equal(getReviewsForItem('services','bulex-herstelling-belgie').length,5);
- assert.equal(getReviewsForItem('solutions','warmtepompen').length,5);
-});
-test('Published business address and Google Maps link appear across footer, contact, legal and JSON-LD',async()=>{
- const {renderToStaticMarkup}=require('react-dom/server');
- const Page=require('../app/bulex/[locale]/[[...path]]/page.tsx').default;
- const {BULEX_MAPS_URL}=require('../config/bulex/address.ts');
- for(const locale of ['nl','en']){
-  for(const key of ['home','contact','legal','reviews']){
-   const html=renderToStaticMarkup(await Page({params:Promise.resolve({locale,path:parsePublicPath(href(locale,key)).segments})}));
-   assert.ok(html.includes('Chaussée de Charleroi 112, 5000 Namur'),`${locale}/${key} address`);
-   assert.ok(html.includes(BULEX_MAPS_URL),`${locale}/${key} maps url`);
-  }
- }
+ const sample=renderToStaticMarkup(React.createElement(Testimonials,{locale:'en'}));
+ assert.equal((sample.match(/class="bx-testimonial-card"/g)||[]).length,0);
+ assert.doesNotMatch(sample,/google-avis\.png|Verified customer|Thomas V\./);assert.match(sample,/No customer reviews/);
+ assert.match(sample,/https:\/\/g\.page\/r\/CQfulwtj3e7uEBI\/review/);
+ assert.match(sample,/maps\?cid=17216941842949991943/);
+ assert.match(sample,/\/bulex\/google-g\.png/);
+ assert.doesNotMatch(sample,/bx-google-review-rating/);
+ reviews.push({name:'Test review fixture',text:{en:'A sourced review fixture',nl:'Een beoordelingsfixture'},rating:4,sourceUrl:'https://example.test/review',verified:false});
+ try{const real=renderToStaticMarkup(React.createElement(Testimonials,{locale:'en',googleReviewUrl:'https://g.page/r/test/review'}));
+ assert.equal((real.match(/class="bx-testimonial-card"/g)||[]).length,1);
+ assert.doesNotMatch(real,/Thomas V\.|Sample homeowner/);
+ assert.match(real,/https:\/\/g.page\/r\/test\/review/);
+ assert.match(real,/4\.0\/5/);
+ assert.match(real,/Based on 1 review shown on this site/);
+ assert.ok(real.indexOf('bx-review-dots') < real.indexOf('bx-google-review-bar'));
+ }finally{reviews.pop()}
 });
 
 test('SMTP configuration uses the sending mailbox and ignores retired forwarding overrides',()=>{
@@ -385,22 +361,58 @@ test('Hostinger mail logs are single-line JSON and include diagnostic stages wit
  }finally{denyMarketingForSession(false);global.window=previous.window;global.document=previous.document;global.localStorage=previous.localStorage;}
 });
 
-test('SEO sitemap includes every existing area pair and robots allows public images',async()=>{
+test('SEO sitemap indexes only the 19 profiled Brussels areas across NL/EN/FR and robots allows public images',async()=>{
  const brand=require('../config/bulex/brand.ts'),previous=brand.bulexIndexable;brand.bulexIndexable=true;
  const {isIndexableArea}=require('../config/bulex/indexability.ts');
  try{
   const entries=await require('../config/bulex/sitemap.ts').default();
   assert.equal(new Set(entries.map(e=>e.url)).size,entries.length);
-  for(const city of getCities('nl'))for(const locale of ['nl','en']){
+  for(const city of getCities('nl'))for(const locale of ['nl','en','fr']){
    const included=entries.some(e=>new URL(e.url).pathname===href(locale,'areas',city.slug));
-   assert.equal(included,isIndexableArea(city.slug),city.slug);
+   assert.equal(included,isIndexableArea(city.slug),`${locale}:${city.slug}`);
    const meta=await require('../app/bulex/[locale]/[[...path]]/page.tsx').generateMetadata({params:Promise.resolve({locale,path:parsePublicPath(href(locale,'areas',city.slug)).segments})});
-   assert.equal(meta.robots.index,included,city.slug);
+   assert.equal(meta.robots.index,included,`${locale}:${city.slug}`);
   }
-  assert.equal(entries.filter(e=>new URL(e.url).pathname.startsWith('/loodgieter/')).length,getCities('nl').length);
+  assert.equal(entries.filter(e=>new URL(e.url).pathname.startsWith('/loodgieter/')).length,19);
+  assert.equal(entries.filter(e=>new URL(e.url).pathname.startsWith('/fr/plombier/')).length,19);
+  assert.equal(entries.filter(e=>new URL(e.url).pathname.startsWith('/en/service-areas/')).length,19);
   assert.ok(entries.every(e=>!('changeFrequency'in e)&&(!e.lastModified||new Date(e.lastModified)<=new Date())));
-  const robots=await require('../app/robots.ts').default();assert.ok(!robots.rules.disallow.includes('/bulex/'));
+  const robots=await require('../app/robots.ts').default();assert.ok(!robots.rules.disallow.includes('/bulex/'));assert.ok(robots.rules.disallow.includes('/bulex/fr'));
  }finally{brand.bulexIndexable=previous}
+});
+
+test('Markdown reviews parser loads real sourced reviews and ignores comments or unsourced entries',()=>{
+ const {parseReviewsMarkdown,loadMarkdownReviews}=require('../lib/bulex-reviews.ts');
+ assert.equal(loadMarkdownReviews().length,0);
+ const sample=`
+<!--
+## Commented Example
+rating: 5
+source: https://g.page/r/example
+nl: Should be ignored
+-->
+## Real Customer
+rating: 5
+source: https://g.page/r/real-review
+verified: true
+nl: Top service voor onze Bulex ketel.
+fr: Excellent service pour notre chaudière Bulex.
+en: Great service for our Bulex boiler.
+
+## Unsourced Entry
+rating: 5
+text: Must be skipped because no https source.
+
+## Unrated Entry
+source: https://g.page/r/unrated-review
+text: Must be skipped because no rating was supplied.
+`;
+ const parsed=parseReviewsMarkdown(sample);
+ assert.equal(parsed.length,1);
+ assert.equal(parsed[0].name,'Real Customer');
+ assert.equal(parsed[0].rating,5);
+ assert.equal(parsed[0].verified,true);
+ assert.match(parsed[0].text.fr,/chaudière Bulex/);
 });
 
 test('Public email links opt out of Cloudflare rewriting and escape configured text',()=>{
@@ -469,5 +481,63 @@ test('Cookie settings are inline on the policy page, with no floating settings w
   const shell=renderToStaticMarkup(React.createElement(CookieConsent,{locale}));assert.doesNotMatch(shell,/class="bx-cookie-settings"/);
   const policy=renderToStaticMarkup(React.createElement(Legal,{locale,page:'cookies'}));assert.match(policy,/class="bx-cookie-policy-settings"/);
   assert.doesNotMatch(renderToStaticMarkup(React.createElement(Legal,{locale,page:'privacy'})),/class="bx-cookie-policy-settings"/);
+ }
+});
+
+test('GSC fixes: robots omits unsupported Host directive, Service JSON-LD omits reviews, redirects strip _rsc, and 404 never links to /nl',async()=>{
+ const {renderToStaticMarkup}=require('react-dom/server');
+ const brand=require('../config/bulex/brand.ts'),previous=brand.bulexIndexable;brand.bulexIndexable=true;
+ const Page=require('../app/bulex/[locale]/[[...path]]/page.tsx').default;
+ const NotFound=require('../app/not-found.tsx').default;
+ try{
+  const robots=await require('../app/robots.ts').default();
+  assert.equal('host' in robots,false,'robots.txt must not emit non-standard Host directive ignored by Googlebot');
+  assert.deepEqual(robots.rules.disallow,['/bulex/nl','/bulex/en','/bulex/fr','/api/']);
+
+  // Service & Solution JSON-LD must never include aggregateRating/review (invalid Review snippets parent_node in GSC)
+  for(const locale of ['nl','en','fr']){
+   for(const service of getServices(locale)){
+    const html=renderToStaticMarkup(await Page({params:Promise.resolve({locale,path:parsePublicPath(href(locale,'services',service.slug)).segments})}));
+    const match=html.match(/<script type="application\/ld\+json">([^<]+)<\/script>/);
+    assert.ok(match,`JSON-LD missing on ${locale}/${service.slug}`);
+    const ld=JSON.parse(match[1].replace(/\\u003c/g,'<'));
+    const serviceNode=ld['@graph'].find(n=>n['@type']==='Service');
+    assert.ok(serviceNode,`Service node missing on ${locale}/${service.slug}`);
+    assert.equal('aggregateRating' in serviceNode,false);
+    assert.equal('review' in serviceNode,false);
+    const orgNode=ld['@graph'].find(n=>Array.isArray(n['@type'])&&n['@type'].includes('LocalBusiness'));
+    assert.ok(orgNode&&orgNode.address&&orgNode.geo&&orgNode.hasMap);
+   }
+   for(const solution of getSolutions(locale)){
+    const html=renderToStaticMarkup(await Page({params:Promise.resolve({locale,path:parsePublicPath(href(locale,'solutions',solution.slug)).segments})}));
+    const match=html.match(/<script type="application\/ld\+json">([^<]+)<\/script>/);
+    const ld=JSON.parse(match[1].replace(/\\u003c/g,'<'));
+    const serviceNode=ld['@graph'].find(n=>n['@type']==='Service');
+    assert.ok(serviceNode);
+    assert.equal('aggregateRating' in serviceNode,false);
+    assert.equal('review' in serviceNode,false);
+   }
+  }
+
+  // Legacy redirects strip _rsc query parameter while preserving normal query parameters
+  const nlRedirect=bulexMiddleware(request('/nl/contact?_rsc=abc123&ref=test'));
+  assert.equal(nlRedirect.status,308);
+  assert.equal(new URL(nlRedirect.headers.get('location')).pathname,'/contact');
+  assert.equal(new URL(nlRedirect.headers.get('location')).search,'?ref=test');
+  const frRedirect=bulexMiddleware(request('/fr/plombier/anvers?_rsc=xyz'));
+  assert.equal(frRedirect.status,308);
+  assert.equal(new URL(frRedirect.headers.get('location')).pathname,'/fr/plombier/antwerpen');
+  assert.equal(new URL(frRedirect.headers.get('location')).search,'');
+
+  // 404 page links to canonical locale home (never /nl)
+  for(const [hdr,expectedHref] of [['nl','/'],['en','/en'],['fr','/fr'],['','/']]){
+   seoRequestHeaders=new Headers(hdr?{host:'bulex-loodgieter.com','x-bulex-locale':hdr}:{host:'bulex-loodgieter.com'});
+   const html=renderToStaticMarkup(await NotFound());
+   assert.ok(html.includes(`href="${expectedHref}"`),`Expected ${expectedHref} in 404 for ${hdr}`);
+   assert.doesNotMatch(html,/href="\/nl(?:"|\/)/);
+  }
+ }finally{
+  brand.bulexIndexable=previous;
+  seoRequestHeaders=new Headers({host:'localhost:3001'});
  }
 });

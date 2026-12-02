@@ -67,6 +67,20 @@
         "title": "Cookies en externe websites",
         "text": "Google Ads wordt alleen geladen na toestemming voor advertenties om aanvragen en advertentieresultaten te meten. Google kan apparaat-, browser-, pagina- en advertentie-interactiegegevens verwerken en advertentieopslag gebruiken. Weiger of trek toestemming in via Cookie-instellingen; formulieren blijven beschikbaar. Google verwerkt gegevens volgens https://policies.google.com/privacy. Er is geen Google Analytics-tag geïnstalleerd."
       }
+    ],
+    "fr": [
+      {
+        "title": "Données collectées",
+        "text": "Lorsque vous soumettez une demande de contact ou de devis, nous traitons uniquement les données que vous fournissez : nom, adresse e-mail, numéro de téléphone, adresse d’intervention, service souhaité, description et pièces jointes éventuelles."
+      },
+      {
+        "title": "Finalité et conservation",
+        "text": "Ces informations servent exclusivement à répondre à votre demande, préparer un devis ou planifier une intervention de chauffage ou de plomberie. Elles ne sont jamais vendues à des tiers et sont conservées uniquement le temps nécessaire au suivi légal et commercial."
+      },
+      {
+        "title": "Vos droits RGPD",
+        "text": "Conformément au RGPD et à la législation belge, vous pouvez demander l’accès, la rectification ou la suppression de vos données en contactant notre équipe. Vous disposez également d’un droit de recours auprès de l’Autorité de protection des données (APD)."
+      }
     ]
   },
   "cookies": {
@@ -121,6 +135,16 @@
         "title": "Uw taalkeuze",
         "text": "Wanneer u EN of NL kiest, onthoudt de first-partycookie BULEX_LOCALE deze keuze maximaal 180 dagen. De cookie bevat alleen de gekozen taal en dient om uw aangevraagde taalvoorkeur toe te passen. Nederlands is de standaardtaal op het algemene websiteadres. Engelse pagina’s gebruiken het voorvoegsel /en. Detectie van de browsertaal kan bezoekers van de startpagina naar Engels leiden, tenzij u Nederlands heeft gekozen. U kunt de taal via de koptekst wijzigen of de cookie verwijderen in uw browserinstellingen."
       }
+    ],
+    "fr": [
+      {
+        "title": "Cookies strictement nécessaires",
+        "text": "Ce site utilise un stockage technique minimal pour mémoriser votre choix de langue et vos préférences de confidentialité pendant une durée maximale de six mois."
+      },
+      {
+        "title": "Mesure publicitaire soumise à consentement",
+        "text": "Les balises Google Ads ne sont chargées qu’après votre consentement explicite. Vous pouvez refuser ou retirer votre consentement à tout moment tout en continuant à utiliser le site et les formulaires normalement."
+      }
     ]
   },
   "terms": {
@@ -166,6 +190,16 @@
       {
         "title": "Consumentenrechten en geschillen",
         "text": "Deze websitevoorwaarden beperken geen dwingende consumentenrechten. Lees Consumenteninformatie over aanvragen, klachten en herroeping. Dwingend recht gaat voor bij tegenstrijdigheid. Contacteer de exploitant over een dienstprobleem met de offerte- of factuurreferentie."
+      }
+    ],
+    "fr": [
+      {
+        "title": "Objet du site",
+        "text": "Ce site présente les services de chauffage Bulex et de plomberie en Belgique. Les textes, guides et fourchettes de prix sont fournis à titre informatif ; l’envoi d’un formulaire ne constitue pas une commande payante ni un rendez-vous confirmé."
+      },
+      {
+        "title": "Devis et disponibilité",
+        "text": "Chaque intervention ou installation fait l’objet d’une confirmation de disponibilité et d’un accord clair sur la portée des travaux avant exécution."
       }
     ]
   },
@@ -213,6 +247,16 @@
         "title": "Klachten en buitengerechtelijke oplossing",
         "text": "Contacteer de exploitant met naam, dienstadres, offerte- of factuurreferentie, datum, probleemomschrijving en gewenste oplossing. Voeg zo nodig foto’s toe. Lukt een rechtstreekse oplossing niet, dan geeft de Belgische Consumentenombudsdienst informatie over buitengerechtelijke procedures. Dwingende rechten en toegang tot bevoegde rechtbanken blijven behouden."
       }
+    ],
+    "fr": [
+      {
+        "title": "Devis transparents et droit de rétractation",
+        "text": "Avant toute prestation, nous précisons la nature de l’intervention et les conditions tarifaires. Conformément au Code de droit économique belge, des règles spécifiques s’appliquent aux réparations urgentes demandées expressément par le consommateur."
+      },
+      {
+        "title": "Réclamations et médiation",
+        "text": "Pour toute question ou réclamation après une intervention, contactez notre équipe en priorité. En cas de litige non résolu, le Service de Médiation pour le Consommateur (consumerombudsman.be) reste compétent."
+      }
     ]
   },
   "accessibility": {
@@ -242,6 +286,16 @@
       {
         "title": "Voortdurende verbetering",
         "text": "Bij wijzigingen aan inhoud en componenten houden we rekening met toegankelijkheid. Automatische controles bewijzen geen volledige conformiteit. Feedback over toetsenbord, contrast, tekstgrootte of documenten helpt barrières vinden die nader getest moeten worden."
+      }
+    ],
+    "fr": [
+      {
+        "title": "Navigation accessible",
+        "text": "Ce site est conçu pour être lisible sur mobile et ordinateur, navigable au clavier et compatible avec les lecteurs d’écran."
+      },
+      {
+        "title": "Signaler un obstacle",
+        "text": "Si vous rencontrez une difficulté d’accès à une page ou un formulaire, contactez-nous par téléphone ou par e-mail afin que nous puissions vous aider directement."
       }
     ]
   }
