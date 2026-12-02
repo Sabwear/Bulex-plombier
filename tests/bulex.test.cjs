@@ -139,25 +139,41 @@ test('Legacy conversion events are blocked without valid marketing consent',()=>
   stored=null;trackFormSubmitConversion();assert.equal(calls.length,1);
  }finally{global.window=originalWindow;global.localStorage=originalStorage}
 });
-test('Reviews require a source and display an honest empty state',()=>{
- const React=require('react'),{renderToStaticMarkup}=require('react-dom/server'),Testimonials=require('../components/bulex/Testimonials.tsx').default;
+test('Customer reviews display all 30 published entries and keep an honest empty state when overridden',()=>{
+ const React=require('react'),{renderToStaticMarkup}=require('react-dom/server');
+ const Testimonials=require('../components/bulex/Testimonials.tsx').default;
+ const ReviewsHub=require('../components/bulex/ReviewsHub.tsx').default;
  const {reviews}=require('../config/bulex/content.ts');
- const sample=renderToStaticMarkup(React.createElement(Testimonials,{locale:'en'}));
- assert.equal((sample.match(/class="bx-testimonial-card"/g)||[]).length,0);
- assert.doesNotMatch(sample,/google-avis\.png|Verified customer|Thomas V\./);assert.match(sample,/No customer reviews/);
- assert.match(sample,/https:\/\/g\.page\/r\/CQfulwtj3e7uEBI\/review/);
- assert.match(sample,/maps\?cid=17216941842949991943/);
- assert.match(sample,/\/bulex\/google-g\.png/);
- assert.doesNotMatch(sample,/bx-google-review-rating/);
- reviews.push({name:'Test review fixture',text:{en:'A sourced review fixture',nl:'Een beoordelingsfixture'},rating:4,sourceUrl:'https://example.test/review',verified:false});
- try{const real=renderToStaticMarkup(React.createElement(Testimonials,{locale:'en',googleReviewUrl:'https://g.page/r/test/review'}));
- assert.equal((real.match(/class="bx-testimonial-card"/g)||[]).length,1);
- assert.doesNotMatch(real,/Thomas V\.|Sample homeowner/);
- assert.match(real,/https:\/\/g.page\/r\/test\/review/);
- assert.match(real,/4\.0\/5/);
- assert.match(real,/Based on 1 review shown on this site/);
- assert.ok(real.indexOf('bx-review-dots') < real.indexOf('bx-google-review-bar'));
- }finally{reviews.pop()}
+ const {getReviewSummary,getReviewsForItem}=require('../config/bulex/reviews.ts');
+ assert.equal(reviews.length,30);
+ const summary=getReviewSummary(reviews);
+ assert.equal(summary.count,30);
+ assert.equal(summary.average,4.6);
+ for(const r of reviews){assert.doesNotMatch(r.name,/@/);assert.ok(r.subject&&r.body&&r.date&&r.text.nl&&r.text.en&&r.text.fr);}
+ const empty=renderToStaticMarkup(React.createElement(Testimonials,{locale:'en',items:[]}));
+ assert.equal((empty.match(/class="bx-testimonial-card"/g)||[]).length,0);
+ assert.doesNotMatch(empty,/google-avis\.png|Verified customer|Thomas V\./);assert.match(empty,/No customer reviews/);
+ assert.match(empty,/https:\/\/g\.page\/r\/CQfulwtj3e7uEBI\/review/);
+ assert.match(empty,/maps\?cid=17216941842949991943/);
+ assert.match(empty,/\/bulex\/google-g\.png/);
+ assert.doesNotMatch(empty,/bx-google-review-rating/);
+ const populated=renderToStaticMarkup(React.createElement(Testimonials,{locale:'en',googleReviewUrl:'https://g.page/r/test/review'}));
+ assert.equal((populated.match(/class="bx-testimonial-card"/g)||[]).length,30);
+ assert.ok(populated.indexOf('bx-review-dots') < populated.indexOf('bx-google-review-bar'));
+ assert.match(populated,/30 reviews shown on this site/);
+ assert.doesNotMatch(populated,/bx-google-review-rating/);
+ assert.match(populated,/4\.6 \/ 5/);
+ assert.match(populated,/https:\/\/g\.page\/r\/test\/review/);
+ const sourced=renderToStaticMarkup(React.createElement(Testimonials,{locale:'en',items:[{...reviews[0],rating:4,sourceUrl:'https://example.test/review'}]}));
+ assert.match(sourced,/4\.0\/5/);
+ assert.match(sourced,/Based on 1 review shown on this site/);
+ for(const locale of ['nl','en','fr']){
+  const hub=renderToStaticMarkup(React.createElement(ReviewsHub,{locale}));
+  assert.equal((hub.match(/class="bx-review-card-full"/g)||[]).length,30,locale);
+ }
+ assert.equal(getReviewsForItem('services','bulex-herstelling-belgie').length,5);
+ assert.equal(getReviewsForItem('services','reparation-bulex-belgique').length,5);
+ assert.equal(getReviewsForItem('solutions','warmtepompen').length,5);
 });
 
 test('SMTP configuration uses the sending mailbox and ignores retired forwarding overrides',()=>{

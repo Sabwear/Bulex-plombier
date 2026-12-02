@@ -1,11 +1,12 @@
 import EmailLink from '@/components/bulex/EmailLink';
 import { BULEX_GEO, BULEX_MAPS_URL, BULEX_POSTAL_ADDRESS, getBusinessAddress } from '@/config/bulex/address';
+import ReviewsHub, { ItemReviewsSection } from '@/components/bulex/ReviewsHub';
+import { getReviewsForItem } from '@/config/bulex/reviews';
 import { isIndexableArea } from '@/config/bulex/indexability';
 import { getPublicPhoneE164Digits, getPublicPhoneDisplay, getPublicPhoneTelHref, getWhatsAppE164Digits } from '@/config/public-phone';
 import { getBulexOrigin } from '@/config/bulex/request-origin';
 import { googleBusinessProfileUrl } from '@/config/bulex/google-business';
 import { mainMeta, metaSummary } from '@/config/bulex/seo';
-import Testimonials from '@/components/bulex/Testimonials';
 import BlogIndex from '@/components/bulex/BlogIndex';
 import BlogArticle from '@/components/bulex/BlogArticle';
 import { getPublishedBlogPosts, getScheduledBlogPosts } from '@/config/bulex/blog';
@@ -188,6 +189,11 @@ export default async function Page({ params }: Props) {
   const cityName = city ? localizedCityName(city.slug, city.name, locale) : '';
   const article = key === 'blog' && slug ? getAdvice(locale).find((a) => a.slug === slug) : undefined;
   const mdReviews = key === 'home' || key === 'reviews' ? loadMarkdownReviews() : [];
+  const itemReviews = service
+    ? getReviewsForItem('services', service.slug)
+    : solution
+      ? getReviewsForItem('solutions', solution.slug)
+      : [];
   const intro =
     service?.short ||
     solution?.short ||
@@ -352,55 +358,58 @@ export default async function Page({ params }: Props) {
                   </>
                 )}
                 {(service || solution) && (
-                  <div className="bx-detail-grid">
-                    <div className="bx-prose">
-                      {solution && (
-                        <div className="bx-detail-image">
-                          <Image src={`/bulex/${solution.image}.webp`} alt={`Bulex ${solution.title}`} fill sizes="(max-width:700px) 90vw, 650px" />
-                        </div>
-                      )}
-                      <h2>
-                        {locale === 'nl'
-                          ? 'Een aanpak op maat van uw woning'
-                          : locale === 'fr'
-                            ? 'Une approche adaptée à votre logement'
-                            : 'Care that suits your home'}
-                      </h2>
-                      {(service || solution)!.body.map((p) => (
-                        <p key={p}>{p}</p>
-                      ))}
-                      {(service || solution) && (
-                        <Editorial locale={locale} topic={(service ? 'service-' : 'solution-') + (service || solution)!.index} compact />
-                      )}
-                      {solution && <ProductDetails locale={locale} category={solution.index} />}
-                      {service && [0, 1, 2, 3, 4].includes(service.index) && (
-                        <ProductDetails locale={locale} category={service.index === 4 ? 2 : service.index === 3 ? 3 : 0} />
-                      )}
-                      {service && [0, 5].includes(service.index) && <FaultDetails locale={locale} />}
-                      <h2>
-                        {locale === 'nl'
-                          ? 'Uw aanvraag voorbereiden'
-                          : locale === 'fr'
-                            ? 'Préparer votre demande'
-                            : 'Preparing your enquiry'}
-                      </h2>
-                      <p>{t.faqItems[3][1]}</p>
-                      <Checklist items={t.advantages.slice(0, 3)} />
-                    </div>
-                    <aside className="bx-sidebar">
-                      <h2>{t.ctaTitle}</h2>
-                      <p>{t.availability}</p>
-                      <Actions locale={locale} />
-                      <h2 style={{ marginTop: 30 }}>{t.nav[1]}</h2>
-                      <nav>
-                        {getServices(locale).map((s) => (
-                          <Link key={s.slug} href={href(locale, 'services', s.slug)}>
-                            {s.title}
-                          </Link>
+                  <>
+                    <div className="bx-detail-grid">
+                      <div className="bx-prose">
+                        {solution && (
+                          <div className="bx-detail-image">
+                            <Image src={`/bulex/${solution.image}.webp`} alt={`Bulex ${solution.title}`} fill sizes="(max-width:700px) 90vw, 650px" />
+                          </div>
+                        )}
+                        <h2>
+                          {locale === 'nl'
+                            ? 'Een aanpak op maat van uw woning'
+                            : locale === 'fr'
+                              ? 'Une approche adaptée à votre logement'
+                              : 'Care that suits your home'}
+                        </h2>
+                        {(service || solution)!.body.map((p) => (
+                          <p key={p}>{p}</p>
                         ))}
-                      </nav>
-                    </aside>
-                  </div>
+                        {(service || solution) && (
+                          <Editorial locale={locale} topic={(service ? 'service-' : 'solution-') + (service || solution)!.index} compact />
+                        )}
+                        {solution && <ProductDetails locale={locale} category={solution.index} />}
+                        {service && [0, 1, 2, 3, 4].includes(service.index) && (
+                          <ProductDetails locale={locale} category={service.index === 4 ? 2 : service.index === 3 ? 3 : 0} />
+                        )}
+                        {service && [0, 5].includes(service.index) && <FaultDetails locale={locale} />}
+                        <h2>
+                          {locale === 'nl'
+                            ? 'Uw aanvraag voorbereiden'
+                            : locale === 'fr'
+                              ? 'Préparer votre demande'
+                              : 'Preparing your enquiry'}
+                        </h2>
+                        <p>{t.faqItems[3][1]}</p>
+                        <Checklist items={t.advantages.slice(0, 3)} />
+                      </div>
+                      <aside className="bx-sidebar">
+                        <h2>{t.ctaTitle}</h2>
+                        <p>{t.availability}</p>
+                        <Actions locale={locale} />
+                        <h2 style={{ marginTop: 30 }}>{t.nav[1]}</h2>
+                        <nav>
+                          {getServices(locale).map((s) => (
+                            <Link key={s.slug} href={href(locale, 'services', s.slug)}>
+                              {s.title}
+                            </Link>
+                          ))}
+                        </nav>
+                      </aside>
+                    </div>
+                    <ItemReviewsSection locale={locale} title={title} items={itemReviews} />
+                  </>
                 )}
                 {isContact && (
                   <div className="bx-contact-grid">
@@ -517,10 +526,9 @@ export default async function Page({ params }: Props) {
                 )}
                 {isContact && <Editorial locale={locale} topic={key} />}
                 {key === 'reviews' && (
-                  <Testimonials
+                  <ReviewsHub
                     locale={locale}
                     googleReviewUrl={process.env.NEXT_PUBLIC_GOOGLE_REVIEW_URL}
-                    initialReviews={mdReviews}
                   />
                 )}
                 {key === 'faq' && (

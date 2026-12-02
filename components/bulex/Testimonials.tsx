@@ -1,25 +1,57 @@
 'use client';
 import { useCallback, useEffect, useRef, useState, type PointerEvent } from 'react';
+import Link from '@/components/bulex/BulexLink';
 import { Star } from 'lucide-react';
+import GoogleReviewActions from './GoogleReviewActions';
 import { reviews } from '@/config/bulex/content';
 import { getSourcedReviewRatings } from '@/config/bulex/google-business';
-import type { BulexLocale } from '@/config/bulex/routes';
+import {
+  formatReviewDate,
+  getReviewSummary,
+  getReviewTargetHref,
+  getReviewTargetLabel,
+  type CustomerReview,
+} from '@/config/bulex/reviews';
+import { href, type BulexLocale } from '@/config/bulex/routes';
 import type { ReviewEntry } from '@/lib/bulex-reviews';
-import GoogleReviewActions from './GoogleReviewActions';
+
+type CarouselReview = {
+  id?: string;
+  name: string;
+  rating: number;
+  subject?: string;
+  date?: string;
+  lang?: 'en' | 'nl' | 'fr';
+  text: Record<BulexLocale, string>;
+  sourceUrl?: string;
+  verified?: boolean;
+  itemSlug?: string;
+  targetKind?: 'services' | 'solutions';
+};
 
 export default function Testimonials({
   locale,
   googleReviewUrl,
+  items,
   initialReviews = [],
 }: {
   locale: BulexLocale;
   googleReviewUrl?: string;
+  items?: CustomerReview[];
   initialReviews?: ReviewEntry[];
 }) {
   const nl = locale === 'nl';
   const fr = locale === 'fr';
-  const entries = [...initialReviews, ...reviews].filter((r) => /^https:\/\//.test(r.sourceUrl));
-  const ratings = getSourcedReviewRatings(entries);
+  const baseItems: CarouselReview[] =
+    items !== undefined
+      ? items
+      : [
+          ...initialReviews.filter((r) => /^https:\/\//.test(r.sourceUrl)),
+          ...reviews,
+        ];
+  const entries = baseItems.filter((r) => r.name && r.text?.[locale]);
+  const summary = getReviewSummary(entries);
+  const sourcedRatings = getSourcedReviewRatings(entries);
   const track = useRef<HTMLDivElement>(null);
   const stops = useRef<number[]>([0]);
   const suppressClick = useRef(false);
@@ -47,6 +79,7 @@ export default function Testimonials({
     if (!el) return;
     const measure = () => {
       const cards = Array.from(el.children) as HTMLElement[];
+      if (!cards.length) return;
       const columns = Number(getComputedStyle(el).getPropertyValue('--review-columns')) || 1;
       const max = el.scrollWidth - el.clientWidth;
       const positions = cards
@@ -127,7 +160,7 @@ export default function Testimonials({
                 ? 'Aucun avis client n’a encore été publié sur ce site.'
                 : 'No customer reviews have been published on this website yet.'}
           </p>
-          <GoogleReviewActions locale={locale} ratings={ratings} reviewUrl={googleReviewUrl} />
+          <GoogleReviewActions locale={locale} ratings={sourcedRatings} reviewUrl={googleReviewUrl} />
         </div>
       </section>
     );
@@ -137,6 +170,16 @@ export default function Testimonials({
     <section className="bx-reviews" id="customer-reviews" aria-labelledby="bx-review-title">
       <div className="bx-container bx-testimonial-layout">
         <div className="bx-review-intro">
+          <div className="bx-review-aggregate">
+            <strong>{summary.average.toFixed(1)} / 5</strong>
+            <span>
+              {nl
+                ? `(${summary.count} beoordelingen)`
+                : fr
+                  ? `(${summary.count} avis)`
+                  : `(${summary.count} reviews)`}
+            </span>
+          </div>
           <h2 id="bx-review-title">
             {nl ? 'Onze klanten aan het woord' : fr ? 'Ce que disent nos clients' : 'Our customers recommend us'}
           </h2>
@@ -147,6 +190,11 @@ export default function Testimonials({
                 ? 'Chauffage, entretien et dépannage réalisés avec soin pour votre logement.'
                 : 'Heating, installation and repairs with care for your home.'}
           </p>
+          <div className="bx-review-intro-links">
+            <Link href={href(locale, 'reviews')} className="bx-google-review">
+              {nl ? 'Alle beoordelingen bekijken' : fr ? 'Voir tous les avis' : 'View all reviews'}
+            </Link>
+          </div>
         </div>
         <div
           className="bx-testimonial-carousel"
@@ -168,7 +216,7 @@ export default function Testimonials({
               nl
                 ? 'Veeg, sleep of gebruik de pijltjestoetsen om beoordelingen te bekijken'
                 : fr
-                  ? 'Glissez ou utilisez les flèches pour parcourir les avis'
+                  ? 'Faites glisser ou utilisez les flèches pour parcourir les avis'
                   : 'Swipe, drag or use arrow keys to browse reviews'
             }
             onKeyDown={(e) => {
@@ -210,28 +258,55 @@ export default function Testimonials({
               );
             }}
           >
-            {entries.map((r, i) => (
-              <article key={r.name + i} className="bx-testimonial-card" aria-roledescription="slide" aria-label={`${i + 1} / ${entries.length}`}>
-                <div className="bx-review-stars" aria-label={`${r.rating}/5`}>
-                  {Array.from({ length: Math.min(5, Math.max(0, r.rating)) }, (_, j) => (
-                    <Star key={j} size={16} />
-                  ))}
-                </div>
-                <blockquote>“{r.text[locale] || r.text.nl || r.text.en}”</blockquote>
-                <div className="bx-review-author">
-                  {r.sourceUrl ? (
-                    <a href={r.sourceUrl} target="_blank" rel="noopener noreferrer">
-                      {r.name}
-                    </a>
-                  ) : (
-                    <strong>{r.name}</strong>
+            {entries.map((r, i) => {
+              const safeRating = Math.min(5, Math.max(0, Math.round(r.rating)));
+              return (
+                <article
+                  key={r.id || r.name + i}
+                  className="bx-testimonial-card"
+                  aria-roledescription="slide"
+                  aria-label={`${i + 1} / ${entries.length}`}
+                >
+                  <div className="bx-review-card-head">
+                    <div className="bx-review-stars" aria-label={`${safeRating}/5`}>
+                      {Array.from({ length: 5 }, (_, j) => (
+                        <Star key={j} size={15} className={j < safeRating ? 'is-filled' : 'is-empty'} />
+                      ))}
+                    </div>
+                    {r.date && <time dateTime={r.date}>{formatReviewDate(r.date, locale)}</time>}
+                  </div>
+                  {r.subject && (
+                    <strong className="bx-review-subject" lang={r.lang}>
+                      {r.subject}
+                    </strong>
                   )}
-                  {r.verified && (
-                    <span>{nl ? 'Geverifieerde klant' : fr ? 'Client vérifié' : 'Verified customer'}</span>
-                  )}
-                </div>
-              </article>
-            ))}
+                  <blockquote lang={r.lang}>“{r.text[locale]}”</blockquote>
+                  <div className="bx-review-author">
+                    {r.sourceUrl ? (
+                      <a href={r.sourceUrl} target="_blank" rel="noopener noreferrer">
+                        {r.name}
+                      </a>
+                    ) : (
+                      <strong>{r.name}</strong>
+                    )}
+                    {r.itemSlug && r.targetKind ? (
+                      <Link
+                        href={getReviewTargetHref({ itemSlug: r.itemSlug, targetKind: r.targetKind }, locale)}
+                        className="bx-review-service-pill"
+                      >
+                        {getReviewTargetLabel({ itemSlug: r.itemSlug }, locale)}
+                      </Link>
+                    ) : (
+                      r.verified && (
+                        <span>
+                          {nl ? 'Geverifieerde klant' : fr ? 'Client vérifié' : 'Verified customer'}
+                        </span>
+                      )
+                    )}
+                  </div>
+                </article>
+              );
+            })}
           </div>
           <div className="bx-review-dots" aria-label={nl ? 'Beoordelingspagina’s' : fr ? 'Pages d’avis' : 'Review pages'}>
             {Array.from({ length: pages }, (_, i) => (
@@ -253,7 +328,12 @@ export default function Testimonials({
             ))}
           </div>
         </div>
-        <GoogleReviewActions locale={locale} ratings={ratings} reviewUrl={googleReviewUrl} />
+        <GoogleReviewActions
+          locale={locale}
+          ratings={sourcedRatings}
+          reviewUrl={googleReviewUrl}
+          displayedCount={summary.count}
+        />
       </div>
     </section>
   );

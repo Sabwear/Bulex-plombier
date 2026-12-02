@@ -267,10 +267,4 @@ export function getSolutions(locale: BulexLocale) {
   }));
 }
 
-export const reviews: {
-  name: string;
-  text: Record<BulexLocale, string>;
-  rating: number;
-  sourceUrl: string;
-  verified: boolean;
-}[] = [];
+export { customerReviews as reviews } from './reviews';
