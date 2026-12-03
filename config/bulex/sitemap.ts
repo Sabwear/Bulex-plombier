@@ -1,4 +1,4 @@
-import { isIndexableArea } from '@/config/bulex/indexability';
+import { isIndexableAdvice, isIndexableArea } from '@/config/bulex/indexability';
 import { getBulexOrigin } from '@/config/bulex/request-origin';
 import { bulexIndexable } from '@/config/bulex/brand';
 import { getAdvice } from '@/config/bulex/advice';
@@ -27,7 +27,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       ...getAllSlugsNl()
         .filter(isIndexableArea)
         .map((slug) => href(locale, 'areas', slug)),
-      ...getAdvice(locale).map((article) => href(locale, 'blog', article.slug)),
+      ...getAdvice(locale)
+        .filter(isIndexableAdvice)
+        .map((article) => href(locale, 'blog', article.slug)),
     );
 
     const articles = getAdvice(locale);

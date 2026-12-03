@@ -19,7 +19,7 @@ export default function Home({
   const t = copy[locale];
   const configuredUrl = process.env.NEXT_PUBLIC_GOOGLE_REVIEW_URL;
   const reviewUrl = configuredUrl && /^https:\/\//.test(configuredUrl) ? configuredUrl : undefined;
-  const featuredCities = ['brussel', 'antwerpen', 'gent'] as const;
+  const featuredCities = ['brussel', 'anderlecht', 'ixelles', 'schaerbeek', 'uccle', 'woluwe-saint-lambert'] as const;
 
   return (
     <>

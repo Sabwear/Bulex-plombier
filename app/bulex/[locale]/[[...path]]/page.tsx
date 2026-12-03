@@ -2,7 +2,7 @@ import EmailLink from '@/components/bulex/EmailLink';
 import { BULEX_GEO, BULEX_MAPS_URL, BULEX_POSTAL_ADDRESS, getBusinessAddress } from '@/config/bulex/address';
 import ReviewsHub, { ItemReviewsSection } from '@/components/bulex/ReviewsHub';
 import { getReviewsForItem } from '@/config/bulex/reviews';
-import { isIndexableArea } from '@/config/bulex/indexability';
+import { isIndexableAdvice, isIndexableArea } from '@/config/bulex/indexability';
 import { getPublicPhoneE164Digits, getPublicPhoneDisplay, getPublicPhoneTelHref, getWhatsAppE164Digits } from '@/config/public-phone';
 import { getBulexOrigin } from '@/config/bulex/request-origin';
 import { googleBusinessProfileUrl } from '@/config/bulex/google-business';
@@ -146,7 +146,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       },
     },
     robots: {
-      index: bulexIndexable && (r.key !== 'areas' || !r.slug || isIndexableArea(r.slug)),
+      index:
+        bulexIndexable &&
+        (r.key !== 'areas' || !r.slug || isIndexableArea(r.slug)) &&
+        (r.key !== 'blog' || !r.slug || isIndexableAdvice({ blogPost: article?.blogPost })),
       follow: true,
     },
     openGraph: {
@@ -452,11 +455,14 @@ export default async function Page({ params }: Props) {
                     <Editorial locale={locale} topic="areas" />
                     <AreaList
                       locale={locale}
-                      cities={getCities('nl').map((c) => ({
-                        slug: c.slug,
-                        name: localizedCityName(c.slug, c.name, locale),
-                        postal_code: c.postal_code,
-                      }))}
+                      cities={getCities('nl')
+                        .slice()
+                        .sort((a, b) => Number(isIndexableArea(b.slug)) - Number(isIndexableArea(a.slug)))
+                        .map((c) => ({
+                          slug: c.slug,
+                          name: localizedCityName(c.slug, c.name, locale),
+                          postal_code: c.postal_code,
+                        }))}
                     />
                   </>
                 )}

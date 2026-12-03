@@ -552,6 +552,21 @@ test('GSC fixes: robots omits unsupported Host directive, Service JSON-LD omits 
    assert.ok(html.includes(`href="${expectedHref}"`),`Expected ${expectedHref} in 404 for ${hdr}`);
    assert.doesNotMatch(html,/href="\/nl(?:"|\/)/);
   }
+
+  // Thin legacy advice stubs (~25-32 words) stay live with noindex and are excluded from sitemap.xml
+  const {isIndexableAdvice}=require('../config/bulex/indexability.ts');
+  const {generateMetadata}=require('../app/bulex/[locale]/[[...path]]/page.tsx');
+  const sitemapEntries=await require('../config/bulex/sitemap.ts').default();
+  for(const locale of ['nl','en','fr']){
+   for(const article of getAdvice(locale)){
+    const urlPath=href(locale,'blog',article.slug);
+    const inSitemap=sitemapEntries.some(e=>new URL(e.url).pathname===urlPath);
+    const expected=isIndexableAdvice(article);
+    assert.equal(inSitemap,expected,`${locale}:${article.slug} sitemap`);
+    const meta=await generateMetadata({params:Promise.resolve({locale,path:parsePublicPath(urlPath).segments})});
+    assert.equal(meta.robots.index,expected,`${locale}:${article.slug} robots.index`);
+   }
+  }
  }finally{
   brand.bulexIndexable=previous;
   seoRequestHeaders=new Headers({host:'localhost:3001'});

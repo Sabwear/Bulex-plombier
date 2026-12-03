@@ -13,3 +13,12 @@ export function isIndexableArea(slug: string): boolean {
   const key = slug === 'brussel' ? 'bruxelles-ville' : slug;
   return profiledAreaKeys.has(key);
 }
+
+/**
+ * Only index advice articles backed by a full published guide (`blogPost`).
+ * Short legacy advice stubs (~25-35 words) stay accessible to visitors with `noindex, follow`
+ * and are excluded from sitemap.xml to prevent thin-content / Discovered-not-indexed dilution.
+ */
+export function isIndexableAdvice(article: { blogPost?: unknown }): boolean {
+  return Boolean(article.blogPost);
+}
