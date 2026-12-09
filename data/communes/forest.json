@@ -20,7 +20,7 @@
   ],
   "services": [
     "Dépannage plomberie urgence",
-    "Remplacement chaudière Vaillant",
+    "Remplacement chaudière Bulex",
     "Entretien chaudière annuel",
     "Réparation fuite d'eau",
     "Installation sanitaire complète",
@@ -33,13 +33,16 @@
   ],
   "faq": [
     {
-      "q": "Intervenez-vous dans tout Forest ?",
-      "a": "Oui, nous couvrons l'ensemble de Forest, du quartier de l'Altitude 100 au Parc de Forest."
+      "q": "Intervenez-vous d’Altitude 100 jusqu’au bas de Forest (1190) ?",
+      "a": "Oui, nous assurons l’entretien Bulex, le dépannage chauffage et la plomberie dans tout Forest selon disponibilité."
     },
     {
-      "q": "Quel délai pour une urgence plomberie à Forest ?",
-      "a": "Nous intervenons en moyenne en 30 minutes pour les urgences à Forest."
+      "q": "Que faire si les radiateurs des étages supérieurs chauffent mal à Forest ?",
+      "a": "Relevez la pression à froid sur votre chaudière Bulex et décrivez les étages concernés afin de préparer un contrôle complet du circuit."
     }
   ],
-  "last_updated": "2026-03-05T00:00:00Z"
+  "last_updated": "2026-12-09T00:00:00Z",
+  "overview": "Forest (1190) présente un fort dénivelé entre les maisons Art déco d’Altitude 100 et du Parc Duden et les quartiers plus bas vers l’abbaye et Wiels. Cette topographie influence directement la pression statique d’eau et l’évacuation en sous-sol.",
+  "heatingNotes": "Dans les maisons hautes de Forest, l’équilibrage hydraulique des radiateurs et le bon réglage du circulateur Bulex sont essentiels pour chauffer uniformément les derniers étages.",
+  "plumbingNotes": "Les caves des rues basses sont plus exposées aux refoulements d’égout et à l’humidité, tandis que les conduites Art déco anciennes demandent des réparations soignées."
 }

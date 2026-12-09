@@ -20,7 +20,7 @@
   ],
   "services": [
     "Dépannage plomberie urgence",
-    "Remplacement chaudière Vaillant",
+    "Remplacement chaudière Bulex",
     "Entretien chaudière annuel",
     "Réparation fuite d'eau",
     "Installation sanitaire complète",
@@ -33,13 +33,16 @@
   ],
   "faq": [
     {
-      "q": "Desservez-vous tout Auderghem ?",
-      "a": "Oui, nous intervenons dans l'ensemble d'Auderghem, y compris les quartiers proches de la Forêt de Soignes et du Rouge-Cloître."
+      "q": "Intervenez-vous partout à Auderghem (1160), y compris près du Rouge-Cloître ?",
+      "a": "Oui, nous planifions les entretiens, dépannages et remplacements Bulex dans toute la commune d’Auderghem selon les disponibilités."
     },
     {
-      "q": "Quel délai pour une intervention à Auderghem ?",
-      "a": "Nous intervenons en moyenne en 35 minutes à Auderghem, selon la disponibilité de nos équipes."
+      "q": "Proposez-vous des devis pour remplacer une chaudière de villa à Auderghem ?",
+      "a": "Oui. Indiquez la surface, le type d’émetteurs (radiateurs ou sol) et le modèle actuel pour préparer l’évaluation."
     }
   ],
-  "last_updated": "2026-03-05T00:00:00Z"
+  "last_updated": "2026-12-09T00:00:00Z",
+  "overview": "Auderghem (1160) réunit de grandes villas en lisière de la Forêt de Soignes et du Rouge-Cloître, des maisons unifamiliales des années 60-70 et des appartements récents le long du Boulevard du Souverain. Les circuits étendus sur plusieurs niveaux nécessitent un équilibrage rigoureux et un dimensionnement adapté.",
+  "heatingNotes": "Dans les villas et maisons familiales d’Auderghem, l’entretien biennal porte souvent sur des chaudières Bulex à haut débit ou avec ballon intégré (Isotwin Condens), ainsi que sur des projets de pompe à chaleur GeniaAir.",
+  "plumbingNotes": "La proximité forestière expose les caves à l’humidité et les évacuations extérieures aux racines, tandis que les conduites sanitaires des années 70 gagnent à être contrôlées au niveau du réducteur de pression."
 }

@@ -20,7 +20,7 @@
   ],
   "services": [
     "Dépannage plomberie urgence",
-    "Remplacement chaudière Vaillant",
+    "Remplacement chaudière Bulex",
     "Entretien chaudière annuel",
     "Réparation fuite d'eau",
     "Remplacement tuyauterie vétuste",
@@ -33,17 +33,16 @@
   ],
   "faq": [
     {
-      "q": "Intervenez-vous dans tout Schaerbeek ?",
-      "a": "Oui, nous couvrons l'ensemble de Schaerbeek, du quartier Helmet à la Place Colignon en passant par le Parc Josaphat."
+      "q": "Intervenez-vous dans tout Schaerbeek (1030), d’Helmet à Diamant ?",
+      "a": "Oui, nous couvrons toute la commune de Schaerbeek pour l’entretien Bulex obligatoire, le dépannage et la plomberie selon disponibilité."
     },
     {
-      "q": "Pouvez-vous remplacer les tuyaux en plomb à Schaerbeek ?",
-      "a": "Oui, nous réalisons le remplacement de tuyauterie en plomb par des matériaux modernes conformes aux normes sanitaires actuelles."
-    },
-    {
-      "q": "Quel est le coût d'un entretien de chaudière Vaillant à Schaerbeek ?",
-      "a": "Le tarif d'un entretien annuel dépend du modèle. Contactez-nous pour un devis personnalisé sans engagement."
+      "q": "Quel est le coût d’un entretien de chaudière Bulex à Schaerbeek ?",
+      "a": "Un entretien périodique gaz avec attestation officielle démarre généralement autour de 110 € à 150 € HTVA selon le modèle et la configuration ; un devis précis vous est confirmé avant passage."
     }
   ],
-  "last_updated": "2026-03-05T00:00:00Z"
+  "last_updated": "2026-12-09T00:00:00Z",
+  "overview": "Schaerbeek (1030) réunit de vastes maisons bourgeoises Art déco autour du Parc Josaphat et de Diamant, des maisons anciennes vers la Place Colignon et les Halles, et des immeubles à appartements à Helmet.",
+  "heatingNotes": "L’entretien et le remplacement de chaudières Bulex à Schaerbeek prennent en compte le tubage des anciennes cheminées en brique, la pression sur plusieurs étages et l’équilibrage des radiateurs.",
+  "plumbingNotes": "Les infiltrations liées aux toitures plates, le remplacement de tronçons en plomb et la rénovation des colonnes sanitaires figurent parmi les travaux fréquents en 1030."
 }

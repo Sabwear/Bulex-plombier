@@ -26,48 +26,48 @@
         "heading": {
           "en": "Why the code alone is not the diagnosis",
           "nl": "Waarom de code niet de volledige diagnose is",
-          "fr": "Comprendre le symptôme et préparer le diagnostic"
+          "fr": "Pourquoi le code ne suffit pas à poser le diagnostic"
         },
         "body": {
           "en": "A code records what the controls detected, rather than proving which component has failed. Tell the technician whether the fault occurs during a heating demand, while opening a hot tap, or after a period without use. Also mention a recent power interruption or work on the building’s installation. These observations help prepare the visit without turning a remote description into a confirmed diagnosis.",
           "nl": "Een code beschrijft wat de regeling vaststelde, niet welk onderdeel zeker defect is. Vermeld of de storing bij warmtevraag, bij een warme kraan of na een stilstand verschijnt. Geef ook een stroomonderbreking of recente werken aan de installatie door. Zo kan de technieker voorbereiden zonder een beschrijving op afstand als zekere diagnose te behandelen.",
-          "fr": "Pour un diagnostic fiable sur votre installation Bulex (Bulex F28, F22 ou F75 à Bruxelles : que faire en cas de code erreur ?), il est essentiel de distinguer les observations sûres que vous pouvez relever sans ouvrir l’appareil et les contrôles réservés à un chauffagiste agréé en Belgique. Précisez si le problème survient en demande de chauffage, lors d’un puisage d’eau chaude ou après une coupure de courant, ainsi que la pression lue sur le manomètre (normalement entre 1,0 et 1,5 bar à froid). Transmettre la référence complète de l’appareil, votre code postal et une photo claire de l’écran ou de l’installation permet à notre équipe de préparer l’intervention et de confirmer la disponibilité adaptée à votre adresse."
+          "fr": "Un code défaut enregistre l’anomalie détectée par la régulation sans désigner automatiquement la pièce à remplacer. Indiquez au chauffagiste si le blocage survient lors d’une demande de chauffage, à l’ouverture d’un robinet d’eau chaude ou après une coupure de courant. Mentionnez aussi la pression lue au manomètre (normalement entre 1,0 et 1,5 bar à froid) et tout travail récent sur l’installation."
         }
       },
       {
         "heading": {
           "en": "The model and suffix matter",
           "nl": "Model en toevoeging zijn belangrijk",
-          "fr": "Vérifier le modèle exact Bulex et l’historique d’entretien"
+          "fr": "Relever le modèle exact et le suffixe de la chaudière"
         },
         "body": {
           "en": "Thema Condens and ThemaFast Condens are product families, not interchangeable model references. Copy the complete model designation from documentation or an accessible label, including any suffix. A clear photograph of the display is useful. Do not remove a casing to find a label: the existing service report or appliance booklet may already identify the variant.",
           "nl": "Thema Condens en ThemaFast Condens zijn reeksen, geen onderling uitwisselbare modelreferenties. Neem de volledige aanduiding uit documenten of een bereikbaar etiket over, inclusief toevoegingen. Een duidelijke schermfoto helpt. Open geen toestelmantel om een etiket te zoeken: het onderhoudsattest of toestelboekje kan de uitvoering al vermelden.",
-          "fr": "Pour un diagnostic fiable sur votre installation Bulex (Bulex F28, F22 ou F75 à Bruxelles : que faire en cas de code erreur ?), il est essentiel de distinguer les observations sûres que vous pouvez relever sans ouvrir l’appareil et les contrôles réservés à un chauffagiste agréé en Belgique. Précisez si le problème survient en demande de chauffage, lors d’un puisage d’eau chaude ou après une coupure de courant, ainsi que la pression lue sur le manomètre (normalement entre 1,0 et 1,5 bar à froid). Transmettre la référence complète de l’appareil, votre code postal et une photo claire de l’écran ou de l’installation permet à notre équipe de préparer l’intervention et de confirmer la disponibilité adaptée à votre adresse."
+          "fr": "Thema Condens et ThemaFast Condens regroupent plusieurs générations dont les composants et procédures diffèrent. Recopiez la désignation complète depuis la notice, l’attestation d’entretien ou une étiquette accessible sans jamais démonter le capot. Une photo nette de l’écran affichant F28, F22 ou F75 aide l’équipe à préparer les contrôles adaptés."
         }
       },
       {
         "heading": {
           "en": "A Brussels apartment may involve shared equipment",
           "nl": "Een Brussels appartement kan gedeelde delen hebben",
-          "fr": "Spécificités du logement et de l’installation en Belgique"
+          "fr": "Appartement à Bruxelles : vérifier les équipements partagés"
         },
         "body": {
           "en": "If several apartments lose heating together, say so when calling. Shared flues, communal heating and access through a building manager require different preparation from a fault affecting one privately installed boiler. Include the floor, lift access and who can authorise work. A code on your appliance does not establish that shared infrastructure is the cause.",
           "nl": "Vermeld bij het bellen of meerdere appartementen tegelijk zonder verwarming zitten. Gedeelde rookgasafvoer, collectieve verwarming en toegang via een syndicus vragen andere voorbereiding dan een storing aan één privatieve ketel. Geef verdieping, lift en de persoon die toestemming kan geven door. Een code bewijst niet dat de oorzaak in een gemeenschappelijk deel zit.",
-          "fr": "Pour un diagnostic fiable sur votre installation Bulex (Bulex F28, F22 ou F75 à Bruxelles : que faire en cas de code erreur ?), il est essentiel de distinguer les observations sûres que vous pouvez relever sans ouvrir l’appareil et les contrôles réservés à un chauffagiste agréé en Belgique. Précisez si le problème survient en demande de chauffage, lors d’un puisage d’eau chaude ou après une coupure de courant, ainsi que la pression lue sur le manomètre (normalement entre 1,0 et 1,5 bar à froid). Transmettre la référence complète de l’appareil, votre code postal et une photo claire de l’écran ou de l’installation permet à notre équipe de préparer l’intervention et de confirmer la disponibilité adaptée à votre adresse."
+          "fr": "Si plusieurs logements perdent le chauffage simultanément, signalez-le dès votre appel. Une cheminée collective, un conduit commun ou un local chaudière géré par le syndic demandent une organisation différente d’une panne sur appareil privatif. Précisez l’étage, l’accès ascenseur et la personne habilitée à autoriser l’accès."
         }
       },
       {
         "heading": {
           "en": "What to send before the repair visit",
           "nl": "Wat bezorgt u vóór het bezoek?",
-          "fr": "Informations utiles à transmettre avant la visite du technicien"
+          "fr": "Que transmettre avant la visite de dépannage ?"
         },
         "body": {
           "en": "Send the full code, model, service address and a short timeline. State whether heating and hot water are both affected and whether the code returns after normal operation. Follow only the user instructions for that appliance; repeated resets are not a substitute for investigating a recurring fault. For immediate danger, contact the appropriate emergency service rather than waiting for an online enquiry.",
           "nl": "Stuur volledige code, model, dienstadres en een korte tijdlijn. Vermeld of verwarming én warm water getroffen zijn en of de code na normale bediening terugkeert. Volg alleen de gebruikersinstructies van het toestel; herhaald resetten vervangt geen onderzoek van een terugkerende storing. Neem bij direct gevaar contact op met de hulpdienst en wacht niet op een online aanvraag.",
-          "fr": "Pour un diagnostic fiable sur votre installation Bulex (Bulex F28, F22 ou F75 à Bruxelles : que faire en cas de code erreur ?), il est essentiel de distinguer les observations sûres que vous pouvez relever sans ouvrir l’appareil et les contrôles réservés à un chauffagiste agréé en Belgique. Précisez si le problème survient en demande de chauffage, lors d’un puisage d’eau chaude ou après une coupure de courant, ainsi que la pression lue sur le manomètre (normalement entre 1,0 et 1,5 bar à froid). Transmettre la référence complète de l’appareil, votre code postal et une photo claire de l’écran ou de l’installation permet à notre équipe de préparer l’intervention et de confirmer la disponibilité adaptée à votre adresse."
+          "fr": "Envoyez le code complet, la référence exacte du modèle, votre code postal et une courte chronologie de la panne. Précisez si l’eau chaude et le chauffage sont tous deux coupés. Suivez uniquement la notice utilisateur et évitez les réarmements répétés si le défaut revient immédiatement."
         }
       }
     ],
@@ -85,10 +85,10 @@
         "Vermeld gedeelde installatieonderdelen."
       ],
       "fr": [
-        "Notez le modèle complet de votre appareil Bulex sur l’étiquette signalétique ou l’attestation.",
-        "Relevez le code erreur exact (ex. F28, F22, F75) et la pression affichée sur le manomètre.",
-        "Indiquez si le chauffage, l’eau chaude sanitaire ou les deux sont affectés.",
-        "N’ouvrez jamais le capot de la chaudière et signalez toute particularité d’accès ou de syndic."
+        "Photographiez l’écran affichant le code erreur exact.",
+        "Relevez la référence complète du modèle Bulex sans ouvrir le capot.",
+        "Précisez si le chauffage, l’eau chaude ou les deux sont coupés.",
+        "Signalez tout équipement ou conduit partagé en copropriété."
       ]
     },
     "sources": [
@@ -128,48 +128,48 @@
         "heading": {
           "en": "Documents worth keeping together",
           "nl": "Documenten die u samen bewaart",
-          "fr": "Comprendre le symptôme et préparer le diagnostic"
+          "fr": "Rassembler les documents utiles avant le passage"
         },
         "body": {
           "en": "Keep the appliance booklet, previous maintenance record and invoices for earlier repairs in one place. They help identify the generation, work already done and recurring symptoms. If documents are missing, send an accessible label photograph. Give the team the precise address in Antwerp and say whether this is a house, a private apartment boiler or shared equipment.",
           "nl": "Bewaar toestelboekje, vorig onderhoudsattest en eerdere herstelfacturen samen. Daarmee zijn generatie, uitgevoerde werken en terugkerende klachten beter te herkennen. Ontbreken documenten, stuur dan een foto van een bereikbaar etiket. Geef het exacte adres in Antwerpen en vermeld woning, privatieve appartementsketel of gemeenschappelijke installatie.",
-          "fr": "Pour un diagnostic fiable sur votre installation Bulex (Entretien chaudière Bulex en Belgique : obligation légale, attestation et préparation), il est essentiel de distinguer les observations sûres que vous pouvez relever sans ouvrir l’appareil et les contrôles réservés à un chauffagiste agréé en Belgique. Précisez si le problème survient en demande de chauffage, lors d’un puisage d’eau chaude ou après une coupure de courant, ainsi que la pression lue sur le manomètre (normalement entre 1,0 et 1,5 bar à froid). Transmettre la référence complète de l’appareil, votre code postal et une photo claire de l’écran ou de l’installation permet à notre équipe de préparer l’intervention et de confirmer la disponibilité adaptée à votre adresse."
+          "fr": "Gardez ensemble le carnet d’entretien, la dernière attestation officielle de nettoyage et de combustion ainsi que les factures d’interventions précédentes. Ces documents permettent de suivre l’historique de la chaudière. En cas de perte, photographiez l’étiquette accessible et précisez l’adresse complète."
         }
       },
       {
         "heading": {
           "en": "A fault should not disappear into an “annual service” request",
           "nl": "Laat een storing niet verdwijnen in een onderhoudsaanvraag",
-          "fr": "Vérifier le modèle exact Bulex et l’historique d’entretien"
+          "fr": "Ne pas confondre entretien périodique et dépannage"
         },
         "body": {
           "en": "A change in noise, regular pressure loss or hot water that no longer stays warm deserves a specific description. Note when it happens and how long it has been happening. The maintenance visit may reveal that diagnosis or replacement parts are needed. Ask how additional work will be quoted and authorised before the technician begins it.",
           "nl": "Veranderd geluid, regelmatig drukverlies of warm water dat niet warm blijft vraagt een aparte beschrijving. Noteer wanneer het gebeurt en sinds wanneer. Bij het onderhoud kan blijken dat diagnose of vervangstukken nodig zijn. Vraag vooraf hoe bijkomende werken worden geoffreerd en goedgekeurd.",
-          "fr": "Pour un diagnostic fiable sur votre installation Bulex (Entretien chaudière Bulex en Belgique : obligation légale, attestation et préparation), il est essentiel de distinguer les observations sûres que vous pouvez relever sans ouvrir l’appareil et les contrôles réservés à un chauffagiste agréé en Belgique. Précisez si le problème survient en demande de chauffage, lors d’un puisage d’eau chaude ou après une coupure de courant, ainsi que la pression lue sur le manomètre (normalement entre 1,0 et 1,5 bar à froid). Transmettre la référence complète de l’appareil, votre code postal et une photo claire de l’écran ou de l’installation permet à notre équipe de préparer l’intervention et de confirmer la disponibilité adaptée à votre adresse."
+          "fr": "Un bruit inhabituel, une perte de pression récurrente ou une eau chaude instable doivent être signalés avant la visite. L’entretien légal porte sur une chaudière en état de fonctionnement ; si une pièce ou un diagnostic complémentaire s’impose, demandez comment le supplément est chiffré et validé avant exécution."
         }
       },
       {
         "heading": {
           "en": "Make the installation accessible",
           "nl": "Zorg voor toegang tot de installatie",
-          "fr": "Spécificités du logement et de l’installation en Belgique"
+          "fr": "Dégager l’accès à l’installation et aux locaux techniques"
         },
         "body": {
           "en": "Keep the route to the appliance clear and arrange access with the occupant or owner. In a building with communal systems, check who holds the keys to technical rooms. Tell the team about parking or loading restrictions before the appointment. Do not dismantle covers or move fixed connections to make room.",
           "nl": "Houd de route naar het toestel vrij en stem toegang af met bewoner of eigenaar. Controleer bij collectieve installaties wie sleutels van technische ruimtes heeft. Meld parkeer- en laadbeperkingen vóór de afspraak. Demonteer geen kappen en verplaats geen vaste aansluitingen om plaats te maken.",
-          "fr": "Pour un diagnostic fiable sur votre installation Bulex (Entretien chaudière Bulex en Belgique : obligation légale, attestation et préparation), il est essentiel de distinguer les observations sûres que vous pouvez relever sans ouvrir l’appareil et les contrôles réservés à un chauffagiste agréé en Belgique. Précisez si le problème survient en demande de chauffage, lors d’un puisage d’eau chaude ou après une coupure de courant, ainsi que la pression lue sur le manomètre (normalement entre 1,0 et 1,5 bar à froid). Transmettre la référence complète de l’appareil, votre code postal et une photo claire de l’écran ou de l’installation permet à notre équipe de préparer l’intervention et de confirmer la disponibilité adaptée à votre adresse."
+          "fr": "Libérez l’espace sous et devant la chaudière afin que le technicien puisse effectuer le nettoyage du brûleur, de l’échangeur et l’analyse des fumées. En immeuble à appartements, vérifiez qui détient les clés des gaines ou locaux techniques et signalez toute contrainte de stationnement."
         }
       },
       {
         "heading": {
           "en": "Ask about the schedule for your installation",
           "nl": "Vraag naar het schema voor uw installatie",
-          "fr": "Informations utiles à transmettre avant la visite du technicien"
+          "fr": "Respecter la périodicité légale en Belgique"
         },
         "body": {
           "en": "The appropriate maintenance and any legal inspection depend on the equipment, fuel and region. A manufacturer maintenance offer is not automatically the service contract of this plumbing business. Ask which work, documents and follow-up are included in your quotation, and confirm the applicable schedule with the professional handling your installation.",
           "nl": "Passend onderhoud en eventuele wettelijke controles hangen af van toestel, brandstof en gewest. Een onderhoudsaanbod van de fabrikant is niet automatisch het contract van dit loodgietersbedrijf. Vraag welke werken, documenten en opvolging in uw offerte zitten en bevestig het toepasselijke schema met de vakman voor uw installatie.",
-          "fr": "Pour un diagnostic fiable sur votre installation Bulex (Entretien chaudière Bulex en Belgique : obligation légale, attestation et préparation), il est essentiel de distinguer les observations sûres que vous pouvez relever sans ouvrir l’appareil et les contrôles réservés à un chauffagiste agréé en Belgique. Précisez si le problème survient en demande de chauffage, lors d’un puisage d’eau chaude ou après une coupure de courant, ainsi que la pression lue sur le manomètre (normalement entre 1,0 et 1,5 bar à froid). Transmettre la référence complète de l’appareil, votre code postal et une photo claire de l’écran ou de l’installation permet à notre équipe de préparer l’intervention et de confirmer la disponibilité adaptée à votre adresse."
+          "fr": "En Belgique (Bruxelles, Flandre et Wallonie), l’entretien d’une chaudière gaz par un technicien agréé G1/G2 est obligatoire tous les deux ans, avec remise d’une attestation exigée par les assureurs et les bailleurs. Demandez ce que comprend précisément votre devis (nettoyage, analyse, attestation et TVA)."
         }
       }
     ],
@@ -187,10 +187,10 @@
         "Controleer de omvang van de offerte."
       ],
       "fr": [
-        "Notez le modèle complet de votre appareil Bulex sur l’étiquette signalétique ou l’attestation.",
-        "Relevez le code erreur exact (ex. F28, F22, F75) et la pression affichée sur le manomètre.",
-        "Indiquez si le chauffage, l’eau chaude sanitaire ou les deux sont affectés.",
-        "N’ouvrez jamais le capot de la chaudière et signalez toute particularité d’accès ou de syndic."
+        "Préparez votre dernière attestation de nettoyage et de combustion.",
+        "Signalez toute panne ou baisse de pression avant le rendez-vous.",
+        "Assurez l’accès au local technique et dégagez la chaudière.",
+        "Vérifiez le contenu exact et la TVA du devis d’entretien."
       ]
     },
     "sources": [
@@ -230,48 +230,48 @@
         "heading": {
           "en": "One tap or the whole property?",
           "nl": "Eén kraan of de hele woning?",
-          "fr": "Comprendre le symptôme et préparer le diagnostic"
+          "fr": "Un seul robinet touché ou toute l’habitation ?"
         },
         "body": {
           "en": "A shower that changes temperature while other taps work normally needs a different description from a home with no hot water anywhere. Note which outlets are affected and whether water flow also changed. Tell the technician if the issue began after replacing a tap, renovating a bathroom or work on the supply. Those details are more useful than a broad “water heater broken” message.",
           "nl": "Een douche met wisselende temperatuur terwijl andere kranen normaal werken vraagt een andere omschrijving dan overal ontbrekend warm water. Noteer tappunten en veranderd debiet. Meld of het na kraanvervanging, badkamerrenovatie of werken aan de toevoer begon. Dat helpt meer dan alleen “boiler stuk”.",
-          "fr": "Pour un diagnostic fiable sur votre installation Bulex (Choisir la bonne solution d’eau chaude Bulex pour votre foyer), il est essentiel de distinguer les observations sûres que vous pouvez relever sans ouvrir l’appareil et les contrôles réservés à un chauffagiste agréé en Belgique. Précisez si le problème survient en demande de chauffage, lors d’un puisage d’eau chaude ou après une coupure de courant, ainsi que la pression lue sur le manomètre (normalement entre 1,0 et 1,5 bar à froid). Transmettre la référence complète de l’appareil, votre code postal et une photo claire de l’écran ou de l’installation permet à notre équipe de préparer l’intervention et de confirmer la disponibilité adaptée à votre adresse."
+          "fr": "Une douche qui refroidit alors que l’évier reste chaud ne relève pas du même diagnostic qu’une absence totale d’eau chaude dans le logement. Notez les points de puisage concernés, si le débit a baissé et si le symptôme est apparu après le remplacement d’un mitigeur."
         }
       },
       {
         "heading": {
           "en": "Read the exact Opalia reference",
           "nl": "Lees de exacte Opalia-referentie",
-          "fr": "Vérifier le modèle exact Bulex et l’historique d’entretien"
+          "fr": "Relever la référence exacte d’un chauffe-eau Opalia ou d’une chaudière"
         },
         "body": {
           "en": "Opalia identifies a family of gas water heaters with different variants. Copy the full suffix from available documents rather than requesting a replacement simply called “Opalia”. Connections, ventilation and flue arrangements need professional assessment for the actual appliance. The variant also helps locate the correct operating manual and prepare an enquiry about parts.",
           "nl": "Opalia is een reeks gasbadverwarmers met verschillende uitvoeringen. Neem de volledige modeltoevoeging uit beschikbare documenten over in plaats van alleen “Opalia” te vragen. Aansluitingen, ventilatie en rookgasafvoer worden voor het echte toestel professioneel beoordeeld. Met de variant vindt u ook de juiste handleiding en kunt u onderdelen gerichter bespreken.",
-          "fr": "Pour un diagnostic fiable sur votre installation Bulex (Choisir la bonne solution d’eau chaude Bulex pour votre foyer), il est essentiel de distinguer les observations sûres que vous pouvez relever sans ouvrir l’appareil et les contrôles réservés à un chauffagiste agréé en Belgique. Précisez si le problème survient en demande de chauffage, lors d’un puisage d’eau chaude ou après une coupure de courant, ainsi que la pression lue sur le manomètre (normalement entre 1,0 et 1,5 bar à froid). Transmettre la référence complète de l’appareil, votre code postal et une photo claire de l’écran ou de l’installation permet à notre équipe de préparer l’intervention et de confirmer la disponibilité adaptée à votre adresse."
+          "fr": "La gamme Opalia comprend plusieurs puissances et types d’évacuation (cheminée ou ventouse). Relevez le nom complet sur l’étiquette ou les anciens documents plutôt que de demander simplement un « Opalia ». La ventilation et le raccordement doivent toujours être vérifiés sur place."
         }
       },
       {
         "heading": {
           "en": "A storage cylinder and simultaneous use",
           "nl": "Een voorraadboiler en gelijktijdig gebruik",
-          "fr": "Spécificités du logement et de l’installation en Belgique"
+          "fr": "Ballon d’accumulation et puisages simultanés"
         },
         "body": {
           "en": "With stored hot water, describe the cylinder capacity and household routine. Does the temperature fall after several showers, or is the water already cool after a long period without use? For a combi boiler, mention simultaneous taps and any displayed fault. These patterns help distinguish capacity questions from a change in the appliance’s usual performance.",
           "nl": "Beschrijf bij opgeslagen warm water de inhoud en het gebruikspatroon. Daalt de temperatuur na meerdere douches of is het water al koel na lange stilstand? Vermeld bij een combiketel gelijktijdige kranen en een eventuele foutcode. Zo onderscheidt u een capaciteitsvraag van veranderd toestelgedrag.",
-          "fr": "Pour un diagnostic fiable sur votre installation Bulex (Choisir la bonne solution d’eau chaude Bulex pour votre foyer), il est essentiel de distinguer les observations sûres que vous pouvez relever sans ouvrir l’appareil et les contrôles réservés à un chauffagiste agréé en Belgique. Précisez si le problème survient en demande de chauffage, lors d’un puisage d’eau chaude ou après une coupure de courant, ainsi que la pression lue sur le manomètre (normalement entre 1,0 et 1,5 bar à froid). Transmettre la référence complète de l’appareil, votre code postal et une photo claire de l’écran ou de l’installation permet à notre équipe de préparer l’intervention et de confirmer la disponibilité adaptée à votre adresse."
+          "fr": "Pour un boiler ou un ballon séparé, indiquez la capacité en litres et le nombre de douches prises à la suite. Pour une chaudière mixte ThemaFast Condens, précisez si la chute de température survient lorsqu’un deuxième robinet s’ouvre au même moment."
         }
       },
       {
         "heading": {
           "en": "Preparing a visit in Ghent",
           "nl": "Een bezoek in Gent voorbereiden",
-          "fr": "Informations utiles à transmettre avant la visite du technicien"
+          "fr": "Préparer un remplacement ou un détartrage en Belgique"
         },
         "body": {
           "en": "For an apartment, say whether hot water is private or supplied collectively and who can access the equipment. Send your address, floor, model and photographs of visible connections without opening the appliance. If replacement is being considered, also describe available wall or floor space: the proposed heater must fit both your needs and the installation.",
           "nl": "Vermeld bij een appartement of warm water privatief of collectief geleverd wordt en wie bij de installatie kan. Stuur adres, verdieping, model en foto’s van zichtbare aansluitingen zonder het toestel te openen. Bij mogelijke vervanging vermeldt u ook wand- of vloerruimte: het toestel moet passen bij behoefte én installatie.",
-          "fr": "Pour un diagnostic fiable sur votre installation Bulex (Choisir la bonne solution d’eau chaude Bulex pour votre foyer), il est essentiel de distinguer les observations sûres que vous pouvez relever sans ouvrir l’appareil et les contrôles réservés à un chauffagiste agréé en Belgique. Précisez si le problème survient en demande de chauffage, lors d’un puisage d’eau chaude ou après une coupure de courant, ainsi que la pression lue sur le manomètre (normalement entre 1,0 et 1,5 bar à froid). Transmettre la référence complète de l’appareil, votre code postal et une photo claire de l’écran ou de l’installation permet à notre équipe de préparer l’intervention et de confirmer la disponibilité adaptée à votre adresse."
+          "fr": "Dans les régions à eau calcaire, un échangeur à plaques entartré réduit souvent le débit sanitaire. Précisez votre étage, l’espace mural ou au sol disponible et si la production d’eau chaude est individuelle ou collective avant d’établir un devis."
         }
       }
     ],
@@ -289,10 +289,10 @@
         "Vermeld gemeenschappelijke toestellen."
       ],
       "fr": [
-        "Notez le modèle complet de votre appareil Bulex sur l’étiquette signalétique ou l’attestation.",
-        "Relevez le code erreur exact (ex. F28, F22, F75) et la pression affichée sur le manomètre.",
-        "Indiquez si le chauffage, l’eau chaude sanitaire ou les deux sont affectés.",
-        "N’ouvrez jamais le capot de la chaudière et signalez toute particularité d’accès ou de syndic."
+        "Comparez le débit et la température sur plusieurs robinets.",
+        "Recopiez la référence complète du modèle Bulex ou Opalia.",
+        "Décrivez les puisages simultanés et le nombre d’occupants.",
+        "Précisez l’espace disponible si un remplacement est envisagé."
       ]
     },
     "sources": [
@@ -332,48 +332,48 @@
         "heading": {
           "en": "Make a short pressure timeline",
           "nl": "Maak een korte druktijdlijn",
-          "fr": "Comprendre le symptôme et préparer le diagnostic"
+          "fr": "Noter l’évolution de la pression sur quelques jours"
         },
         "body": {
           "en": "Write down when the pressure changes: over days, immediately after heating, or after work on a radiator. Record any fault code with the time it appears. Comparing a few ordinary readings can help the technician understand the pattern; do not keep changing settings or repeatedly filling the system just to gather data.",
           "nl": "Noteer wanneer druk verandert: over meerdere dagen, direct na verwarmen of na radiatorwerken. Schrijf een foutcode en het tijdstip op. Enkele normale metingen helpen het patroon begrijpen; verander niet voortdurend instellingen en vul niet herhaald bij om gegevens te verzamelen.",
-          "fr": "Pour un diagnostic fiable sur votre installation Bulex (Pression de chaudière Bulex trop basse ou instable : comment réagir ?), il est essentiel de distinguer les observations sûres que vous pouvez relever sans ouvrir l’appareil et les contrôles réservés à un chauffagiste agréé en Belgique. Précisez si le problème survient en demande de chauffage, lors d’un puisage d’eau chaude ou après une coupure de courant, ainsi que la pression lue sur le manomètre (normalement entre 1,0 et 1,5 bar à froid). Transmettre la référence complète de l’appareil, votre code postal et une photo claire de l’écran ou de l’installation permet à notre équipe de préparer l’intervention et de confirmer la disponibilité adaptée à votre adresse."
+          "fr": "Relevez la pression à froid puis après un cycle de chauffe, et notez si un code défaut (comme F22) apparaît. Ces quelques repères aident le chauffagiste à distinguer une fuite lente sur le circuit d’un défaut du vase d’expansion, sans multiplier les appoints d’eau répétés."
         }
       },
       {
         "heading": {
           "en": "Look only at accessible, visible areas",
           "nl": "Bekijk uitsluitend bereikbare, zichtbare delen",
-          "fr": "Vérifier le modèle exact Bulex et l’historique d’entretien"
+          "fr": "Observer uniquement les zones visibles et accessibles"
         },
         "body": {
           "en": "Without removing covers or disturbing connections, note drips, damp around radiator valves and water under visible pipework. A concealed source may not be directly above a stain. No visible leak does not rule out an installation issue. Send photographs only where safe and explain whether damp is new or longstanding.",
           "nl": "Noteer druppels, vocht bij radiatorkranen en water onder zichtbare leidingen zonder kappen of verbindingen los te maken. Een verborgen bron hoeft niet recht boven een vlek te liggen. Geen zichtbaar lek sluit een installatieprobleem niet uit. Fotografeer alleen veilig en vermeld of vocht nieuw is.",
-          "fr": "Pour un diagnostic fiable sur votre installation Bulex (Pression de chaudière Bulex trop basse ou instable : comment réagir ?), il est essentiel de distinguer les observations sûres que vous pouvez relever sans ouvrir l’appareil et les contrôles réservés à un chauffagiste agréé en Belgique. Précisez si le problème survient en demande de chauffage, lors d’un puisage d’eau chaude ou après une coupure de courant, ainsi que la pression lue sur le manomètre (normalement entre 1,0 et 1,5 bar à froid). Transmettre la référence complète de l’appareil, votre code postal et une photo claire de l’écran ou de l’installation permet à notre équipe de préparer l’intervention et de confirmer la disponibilité adaptée à votre adresse."
+          "fr": "Sans démonter de capot ni desserrer de raccord, vérifiez s’il y a un goutte-à-goutte sous les vannes de radiateurs, la soupape de sécurité ou les tuyaux apparents. L’absence de fuite visible n’exclut pas un défaut de membrane du vase d’expansion ou une micro-fuite encastrée."
         }
       },
       {
         "heading": {
           "en": "Older property does not identify the cause",
           "nl": "Een oudere woning bepaalt de oorzaak niet",
-          "fr": "Spécificités du logement et de l’installation en Belgique"
+          "fr": "Adapter le contrôle à la configuration du bâtiment"
         },
         "body": {
           "en": "Anderlecht includes older terraced homes, renovated housing and newer apartments. Existing pipe routes and access differ between them, so describe the actual property rather than assuming the age explains the fault. Tell us about recent renovations and whether heating pipes cross communal areas or concealed spaces.",
           "nl": "Anderlecht kent oudere rijwoningen, gerenoveerde woningen en recente appartementen. Leidingen en toegang verschillen; beschrijf de werkelijke situatie in plaats van de ouderdom als oorzaak te nemen. Vermeld recente renovaties en leidingen door gemeenschappelijke of verborgen ruimtes.",
-          "fr": "Pour un diagnostic fiable sur votre installation Bulex (Pression de chaudière Bulex trop basse ou instable : comment réagir ?), il est essentiel de distinguer les observations sûres que vous pouvez relever sans ouvrir l’appareil et les contrôles réservés à un chauffagiste agréé en Belgique. Précisez si le problème survient en demande de chauffage, lors d’un puisage d’eau chaude ou après une coupure de courant, ainsi que la pression lue sur le manomètre (normalement entre 1,0 et 1,5 bar à froid). Transmettre la référence complète de l’appareil, votre code postal et une photo claire de l’écran ou de l’installation permet à notre équipe de préparer l’intervention et de confirmer la disponibilité adaptée à votre adresse."
+          "fr": "Dans les maisons mitoyennes anciennes comme à Anderlecht ou dans les appartements rénovés, les canalisations peuvent traverser des planchers ou des gaines fermées. Signalez toute rénovation récente ou purge de radiateurs effectuée peu avant la chute de pression."
         }
       },
       {
         "heading": {
           "en": "Discuss diagnosis before replacement",
           "nl": "Bespreek diagnose vóór vervanging",
-          "fr": "Informations utiles à transmettre avant la visite du technicien"
+          "fr": "Diagnostiquer le circuit avant d’envisager un remplacement"
         },
         "body": {
           "en": "Pressure loss alone does not establish that an entire boiler needs replacing. The proposed assessment may cover the heating circuit and appliance together. Ask what the diagnostic visit includes, how findings are reported and whether further access may be needed. If you rent, arrange approval with the owner where required before work is commissioned.",
           "nl": "Drukverlies alleen bewijst niet dat de volledige ketel moet worden vervangen. De beoordeling kan verwarmingscircuit en toestel samen omvatten. Vraag wat het diagnosebezoek inhoudt, hoe vaststellingen worden gemeld en of bijkomende toegang nodig kan zijn. Stem als huurder waar nodig toestemming af met de eigenaar.",
-          "fr": "Pour un diagnostic fiable sur votre installation Bulex (Pression de chaudière Bulex trop basse ou instable : comment réagir ?), il est essentiel de distinguer les observations sûres que vous pouvez relever sans ouvrir l’appareil et les contrôles réservés à un chauffagiste agréé en Belgique. Précisez si le problème survient en demande de chauffage, lors d’un puisage d’eau chaude ou après une coupure de courant, ainsi que la pression lue sur le manomètre (normalement entre 1,0 et 1,5 bar à froid). Transmettre la référence complète de l’appareil, votre code postal et une photo claire de l’écran ou de l’installation permet à notre équipe de préparer l’intervention et de confirmer la disponibilité adaptée à votre adresse."
+          "fr": "Une perte de pression régulière ne signifie pas que la chaudière entière est hors d’usage. Un contrôle ciblé du vase d’expansion, du disconnecteur et du réseau de chauffage permet d’identifier la cause exacte avant toute réparation."
         }
       }
     ],
@@ -391,10 +391,10 @@
         "Voeg veilige foto’s van zichtbare lekken toe."
       ],
       "fr": [
-        "Notez le modèle complet de votre appareil Bulex sur l’étiquette signalétique ou l’attestation.",
-        "Relevez le code erreur exact (ex. F28, F22, F75) et la pression affichée sur le manomètre.",
-        "Indiquez si le chauffage, l’eau chaude sanitaire ou les deux sont affectés.",
-        "N’ouvrez jamais le capot de la chaudière et signalez toute particularité d’accès ou de syndic."
+        "Contrôlez la pression à froid (en général entre 1,0 et 1,5 bar selon notice).",
+        "Évitez de rajouter de l’eau en permanence sans diagnostic.",
+        "Signalez toute trace d’humidité sous les radiateurs ou vannes.",
+        "Mentionnez les travaux ou purges récents sur l’installation."
       ]
     },
     "sources": [
@@ -434,48 +434,48 @@
         "heading": {
           "en": "Describe the building and planned insulation",
           "nl": "Beschrijf gebouw en geplande isolatie",
-          "fr": "Comprendre le symptôme et préparer le diagnostic"
+          "fr": "Décrire l’isolation actuelle et les travaux prévus"
         },
         "body": {
           "en": "For a Leuven renovation, explain what has already changed and what is planned: roof or wall insulation, glazing and any extension. Changes to the building can alter heat demand. Bring available plans or energy documents, but do not assume a single certificate selects the appliance. The proposed design should explain the property assumptions being used.",
           "nl": "Leg bij een renovatie in Leuven uit wat veranderd is en wat gepland staat: dak- of muurisolatie, beglazing en uitbreiding. Dat kan de warmtebehoefte veranderen. Neem plannen of energiedocumenten mee, maar verwacht niet dat één attest de toestelkeuze bepaalt. Het ontwerp hoort de gebruikte woningaannames uit te leggen.",
-          "fr": "Pour un diagnostic fiable sur votre installation Bulex (Pompe à chaleur Bulex GeniaAir : votre logement est-il prêt ?), il est essentiel de distinguer les observations sûres que vous pouvez relever sans ouvrir l’appareil et les contrôles réservés à un chauffagiste agréé en Belgique. Précisez si le problème survient en demande de chauffage, lors d’un puisage d’eau chaude ou après une coupure de courant, ainsi que la pression lue sur le manomètre (normalement entre 1,0 et 1,5 bar à froid). Transmettre la référence complète de l’appareil, votre code postal et une photo claire de l’écran ou de l’installation permet à notre équipe de préparer l’intervention et de confirmer la disponibilité adaptée à votre adresse."
+          "fr": "Avant d’étudier une pompe à chaleur GeniaAir, indiquez l’état de l’isolation du toit, des murs et des châssis ainsi que les rénovations programmées. Une baisse des déperditions thermiques modifie directement la puissance requise et les réglages de température de départ."
         }
       },
       {
         "heading": {
           "en": "Consider the radiators as a system",
           "nl": "Bekijk radiatoren als één systeem",
-          "fr": "Vérifier le modèle exact Bulex et l’historique d’entretien"
+          "fr": "Évaluer les radiateurs ou le chauffage par le sol"
         },
         "body": {
           "en": "Provide room use, radiator locations and any rooms that are difficult to heat. Discuss whether emitter changes or controls are part of the project. The aim is a suitable design for the whole home rather than replacing the boiler with a heat pump while ignoring the distribution system. Ask what assessment underpins the proposal.",
           "nl": "Vermeld kamergebruik, radiatorplaatsen en moeilijk verwarmde kamers. Bespreek wijzigingen aan afgifte of regeling als onderdeel van het project. Doel is een passend ontwerp voor de woning, niet alleen de ketel vervangen terwijl de warmteverdeling onbesproken blijft. Vraag waarop de beoordeling berust.",
-          "fr": "Pour un diagnostic fiable sur votre installation Bulex (Pompe à chaleur Bulex GeniaAir : votre logement est-il prêt ?), il est essentiel de distinguer les observations sûres que vous pouvez relever sans ouvrir l’appareil et les contrôles réservés à un chauffagiste agréé en Belgique. Précisez si le problème survient en demande de chauffage, lors d’un puisage d’eau chaude ou après une coupure de courant, ainsi que la pression lue sur le manomètre (normalement entre 1,0 et 1,5 bar à froid). Transmettre la référence complète de l’appareil, votre code postal et une photo claire de l’écran ou de l’installation permet à notre équipe de préparer l’intervention et de confirmer la disponibilité adaptée à votre adresse."
+          "fr": "Précisez la taille des radiateurs, les pièces plus difficiles à chauffer et la présence éventuelle de chauffage par le sol. L’objectif est d’adapter l’ensemble du système de distribution plutôt que de remplacer uniquement le générateur sans vérifier les émetteurs."
         }
       },
       {
         "heading": {
           "en": "Compare the actual GeniaAir families",
           "nl": "Vergelijk de echte GeniaAir-reeksen",
-          "fr": "Spécificités du logement et de l’installation en Belgique"
+          "fr": "Comparer les gammes Bulex GeniaAir adaptées au logement"
         },
         "body": {
           "en": "GeniaAir Max, Classic and Split R32 are different product families. Consult current manufacturer documentation for the exact variant, connection arrangement and compatible indoor components. A photograph of an outdoor unit cannot confirm the whole system. Keep the product selection connected to cylinder space, access for installation and the proposed controls.",
           "nl": "GeniaAir Max, Classic en Split R32 zijn verschillende reeksen. Controleer actuele fabrikantdocumentatie voor uitvoering, aansluitconcept en passende binnendelen. Een foto van een buitenunit bepaalt niet het hele systeem. Koppel toestelkeuze aan boilerruimte, toegang voor installatie en voorgestelde regeling.",
-          "fr": "Pour un diagnostic fiable sur votre installation Bulex (Pompe à chaleur Bulex GeniaAir : votre logement est-il prêt ?), il est essentiel de distinguer les observations sûres que vous pouvez relever sans ouvrir l’appareil et les contrôles réservés à un chauffagiste agréé en Belgique. Précisez si le problème survient en demande de chauffage, lors d’un puisage d’eau chaude ou après une coupure de courant, ainsi que la pression lue sur le manomètre (normalement entre 1,0 et 1,5 bar à froid). Transmettre la référence complète de l’appareil, votre code postal et une photo claire de l’écran ou de l’installation permet à notre équipe de préparer l’intervention et de confirmer la disponibilité adaptée à votre adresse."
+          "fr": "GeniaAir Max, Classic et Split R32 répondent à des contraintes techniques différentes en matière d’acoustique, de fluides et de température d’eau. L’étude porte sur l’emplacement extérieur, les distances de raccordement et la documentation officielle du fabricant."
         }
       },
       {
         "heading": {
           "en": "Do not leave hot water until the end",
           "nl": "Stel de warmwaterkeuze niet uit",
-          "fr": "Informations utiles à transmettre avant la visite du technicien"
+          "fr": "Intégrer l’eau chaude sanitaire et l’installation électrique"
         },
         "body": {
           "en": "Explain household size and simultaneous shower or bath use. A system that heats rooms also needs an appropriate arrangement for domestic hot water. Ask where the cylinder and indoor equipment will go, how maintenance access is retained and which electrical work is included. These practical details should be in the discussion before equipment is ordered.",
           "nl": "Beschrijf gezinsgrootte en gelijktijdig douche- of badgebruik. Een systeem voor ruimteverwarming vraagt ook een passende warmwateroplossing. Vraag waar boiler en binnendelen komen, hoe onderhoudstoegang behouden blijft en welk elektrisch werk inbegrepen is. Bespreek dit vóór de bestelling.",
-          "fr": "Pour un diagnostic fiable sur votre installation Bulex (Pompe à chaleur Bulex GeniaAir : votre logement est-il prêt ?), il est essentiel de distinguer les observations sûres que vous pouvez relever sans ouvrir l’appareil et les contrôles réservés à un chauffagiste agréé en Belgique. Précisez si le problème survient en demande de chauffage, lors d’un puisage d’eau chaude ou après une coupure de courant, ainsi que la pression lue sur le manomètre (normalement entre 1,0 et 1,5 bar à froid). Transmettre la référence complète de l’appareil, votre code postal et une photo claire de l’écran ou de l’installation permet à notre équipe de préparer l’intervention et de confirmer la disponibilité adaptée à votre adresse."
+          "fr": "Indiquez la taille du foyer et le nombre de salles d’eau afin de prévoir un ballon d’eau chaude adapté. Vérifiez également l’espace intérieur disponible pour le module hydraulique, l’accessibilité pour l’entretien et la puissance du raccordement électrique."
         }
       }
     ],
@@ -493,10 +493,10 @@
         "Neem boilerruimte en watergebruik mee."
       ],
       "fr": [
-        "Notez le modèle complet de votre appareil Bulex sur l’étiquette signalétique ou l’attestation.",
-        "Relevez le code erreur exact (ex. F28, F22, F75) et la pression affichée sur le manomètre.",
-        "Indiquez si le chauffage, l’eau chaude sanitaire ou les deux sont affectés.",
-        "N’ouvrez jamais le capot de la chaudière et signalez toute particularité d’accès ou de syndic."
+        "Documentez l’isolation existante et les rénovations prévues.",
+        "Relevez le type d’émetteurs pièce par pièce.",
+        "Vérifiez l’emplacement acoustique pour l’unité extérieure GeniaAir.",
+        "Anticipez la place du ballon sanitaire et l’alimentation électrique."
       ]
     },
     "sources": [
@@ -536,48 +536,48 @@
         "heading": {
           "en": "A visible connection and a damp ceiling are different enquiries",
           "nl": "Een zichtbare verbinding en vochtig plafond zijn verschillende aanvragen",
-          "fr": "Comprendre le symptôme et préparer le diagnostic"
+          "fr": "Raccord visible qui goutte ou trace d’humidité au plafond ?"
         },
         "body": {
           "en": "For a dripping tap, radiator valve or visible joint, identify the location and whether normal use changes the drip. For a ceiling stain, describe the room above and any relationship to showers, taps or heating. Avoid opening ceilings or disturbing pipework simply to provide a photograph. Investigation and access can be part of the proposed work.",
           "nl": "Identificeer bij een druppelende kraan, radiatorkraan of verbinding de plaats en invloed van normaal gebruik. Beschrijf bij plafondvocht de ruimte erboven en verband met douche, kraan of verwarming. Open geen plafonds of leidingen alleen voor een foto. Onderzoek en toegang kunnen deel van de opdracht zijn.",
-          "fr": "Pour un diagnostic fiable sur votre installation Bulex (Fuite d’eau urgente en Belgique : les bons réflexes avant le passage du plombier), il est essentiel de distinguer les observations sûres que vous pouvez relever sans ouvrir l’appareil et les contrôles réservés à un chauffagiste agréé en Belgique. Précisez si le problème survient en demande de chauffage, lors d’un puisage d’eau chaude ou après une coupure de courant, ainsi que la pression lue sur le manomètre (normalement entre 1,0 et 1,5 bar à froid). Transmettre la référence complète de l’appareil, votre code postal et une photo claire de l’écran ou de l’installation permet à notre équipe de préparer l’intervention et de confirmer la disponibilité adaptée à votre adresse."
+          "fr": "Un suintement sur un robinet, une vanne de radiateur ou un siphon se localise directement, tandis qu’une auréole au plafond provient parfois d’une conduite située plus loin. Décrivez les pièces situées au-dessus et si l’humidité augmente après une douche ou en mode chauffage."
         }
       },
       {
         "heading": {
           "en": "Explain what has changed in the building",
           "nl": "Leg veranderingen in het gebouw uit",
-          "fr": "Vérifier le modèle exact Bulex et l’historique d’entretien"
+          "fr": "Signaler les travaux récents dans le logement"
         },
         "body": {
           "en": "Recent plumbing work, a bathroom renovation or a new appliance connection may be relevant to the timeline. Tell the team what was done and by whom if known. Keep invoices or plans available. Do not assume recent work proves responsibility; the source and cause need to be assessed on the actual installation.",
           "nl": "Recente sanitaire werken, badkamerrenovatie of een nieuwe aansluiting kunnen belangrijk zijn voor de tijdlijn. Vermeld wat gedaan werd en zo mogelijk door wie. Houd facturen of plannen klaar. Recente werken bewijzen niet automatisch verantwoordelijkheid; bron en oorzaak worden aan de installatie beoordeeld.",
-          "fr": "Pour un diagnostic fiable sur votre installation Bulex (Fuite d’eau urgente en Belgique : les bons réflexes avant le passage du plombier), il est essentiel de distinguer les observations sûres que vous pouvez relever sans ouvrir l’appareil et les contrôles réservés à un chauffagiste agréé en Belgique. Précisez si le problème survient en demande de chauffage, lors d’un puisage d’eau chaude ou après une coupure de courant, ainsi que la pression lue sur le manomètre (normalement entre 1,0 et 1,5 bar à froid). Transmettre la référence complète de l’appareil, votre code postal et une photo claire de l’écran ou de l’installation permet à notre équipe de préparer l’intervention et de confirmer la disponibilité adaptée à votre adresse."
+          "fr": "Une rénovation de salle de bain, le raccordement d’un nouvel appareil ou une intervention antérieure peuvent éclairer l’origine du problème. Conservez les factures ou plans disponibles sans casser vous-même un coffrage ou un plafond uniquement pour vérifier."
         }
       },
       {
         "heading": {
           "en": "Coordinate access in a Brussels apartment",
           "nl": "Regel toegang in een Brussels appartement",
-          "fr": "Spécificités du logement et de l’installation en Belgique"
+          "fr": "Coordonner l’accès en appartement à Bruxelles"
         },
         "body": {
           "en": "A leak affecting more than one dwelling may involve an owner, neighbour or building manager. Say who can open communal spaces and authorise any investigation there. Provide the floor and access arrangements when calling. Building age and neighbourhood give context, but they do not establish which pipe is leaking.",
           "nl": "Bij meerdere getroffen woningen kunnen eigenaar, buur of syndicus betrokken zijn. Vermeld wie gemeenschappelijke ruimtes kan openen en daar onderzoek kan toestaan. Geef verdieping en toegangsafspraken bij het bellen door. Bouwjaar en buurt geven context, maar bepalen niet welke leiding lekt.",
-          "fr": "Pour un diagnostic fiable sur votre installation Bulex (Fuite d’eau urgente en Belgique : les bons réflexes avant le passage du plombier), il est essentiel de distinguer les observations sûres que vous pouvez relever sans ouvrir l’appareil et les contrôles réservés à un chauffagiste agréé en Belgique. Précisez si le problème survient en demande de chauffage, lors d’un puisage d’eau chaude ou après une coupure de courant, ainsi que la pression lue sur le manomètre (normalement entre 1,0 et 1,5 bar à froid). Transmettre la référence complète de l’appareil, votre code postal et une photo claire de l’écran ou de l’installation permet à notre équipe de préparer l’intervention et de confirmer la disponibilité adaptée à votre adresse."
+          "fr": "Lorsqu’une fuite touche plusieurs étages ou un mur mitoyen, le propriétaire, les voisins ou le syndic peuvent devoir ouvrir les gaines techniques communes. Précisez votre étage et qui détient les clés des vannes générales dès votre appel."
         }
       },
       {
         "heading": {
           "en": "Ask how investigation and reinstatement are priced",
           "nl": "Vraag hoe onderzoek en herstel van afwerking worden geprijsd",
-          "fr": "Informations utiles à transmettre avant la visite du technicien"
+          "fr": "Clarifier la recherche de fuite et la remise en état"
         },
         "body": {
           "en": "The plumbing repair may be only one part of the work. Ask whether opening finishes, access, replacement parts and reinstatement are included or need separate trades. Keep the agreed scope and photographs for your own records. If there is immediate danger or water near live electrical equipment, use the appropriate emergency assistance rather than waiting for a web-form reply.",
           "nl": "De sanitaire herstelling kan één deel van het werk zijn. Vraag of openmaken, toegang, vervangstukken en herstel van afwerking inbegrepen zijn of andere vakmensen vragen. Bewaar scope en foto’s voor uw dossier. Gebruik passende noodhulp bij direct gevaar of water bij elektrische toestellen en wacht niet op een formulierantwoord.",
-          "fr": "Pour un diagnostic fiable sur votre installation Bulex (Fuite d’eau urgente en Belgique : les bons réflexes avant le passage du plombier), il est essentiel de distinguer les observations sûres que vous pouvez relever sans ouvrir l’appareil et les contrôles réservés à un chauffagiste agréé en Belgique. Précisez si le problème survient en demande de chauffage, lors d’un puisage d’eau chaude ou après une coupure de courant, ainsi que la pression lue sur le manomètre (normalement entre 1,0 et 1,5 bar à froid). Transmettre la référence complète de l’appareil, votre code postal et une photo claire de l’écran ou de l’installation permet à notre équipe de préparer l’intervention et de confirmer la disponibilité adaptée à votre adresse."
+          "fr": "Demandez ce que comprend la visite : recherche et réparation de la canalisation ou également dépose et remise en état des finitions. En cas de risque électrique ou d’inondation importante, coupez l’eau et le courant en sécurité et contactez les services d’urgence si nécessaire."
         }
       }
     ],
@@ -595,10 +595,10 @@
         "Verduidelijk leidingwerk en afwerking apart."
       ],
       "fr": [
-        "Notez le modèle complet de votre appareil Bulex sur l’étiquette signalétique ou l’attestation.",
-        "Relevez le code erreur exact (ex. F28, F22, F75) et la pression affichée sur le manomètre.",
-        "Indiquez si le chauffage, l’eau chaude sanitaire ou les deux sont affectés.",
-        "N’ouvrez jamais le capot de la chaudière et signalez toute particularité d’accès ou de syndic."
+        "Coupez l’arrivée d’eau si possible et signalez tout écoulement actif.",
+        "Notez quand l’humidité ou le goutte-à-goutte apparaît.",
+        "Organisez l’accès aux gaines communes avec le syndic.",
+        "Distinguez la réparation de plomberie des travaux de finition."
       ]
     },
     "sources": [
@@ -637,36 +637,36 @@
         "heading": {
           "en": "F.29 and F.28 are not the same description",
           "nl": "F.29 en F.28 zijn niet dezelfde omschrijving",
-          "fr": "Comprendre le symptôme et préparer le diagnostic"
+          "fr": "Distinguer le code F29 du code F28"
         },
         "body": {
           "en": "F.28 concerns ignition failure; F.29 refers to a failure after operation has begun. Copy exactly what is displayed, including punctuation and any alternating message. A video or photograph can help the technician distinguish messages that appear briefly. Consult the matching user manual, as model generations can differ.",
           "nl": "F.28 betreft mislukte ontsteking; F.29 betreft uitval nadat werking begon. Neem het scherm exact over, inclusief punten en afwisselende meldingen. Een video of foto helpt bij kort zichtbare meldingen. Raadpleeg de passende gebruikershandleiding: generaties kunnen verschillen.",
-          "fr": "Pour un diagnostic fiable sur votre installation Bulex (Code erreur Bulex F29 à Anvers : pourquoi la flamme s’éteint en cours de cycle), il est essentiel de distinguer les observations sûres que vous pouvez relever sans ouvrir l’appareil et les contrôles réservés à un chauffagiste agréé en Belgique. Précisez si le problème survient en demande de chauffage, lors d’un puisage d’eau chaude ou après une coupure de courant, ainsi que la pression lue sur le manomètre (normalement entre 1,0 et 1,5 bar à froid). Transmettre la référence complète de l’appareil, votre code postal et une photo claire de l’écran ou de l’installation permet à notre équipe de préparer l’intervention et de confirmer la disponibilité adaptée à votre adresse."
+          "fr": "Alors que F28 signale un échec dès l’allumage initial, F29 indique une perte de flamme en cours de cycle suivie d’une tentative de réallumage infructueuse. Notez la ponctuation exacte et tout message alternant sur l’afficheur avant de contacter votre chauffagiste."
         }
       },
       {
         "heading": {
           "en": "Describe the pattern before arranging the visit",
           "nl": "Beschrijf het patroon vóór de afspraak",
-          "fr": "Vérifier le modèle exact Bulex et l’historique d’entretien"
+          "fr": "Décrire les circonstances d’apparition à Anvers ou ailleurs"
         },
         "body": {
           "en": "Does it happen during heating, domestic hot-water use or after a long idle period? Does it affect the whole property? Mention recent interruptions and previous repairs. The answer can help prepare a diagnostic visit in Antwerp, but a remote description does not confirm a gas supply, electrical or appliance fault.",
           "nl": "Gebeurt het bij verwarming, warmwatergebruik of na lange stilstand? Is de hele woning getroffen? Vermeld onderbrekingen en eerdere herstellingen. Zo kan een diagnosebezoek in Antwerpen worden voorbereid, zonder op afstand een gas-, elektrisch of toestelprobleem te bevestigen.",
-          "fr": "Pour un diagnostic fiable sur votre installation Bulex (Code erreur Bulex F29 à Anvers : pourquoi la flamme s’éteint en cours de cycle), il est essentiel de distinguer les observations sûres que vous pouvez relever sans ouvrir l’appareil et les contrôles réservés à un chauffagiste agréé en Belgique. Précisez si le problème survient en demande de chauffage, lors d’un puisage d’eau chaude ou après une coupure de courant, ainsi que la pression lue sur le manomètre (normalement entre 1,0 et 1,5 bar à froid). Transmettre la référence complète de l’appareil, votre code postal et une photo claire de l’écran ou de l’installation permet à notre équipe de préparer l’intervention et de confirmer la disponibilité adaptée à votre adresse."
+          "fr": "Précisez si F29 survient en demande de chauffage, lors d’un puisage d’eau chaude sanitaire ou après une longue période d’arrêt. Mentionnez également d’éventuelles coupures de gaz, travaux dans la rue ou interventions récentes sur la chaudière."
         }
       },
       {
         "heading": {
           "en": "Keep access and authorisation ready",
           "nl": "Regel toegang en toestemming",
-          "fr": "Spécificités du logement et de l’installation en Belgique"
+          "fr": "Organiser l’accès et éviter les réarmements répétés"
         },
         "body": {
           "en": "For a rented apartment, tell the owner about a recurring fault and agree who will authorise work. Include the address, floor, access restrictions and any shared heating infrastructure. Avoid repeated resets as a workaround. If you suspect an immediate danger, contact the relevant emergency service instead of waiting for a routine repair appointment.",
           "nl": "Meld als huurder een terugkerende storing aan de eigenaar en spreek af wie werken kan toestaan. Geef adres, verdieping, toegangsbeperkingen en gedeelde verwarming door. Gebruik voortdurend resetten niet als oplossing. Contacteer bij vermoed direct gevaar de hulpdienst en wacht niet op een gewone afspraak.",
-          "fr": "Pour un diagnostic fiable sur votre installation Bulex (Code erreur Bulex F29 à Anvers : pourquoi la flamme s’éteint en cours de cycle), il est essentiel de distinguer les observations sûres que vous pouvez relever sans ouvrir l’appareil et les contrôles réservés à un chauffagiste agréé en Belgique. Précisez si le problème survient en demande de chauffage, lors d’un puisage d’eau chaude ou après une coupure de courant, ainsi que la pression lue sur le manomètre (normalement entre 1,0 et 1,5 bar à froid). Transmettre la référence complète de l’appareil, votre code postal et une photo claire de l’écran ou de l’installation permet à notre équipe de préparer l’intervention et de confirmer la disponibilité adaptée à votre adresse."
+          "fr": "En location, prévenez le propriétaire afin d’autoriser le diagnostic technique. Évitez d’appuyer sans cesse sur Reset pour forcer le redémarrage : une récidive impose un contrôle professionnel du bloc gaz, de l’électrode d’ionisation et de l’évacuation des fumées."
         }
       }
     ],
@@ -682,10 +682,9 @@
         "Vermeld eerdere herstellingen en model."
       ],
       "fr": [
-        "Notez le modèle complet de votre appareil Bulex sur l’étiquette signalétique ou l’attestation.",
-        "Relevez le code erreur exact (ex. F28, F22, F75) et la pression affichée sur le manomètre.",
-        "Indiquez si le chauffage, l’eau chaude sanitaire ou les deux sont affectés.",
-        "N’ouvrez jamais le capot de la chaudière et signalez toute particularité d’accès ou de syndic."
+        "Notez le code F29 exact et le modèle complet de la chaudière.",
+        "Indiquez s’il survient en chauffage ou en eau chaude sanitaire.",
+        "Évitez les réarmements répétés et prévoyez un diagnostic agréé."
       ]
     },
     "sources": [
@@ -725,36 +724,36 @@
         "heading": {
           "en": "Use complete model references",
           "nl": "Gebruik volledige modelreferenties",
-          "fr": "Comprendre le symptôme et préparer le diagnostic"
+          "fr": "Relever les références complètes de l’ancienne chaudière"
         },
         "body": {
           "en": "ThemaFast Condens models appear with different output references and suffixes in manufacturer documentation. Keep the appliance label and previous quotation available rather than relying on a casing photograph. The final reference should be checked against the actual installation and current documentation before a purchase is agreed.",
           "nl": "ThemaFast Condens-modellen hebben verschillende vermogensreferenties en toevoegingen in de fabrikantdocumentatie. Houd typeplaatje en vorige offerte klaar in plaats van alleen een mantelfoto te gebruiken. Controleer de uiteindelijke referentie met de installatie en actuele documentatie vóór aankoop.",
-          "fr": "Pour un diagnostic fiable sur votre installation Bulex (Remplacer une chaudière par une Bulex ThemaFast Condens à Bruxelles), il est essentiel de distinguer les observations sûres que vous pouvez relever sans ouvrir l’appareil et les contrôles réservés à un chauffagiste agréé en Belgique. Précisez si le problème survient en demande de chauffage, lors d’un puisage d’eau chaude ou après une coupure de courant, ainsi que la pression lue sur le manomètre (normalement entre 1,0 et 1,5 bar à froid). Transmettre la référence complète de l’appareil, votre code postal et une photo claire de l’écran ou de l’installation permet à notre équipe de préparer l’intervention et de confirmer la disponibilité adaptée à votre adresse."
+          "fr": "La famille ThemaFast Condens existe en plusieurs puissances et variantes techniques. Relevez la plaque signalétique ou la fiche technique de votre ancien appareil afin de comparer le raccordement gaz, la puissance sanitaire et la compatibilité avec votre installation."
         }
       },
       {
         "heading": {
           "en": "Ask about the shared flue and removal route",
           "nl": "Vraag naar gedeelde rookgasafvoer en verwijderroute",
-          "fr": "Vérifier le modèle exact Bulex et l’historique d’entretien"
+          "fr": "Vérifier le conduit collectif et l’évacuation des condensats"
         },
         "body": {
           "en": "Find out whether the flue is private or collective, and who may provide access to shared areas. Describe where condensate and water connections run. Include the floor, stairs and lift so removal and delivery can be planned. These questions belong in the assessment; the name on the boiler cannot answer them.",
           "nl": "Ga na of rookgasafvoer privatief of collectief is en wie toegang geeft tot gemeenschappelijke delen. Beschrijf condensafvoer en wateraansluitingen. Vermeld verdieping, trap en lift voor verwijdering en levering. Dit hoort bij de beoordeling; de naam op de ketel beantwoordt het niet.",
-          "fr": "Pour un diagnostic fiable sur votre installation Bulex (Remplacer une chaudière par une Bulex ThemaFast Condens à Bruxelles), il est essentiel de distinguer les observations sûres que vous pouvez relever sans ouvrir l’appareil et les contrôles réservés à un chauffagiste agréé en Belgique. Précisez si le problème survient en demande de chauffage, lors d’un puisage d’eau chaude ou après une coupure de courant, ainsi que la pression lue sur le manomètre (normalement entre 1,0 et 1,5 bar à froid). Transmettre la référence complète de l’appareil, votre code postal et une photo claire de l’écran ou de l’installation permet à notre équipe de préparer l’intervention et de confirmer la disponibilité adaptée à votre adresse."
+          "fr": "Dans les immeubles bruxellois, assurez-vous que le conduit d’évacuation des fumées n’est pas partagé avant de commander une chaudière à condensation, car un conduit collectif impose des règles strictes. Prévoyez aussi le raccordement des condensats vers une évacuation adaptée et l’accès par escalier ou ascenseur."
         }
       },
       {
         "heading": {
           "en": "Compare the complete quotation",
           "nl": "Vergelijk de volledige offerte",
-          "fr": "Spécificités du logement et de l’installation en Belgique"
+          "fr": "Comparer un devis d’installation complet"
         },
         "body": {
           "en": "Ask whether controls, adaptation of connections, removal, commissioning and applicable taxes are included. Describe any new bathroom or household change affecting hot-water demand. A lower appliance-only price cannot be compared directly with a complete installation proposal. Keep the accepted scope so later changes can be discussed clearly.",
           "nl": "Vraag of regeling, aangepaste aansluitingen, verwijdering, ingebruikname en belastingen inbegrepen zijn. Vermeld een nieuwe badkamer of veranderd gezinspatroon. Een toestelprijs alleen is niet rechtstreeks vergelijkbaar met een volledig installatievoorstel. Bewaar de aanvaarde scope om wijzigingen duidelijk te bespreken.",
-          "fr": "Pour un diagnostic fiable sur votre installation Bulex (Remplacer une chaudière par une Bulex ThemaFast Condens à Bruxelles), il est essentiel de distinguer les observations sûres que vous pouvez relever sans ouvrir l’appareil et les contrôles réservés à un chauffagiste agréé en Belgique. Précisez si le problème survient en demande de chauffage, lors d’un puisage d’eau chaude ou après une coupure de courant, ainsi que la pression lue sur le manomètre (normalement entre 1,0 et 1,5 bar à froid). Transmettre la référence complète de l’appareil, votre code postal et une photo claire de l’écran ou de l’installation permet à notre équipe de préparer l’intervention et de confirmer la disponibilité adaptée à votre adresse."
+          "fr": "Vérifiez que la proposition inclut la dépose et l’évacuation de l’ancienne chaudière, les adaptations hydrauliques, le tubage ou la ventouse, le thermostat, la mise en service et la TVA applicable (6 % ou 21 %) plutôt que le prix de l’appareil seul."
         }
       }
     ],
@@ -770,10 +769,9 @@
         "Vergelijk werkingssfeer naast toestelprijs."
       ],
       "fr": [
-        "Notez le modèle complet de votre appareil Bulex sur l’étiquette signalétique ou l’attestation.",
-        "Relevez le code erreur exact (ex. F28, F22, F75) et la pression affichée sur le manomètre.",
-        "Indiquez si le chauffage, l’eau chaude sanitaire ou les deux sont affectés.",
-        "N’ouvrez jamais le capot de la chaudière et signalez toute particularité d’accès ou de syndic."
+        "Identifiez la référence exacte de votre chaudière actuelle.",
+        "Vérifiez si le conduit de fumées est privatif ou collectif.",
+        "Comparez l’ensemble de la prestation sur le devis, pas uniquement l’appareil."
       ]
     },
     "sources": [
@@ -813,36 +811,36 @@
         "heading": {
           "en": "Make a room-by-room description",
           "nl": "Beschrijf de situatie per kamer",
-          "fr": "Comprendre le symptôme et préparer le diagnostic"
+          "fr": "Dresser la liste des pièces qui restent froides"
         },
         "body": {
           "en": "List the rooms that remain cold and those that heat normally. Say whether the issue is new or has always occurred, and whether radiators were recently replaced. A pattern across an entire floor differs from a problem at one emitter. It helps the professional assess the system rather than assuming each cold radiator has the same cause.",
           "nl": "Noteer welke kamers koud blijven en welke normaal opwarmen. Vermeld of het nieuw of altijd zo is en of radiatoren recent vervangen zijn. Een hele verdieping verschilt van één getroffen afgiftetoestel. Zo wordt het systeem beoordeeld zonder bij elke koude radiator dezelfde oorzaak te veronderstellen.",
-          "fr": "Pour un diagnostic fiable sur votre installation Bulex (Radiateurs froids à Gand : équilibrage, purge ou réglage chaudière ?), il est essentiel de distinguer les observations sûres que vous pouvez relever sans ouvrir l’appareil et les contrôles réservés à un chauffagiste agréé en Belgique. Précisez si le problème survient en demande de chauffage, lors d’un puisage d’eau chaude ou après une coupure de courant, ainsi que la pression lue sur le manomètre (normalement entre 1,0 et 1,5 bar à froid). Transmettre la référence complète de l’appareil, votre code postal et une photo claire de l’écran ou de l’installation permet à notre équipe de préparer l’intervention et de confirmer la disponibilité adaptée à votre adresse."
+          "fr": "Notez précisément quels radiateurs restent froids en haut, en bas ou sur tout un étage tandis que d’autres chauffent normalement. Précisez si l’anomalie est nouvelle ou ancienne et si des radiateurs ont été remplacés ou déposés récemment."
         }
       },
       {
         "heading": {
           "en": "What to note about the controls",
           "nl": "Wat noteert u over de regeling?",
-          "fr": "Vérifier le modèle exact Bulex et l’historique d’entretien"
+          "fr": "Vérifier le comportement du thermostat et des vannes"
         },
         "body": {
           "en": "Write down the thermostat model and whether the heating request appears on its normal user display. Tell the team about schedule changes, a new controller or work on wiring. Do not alter installer settings to test theories. If the home is rented, keep the owner informed and locate the available control documentation.",
           "nl": "Noteer thermostaatmodel en of het normale scherm een warmtevraag toont. Vermeld gewijzigde programma’s, een nieuwe regeling of bedradingswerken. Verander geen installateursinstellingen om iets te testen. Houd als huurder de eigenaar op de hoogte en zoek de beschikbare regeldocumentatie.",
-          "fr": "Pour un diagnostic fiable sur votre installation Bulex (Radiateurs froids à Gand : équilibrage, purge ou réglage chaudière ?), il est essentiel de distinguer les observations sûres que vous pouvez relever sans ouvrir l’appareil et les contrôles réservés à un chauffagiste agréé en Belgique. Précisez si le problème survient en demande de chauffage, lors d’un puisage d’eau chaude ou après une coupure de courant, ainsi que la pression lue sur le manomètre (normalement entre 1,0 et 1,5 bar à froid). Transmettre la référence complète de l’appareil, votre code postal et une photo claire de l’écran ou de l’installation permet à notre équipe de préparer l’intervention et de confirmer la disponibilité adaptée à votre adresse."
+          "fr": "Relevez le modèle de thermostat et vérifiez s’il affiche bien une demande de chauffe. Signalez tout changement de programmation ou vanne thermostatique bloquée en position fermée après l’été sans modifier les paramètres installateur."
         }
       },
       {
         "heading": {
           "en": "Preparing an assessment in Ghent",
           "nl": "Een beoordeling in Gent voorbereiden",
-          "fr": "Spécificités du logement et de l’installation en Belgique"
+          "fr": "Préparer l’intervention à Gand ou en immeuble collectif"
         },
         "body": {
           "en": "In an apartment, state whether the radiators are connected to a private boiler or collective heating. Arrange access to relevant shared spaces and describe building-manager involvement. Send a concise room list, the boiler model and any displayed error with your enquiry. A useful visit begins with identifying which parts of the system can actually be inspected.",
           "nl": "Vermeld bij een appartement of radiatoren aan een privatieve ketel of collectieve verwarming hangen. Regel toegang tot relevante gedeelde ruimtes en overleg met de syndicus. Stuur een korte kamerlijst, ketelmodel en foutcode. Een nuttig bezoek begint bij welke delen werkelijk toegankelijk zijn.",
-          "fr": "Pour un diagnostic fiable sur votre installation Bulex (Radiateurs froids à Gand : équilibrage, purge ou réglage chaudière ?), il est essentiel de distinguer les observations sûres que vous pouvez relever sans ouvrir l’appareil et les contrôles réservés à un chauffagiste agréé en Belgique. Précisez si le problème survient en demande de chauffage, lors d’un puisage d’eau chaude ou après une coupure de courant, ainsi que la pression lue sur le manomètre (normalement entre 1,0 et 1,5 bar à froid). Transmettre la référence complète de l’appareil, votre code postal et une photo claire de l’écran ou de l’installation permet à notre équipe de préparer l’intervention et de confirmer la disponibilité adaptée à votre adresse."
+          "fr": "En appartement, vérifiez si les radiateurs dépendent d’une chaudière individuelle Bulex ou d’une chaufferie collective. Transmettez la liste des pièces concernées, la pression lue au manomètre et le modèle exact de votre appareil."
         }
       }
     ],
@@ -858,10 +856,9 @@
         "Vermeld privatieve of collectieve verwarming."
       ],
       "fr": [
-        "Notez le modèle complet de votre appareil Bulex sur l’étiquette signalétique ou l’attestation.",
-        "Relevez le code erreur exact (ex. F28, F22, F75) et la pression affichée sur le manomètre.",
-        "Indiquez si le chauffage, l’eau chaude sanitaire ou les deux sont affectés.",
-        "N’ouvrez jamais le capot de la chaudière et signalez toute particularité d’accès ou de syndic."
+        "Cartographiez les pièces froides et les étages touchés.",
+        "Notez le comportement du thermostat et la pression du circuit.",
+        "Précisez si le chauffage est individuel ou collectif."
       ]
     },
     "sources": [
@@ -900,36 +897,36 @@
         "heading": {
           "en": "Start with the existing system",
           "nl": "Begin bij het bestaande systeem",
-          "fr": "Comprendre le symptôme et préparer le diagnostic"
+          "fr": "Partir du modèle exact de chaudière ou de pompe à chaleur"
         },
         "body": {
           "en": "Bring the appliance model, controller name and any information about multiple heating circuits. Tell the team if the system includes a heat pump or separate cylinder. A controller described as “smart” is not automatically compatible with every Bulex appliance. The connection arrangement and required modules need to be checked together.",
           "nl": "Neem toestelmodel, regelingsnaam en informatie over meerdere verwarmingscircuits mee. Vermeld warmtepomp of afzonderlijke boiler. Een “slimme” thermostaat werkt niet automatisch met elk Bulex-toestel. Aansluitconcept en vereiste modules moeten samen worden gecontroleerd.",
-          "fr": "Pour un diagnostic fiable sur votre installation Bulex (Thermostat Bulex MiPro Sense ou MiGo Select à Louvain : bien vérifier la compatibilité), il est essentiel de distinguer les observations sûres que vous pouvez relever sans ouvrir l’appareil et les contrôles réservés à un chauffagiste agréé en Belgique. Précisez si le problème survient en demande de chauffage, lors d’un puisage d’eau chaude ou après une coupure de courant, ainsi que la pression lue sur le manomètre (normalement entre 1,0 et 1,5 bar à froid). Transmettre la référence complète de l’appareil, votre code postal et une photo claire de l’écran ou de l’installation permet à notre équipe de préparer l’intervention et de confirmer la disponibilité adaptée à votre adresse."
+          "fr": "Avant d’acheter un thermostat, relevez la référence précise de votre chaudière Bulex et précisez si votre réseau comporte un ou plusieurs circuits (radiateurs et plancher chauffant). Un thermostat connecté n’est pas universellement compatible avec toutes les générations."
         }
       },
       {
         "heading": {
           "en": "Separate remote access from heating operation",
           "nl": "Onderscheid afstandsbediening en verwarmingswerking",
-          "fr": "Vérifier le modèle exact Bulex et l’historique d’entretien"
+          "fr": "Distinguer panne Wi-Fi et défaut de régulation du chauffage"
         },
         "body": {
           "en": "Explain whether you want phone-app access, room scheduling or a change to the way heat is regulated. If an app connection fails, state whether local heating controls still work. Network access and appliance operation are different observations. Describe the issue without opening controls or changing wiring.",
           "nl": "Leg uit of u appbediening, kamerprogramma’s of een andere warmteregeling wilt. Werkt een appverbinding niet, vermeld dan of lokale bediening nog werkt. Netwerktoegang en toestelwerking zijn verschillende observaties. Beschrijf het probleem zonder regelingen te openen of bedrading te veranderen.",
-          "fr": "Pour un diagnostic fiable sur votre installation Bulex (Thermostat Bulex MiPro Sense ou MiGo Select à Louvain : bien vérifier la compatibilité), il est essentiel de distinguer les observations sûres que vous pouvez relever sans ouvrir l’appareil et les contrôles réservés à un chauffagiste agréé en Belgique. Précisez si le problème survient en demande de chauffage, lors d’un puisage d’eau chaude ou après une coupure de courant, ainsi que la pression lue sur le manomètre (normalement entre 1,0 et 1,5 bar à froid). Transmettre la référence complète de l’appareil, votre code postal et une photo claire de l’écran ou de l’installation permet à notre équipe de préparer l’intervention et de confirmer la disponibilité adaptée à votre adresse."
+          "fr": "Précisez si vous souhaitez un pilotage via application mobile, une programmation hebdomadaire ou une sonde extérieure. Si une connexion à distance échoue alors que le thermostat mural pilote encore correctement la chaudière, il s’agit souvent d’un souci réseau plutôt que d’une panne de chauffage."
         }
       },
       {
         "heading": {
           "en": "Ask for the whole controls proposal",
           "nl": "Vraag een volledig regelingsvoorstel",
-          "fr": "Spécificités du logement et de l’installation en Belgique"
+          "fr": "Demander un devis incluant module et mise en service"
         },
         "body": {
           "en": "For a Leuven renovation, mention planned emitter changes and household routines. Ask which thermostat, connection module and commissioning are included, and where controls will be installed. Manufacturer documentation should match the exact variants in the proposal. Do not assume a generic percentage energy saving: results depend on the building, system and use.",
           "nl": "Vermeld bij een Leuvense renovatie geplande afgiftewijzigingen en gezinspatroon. Vraag welke thermostaat, verbindingsmodule en ingebruikname inbegrepen zijn en waar bediening komt. Fabrikantdocumentatie hoort bij de exacte varianten te passen. Veronderstel geen vast besparingspercentage: resultaat hangt af van gebouw, installatie en gebruik.",
-          "fr": "Pour un diagnostic fiable sur votre installation Bulex (Thermostat Bulex MiPro Sense ou MiGo Select à Louvain : bien vérifier la compatibilité), il est essentiel de distinguer les observations sûres que vous pouvez relever sans ouvrir l’appareil et les contrôles réservés à un chauffagiste agréé en Belgique. Précisez si le problème survient en demande de chauffage, lors d’un puisage d’eau chaude ou après une coupure de courant, ainsi que la pression lue sur le manomètre (normalement entre 1,0 et 1,5 bar à froid). Transmettre la référence complète de l’appareil, votre code postal et une photo claire de l’écran ou de l’installation permet à notre équipe de préparer l’intervention et de confirmer la disponibilité adaptée à votre adresse."
+          "fr": "Pour une rénovation à Louvain ou ailleurs en Belgique, demandez que la proposition détaille le thermostat (MiPro Sense ou MiGo Select), l’éventuel module MiGo Link, l’emplacement de pose et le paramétrage final sans promesse chiffrée irréaliste d’économie."
         }
       }
     ],
@@ -945,10 +942,9 @@
         "Bevestig modules en ingebruikname."
       ],
       "fr": [
-        "Notez le modèle complet de votre appareil Bulex sur l’étiquette signalétique ou l’attestation.",
-        "Relevez le code erreur exact (ex. F28, F22, F75) et la pression affichée sur le manomètre.",
-        "Indiquez si le chauffage, l’eau chaude sanitaire ou les deux sont affectés.",
-        "N’ouvrez jamais le capot de la chaudière et signalez toute particularité d’accès ou de syndic."
+        "Relevez le modèle exact de votre chaudière Bulex et de la régulation actuelle.",
+        "Précisez les fonctions souhaitées (pilotage à distance, multi-zones).",
+        "Confirmez les modules requis et la mise en service dans le devis."
       ]
     },
     "sources": [
@@ -988,36 +984,36 @@
         "heading": {
           "en": "Record the operating moment",
           "nl": "Noteer het werkingsmoment",
-          "fr": "Comprendre le symptôme et préparer le diagnostic"
+          "fr": "Identifier le moment exact où le bruit apparaît"
         },
         "body": {
           "en": "Does the noise begin when heating starts, when a hot tap opens, or after the demand ends? Is it heard at the boiler, a pipe or a radiator? A short timeline and location are more useful than trying to name the internal part. Keep appliance covers closed and use normal user controls only.",
           "nl": "Begint het bij verwarmingsstart, een warme kraan of na het einde van de vraag? Komt het van ketel, leiding of radiator? Een korte tijdlijn en plaats helpen meer dan zelf een binnendeel benoemen. Laat kappen gesloten en gebruik alleen normale bediening.",
-          "fr": "Pour un diagnostic fiable sur votre installation Bulex (Bruit inhabituel sur une chaudière Bulex à Anderlecht : que noter pour le technicien ?), il est essentiel de distinguer les observations sûres que vous pouvez relever sans ouvrir l’appareil et les contrôles réservés à un chauffagiste agréé en Belgique. Précisez si le problème survient en demande de chauffage, lors d’un puisage d’eau chaude ou après une coupure de courant, ainsi que la pression lue sur le manomètre (normalement entre 1,0 et 1,5 bar à froid). Transmettre la référence complète de l’appareil, votre code postal et une photo claire de l’écran ou de l’installation permet à notre équipe de préparer l’intervention et de confirmer la disponibilité adaptée à votre adresse."
+          "fr": "Le bruit survient-il à l’allumage du brûleur, lors d’un puisage d’eau chaude ou en fin de cycle ? Est-il localisé dans la chaudière, les tuyauteries ou les radiateurs ? Une courte chronologie et un enregistrement audio pris sans ouvrir l’appareil orientent efficacement le technicien."
         }
       },
       {
         "heading": {
           "en": "Include changes elsewhere in the installation",
           "nl": "Vermeld veranderingen elders in de installatie",
-          "fr": "Vérifier le modèle exact Bulex et l’historique d’entretien"
+          "fr": "Signaler les autres symptômes associés dans l’installation"
         },
         "body": {
           "en": "Tell the team about recurring pressure loss, new fault messages or uneven radiator heat. Mention recent work, maintenance or renovation in the property. In an older Anderlecht house, pipe routes may cross several rooms; in an apartment, transmission through shared structures can make the perceived source misleading. Describe observations without assuming age establishes the cause.",
           "nl": "Meld terugkerend drukverlies, nieuwe foutmeldingen of ongelijke radiatorwarmte. Vermeld recente werken, onderhoud of renovatie. In een oudere Anderlechtse woning kunnen leidingen door meerdere kamers lopen; in een appartement kan geluidsoverdracht de bron moeilijk herkenbaar maken. Beschrijf observaties zonder bouwjaar als oorzaak te nemen.",
-          "fr": "Pour un diagnostic fiable sur votre installation Bulex (Bruit inhabituel sur une chaudière Bulex à Anderlecht : que noter pour le technicien ?), il est essentiel de distinguer les observations sûres que vous pouvez relever sans ouvrir l’appareil et les contrôles réservés à un chauffagiste agréé en Belgique. Précisez si le problème survient en demande de chauffage, lors d’un puisage d’eau chaude ou après une coupure de courant, ainsi que la pression lue sur le manomètre (normalement entre 1,0 et 1,5 bar à froid). Transmettre la référence complète de l’appareil, votre code postal et une photo claire de l’écran ou de l’installation permet à notre équipe de préparer l’intervention et de confirmer la disponibilité adaptée à votre adresse."
+          "fr": "Indiquez si le bruit s’accompagne de chutes de pression, d’un code erreur ou de radiateurs bruyants. Dans les maisons anciennes d’Anderlecht ou les appartements mitoyens, les vibrations peuvent se propager le long des conduites et masquer l’origine exacte."
         }
       },
       {
         "heading": {
           "en": "Prepare documents for the diagnostic visit",
           "nl": "Bereid documenten voor de diagnose voor",
-          "fr": "Spécificités du logement et de l’installation en Belgique"
+          "fr": "Préparer les documents pour la visite de diagnostic"
         },
         "body": {
           "en": "Send the model, previous service report, a short description and a safe recording if available. Ask whether the planned visit is diagnostic and how any additional repair will be agreed. A noisy appliance does not automatically need replacement. If there are signs of immediate danger, use the appropriate emergency service instead of waiting for a recording to be reviewed.",
           "nl": "Stuur model, vorig onderhoudsattest, beschrijving en eventueel veilige opname. Vraag of het bezoek voor diagnose dient en hoe bijkomende herstelling wordt afgesproken. Geluid betekent niet automatisch vervanging. Gebruik bij direct gevaar de hulpdienst en wacht niet tot een opname beoordeeld is.",
-          "fr": "Pour un diagnostic fiable sur votre installation Bulex (Bruit inhabituel sur une chaudière Bulex à Anderlecht : que noter pour le technicien ?), il est essentiel de distinguer les observations sûres que vous pouvez relever sans ouvrir l’appareil et les contrôles réservés à un chauffagiste agréé en Belgique. Précisez si le problème survient en demande de chauffage, lors d’un puisage d’eau chaude ou après une coupure de courant, ainsi que la pression lue sur le manomètre (normalement entre 1,0 et 1,5 bar à froid). Transmettre la référence complète de l’appareil, votre code postal et une photo claire de l’écran ou de l’installation permet à notre équipe de préparer l’intervention et de confirmer la disponibilité adaptée à votre adresse."
+          "fr": "Transmettez le modèle exact, votre dernière attestation d’entretien et un enregistrement sonore si possible. Un bruit anormal ne signifie pas d’office que la chaudière doit être remplacée ; un contrôle ciblé permet d’en trouver la cause."
         }
       }
     ],
@@ -1033,10 +1029,9 @@
         "Laat kappen gesloten."
       ],
       "fr": [
-        "Notez le modèle complet de votre appareil Bulex sur l’étiquette signalétique ou l’attestation.",
-        "Relevez le code erreur exact (ex. F28, F22, F75) et la pression affichée sur le manomètre.",
-        "Indiquez si le chauffage, l’eau chaude sanitaire ou les deux sont affectés.",
-        "N’ouvrez jamais le capot de la chaudière et signalez toute particularité d’accès ou de syndic."
+        "Notez à quel moment du cycle et à quel endroit le bruit est entendu.",
+        "Signalez toute variation de pression ou code erreur associé.",
+        "N’ouvrez jamais le capot de la chaudière pour localiser un bruit."
       ]
     },
     "sources": [
@@ -1075,36 +1070,36 @@
         "heading": {
           "en": "Write down the household routine",
           "nl": "Noteer het gezinspatroon",
-          "fr": "Comprendre le symptôme et préparer le diagnostic"
+          "fr": "Décrire les habitudes de puisage du foyer"
         },
         "body": {
           "en": "Explain the number of users, which showers or baths run together and when the water becomes cooler. Compare this with a period when the installation met your needs. Avoid selecting equipment from household size alone: the usage pattern and type of heater need to be considered together.",
           "nl": "Beschrijf aantal gebruikers, gelijktijdige douches of baden en wanneer het water koeler wordt. Vergelijk dit met een periode waarin de installatie voldeed. Kies niet alleen op gezinsgrootte: gebruikspatroon en toesteltype horen samen beoordeeld te worden.",
-          "fr": "Pour un diagnostic fiable sur votre installation Bulex (Débit d’eau chaude insuffisant à Anvers : dimensionner sa chaudière ou son boiler Bulex), il est essentiel de distinguer les observations sûres que vous pouvez relever sans ouvrir l’appareil et les contrôles réservés à un chauffagiste agréé en Belgique. Précisez si le problème survient en demande de chauffage, lors d’un puisage d’eau chaude ou après une coupure de courant, ainsi que la pression lue sur le manomètre (normalement entre 1,0 et 1,5 bar à froid). Transmettre la référence complète de l’appareil, votre code postal et une photo claire de l’écran ou de l’installation permet à notre équipe de préparer l’intervention et de confirmer la disponibilité adaptée à votre adresse."
+          "fr": "Indiquez le nombre d’occupants, si plusieurs douches ou bains fonctionnent simultanément et à quel moment l’eau devient tiède. Comparez avec le fonctionnement antérieur afin de savoir si le besoin a augmenté ou si la performance de l’appareil a diminué."
         }
       },
       {
         "heading": {
           "en": "Identify what produces the hot water",
           "nl": "Identificeer de warmwaterbron",
-          "fr": "Vérifier le modèle exact Bulex et l’historique d’entretien"
+          "fr": "Identifier l’équipement qui produit l’eau chaude"
         },
         "body": {
           "en": "A combi boiler, gas water heater and storage cylinder have different arrangements. Include the complete model reference and cylinder capacity if applicable. If the water turns cold at only one outlet, tell the team before assuming the central equipment is undersized. Changes at a shower or tap may need their own assessment.",
           "nl": "Combiketel, gasbadverwarmer en voorraadboiler hebben verschillende opstellingen. Vermeld volledig model en zo nodig boilerinhoud. Wordt het water maar op één tappunt koud, meld dat dan voordat u de centrale installatie te klein noemt. Een gewijzigde douche of kraan kan afzonderlijk onderzocht moeten worden.",
-          "fr": "Pour un diagnostic fiable sur votre installation Bulex (Débit d’eau chaude insuffisant à Anvers : dimensionner sa chaudière ou son boiler Bulex), il est essentiel de distinguer les observations sûres que vous pouvez relever sans ouvrir l’appareil et les contrôles réservés à un chauffagiste agréé en Belgique. Précisez si le problème survient en demande de chauffage, lors d’un puisage d’eau chaude ou après une coupure de courant, ainsi que la pression lue sur le manomètre (normalement entre 1,0 et 1,5 bar à froid). Transmettre la référence complète de l’appareil, votre code postal et une photo claire de l’écran ou de l’installation permet à notre équipe de préparer l’intervention et de confirmer la disponibilité adaptée à votre adresse."
+          "fr": "Chaudière mixte, chauffe-eau gaz Opalia ou ballon d’accumulation séparé réagissent différemment aux puisages simultanés. Relevez le modèle complet et le volume du ballon, et signalez si le manque d’eau chaude ne touche qu’un seul mitigeur."
         }
       },
       {
         "heading": {
           "en": "Compare installation requirements as well as capacity",
           "nl": "Vergelijk aansluitingen naast inhoud",
-          "fr": "Spécificités du logement et de l’installation en Belgique"
+          "fr": "Vérifier l’encombrement et les raccordements avant de surdimensionner"
         },
         "body": {
           "en": "For an Antwerp apartment, describe wall space, access and shared services before ordering. Ask how the proposed replacement connects, what controls are included and whether other work is required. A larger appliance must be assessed for the actual location. The quotation should describe removal, installation and commissioning, not just the cylinder itself.",
           "nl": "Beschrijf bij een Antwerps appartement wandruimte, toegang en gedeelde diensten vóór bestelling. Vraag naar aansluitingen, regeling en andere vereiste werken. Een groter toestel moet op de echte plaats worden beoordeeld. De offerte hoort verwijdering, plaatsing en ingebruikname te beschrijven, niet alleen de boiler.",
-          "fr": "Pour un diagnostic fiable sur votre installation Bulex (Débit d’eau chaude insuffisant à Anvers : dimensionner sa chaudière ou son boiler Bulex), il est essentiel de distinguer les observations sûres que vous pouvez relever sans ouvrir l’appareil et les contrôles réservés à un chauffagiste agréé en Belgique. Précisez si le problème survient en demande de chauffage, lors d’un puisage d’eau chaude ou après une coupure de courant, ainsi que la pression lue sur le manomètre (normalement entre 1,0 et 1,5 bar à froid). Transmettre la référence complète de l’appareil, votre code postal et une photo claire de l’écran ou de l’installation permet à notre équipe de préparer l’intervention et de confirmer la disponibilité adaptée à votre adresse."
+          "fr": "Dans un appartement à Anvers ou Bruxelles, vérifiez l’espace disponible au mur ou au sol et les raccordements avant de choisir une capacité supérieure. Un détartrage ou un réglage suffit parfois ; si un remplacement s’impose, le devis doit couvrir dépose, raccordements et mise en service."
         }
       }
     ],
@@ -1120,10 +1115,9 @@
         "Controleer model, inhoud en beschikbare ruimte."
       ],
       "fr": [
-        "Notez le modèle complet de votre appareil Bulex sur l’étiquette signalétique ou l’attestation.",
-        "Relevez le code erreur exact (ex. F28, F22, F75) et la pression affichée sur le manomètre.",
-        "Indiquez si le chauffage, l’eau chaude sanitaire ou les deux sont affectés.",
-        "N’ouvrez jamais le capot de la chaudière et signalez toute particularité d’accès ou de syndic."
+        "Comparez le débit actuel avec les performances d’origine.",
+        "Précisez les usages simultanés et le nombre de salles d’eau.",
+        "Vérifiez le modèle exact et l’espace disponible avant tout remplacement."
       ]
     },
     "sources": [

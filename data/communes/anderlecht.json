@@ -20,7 +20,7 @@
   ],
   "services": [
     "Dépannage plomberie urgence",
-    "Remplacement chaudière Vaillant",
+    "Remplacement chaudière Bulex",
     "Entretien chaudière annuel",
     "Réparation fuite d'eau",
     "Débouchage canalisations",
@@ -33,13 +33,16 @@
   ],
   "faq": [
     {
-      "q": "Intervenez-vous rapidement à Anderlecht ?",
-      "a": "Oui, nous intervenons dans tout Anderlecht, du quartier Erasme au centre, en général en 30 minutes."
+      "q": "Intervenez-vous dans tous les quartiers d’Anderlecht (1070) ?",
+      "a": "Oui, nous planifions les dépannages, entretiens obligatoires et remplacements Bulex à Cureghem, Veeweyde, autour du Parc Astrid et vers Erasme selon la disponibilité de nos techniciens."
     },
     {
-      "q": "Pouvez-vous remplacer ma chaudière à Anderlecht ?",
-      "a": "Absolument. Nous installons des chaudières Vaillant à condensation en remplacement de vos anciens appareils."
+      "q": "Pouvez-vous remplacer une ancienne chaudière à Anderlecht par un modèle Bulex ?",
+      "a": "Oui. Nous vérifions d’abord votre modèle actuel, le conduit de cheminée individuel ou collectif et vos besoins en eau chaude avant d’établir un devis."
     }
   ],
-  "last_updated": "2026-03-05T00:00:00Z"
+  "last_updated": "2026-12-09T00:00:00Z",
+  "overview": "À Anderlecht (1070), les installations varient fortement entre les maisons ouvrières mitoyennes de Cureghem et Veeweyde, les grands ensembles rénovés et les appartements récents autour d’Erasme et Neerpede. Les maisons anciennes présentent souvent des conduits étroits tandis que les immeubles exigent une coordination avec le syndic.",
+  "heatingNotes": "Le remplacement d’anciens appareils par une chaudière gaz à condensation Bulex (Thema Condens ou ThemaFast Condens) impose de vérifier l’évacuation des fumées, le raccordement des condensats et l’équilibrage des radiateurs.",
+  "plumbingNotes": "L’eau calcaire et les conduites vieillissantes favorisent l’entartrage des échangeurs et les variations de pression aux étages. Nous contrôlons d’abord les vannes accessibles, le vase d’expansion et les raccords visibles."
 }

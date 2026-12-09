@@ -20,7 +20,7 @@
   ],
   "services": [
     "Dépannage plomberie urgence",
-    "Remplacement chaudière Vaillant",
+    "Remplacement chaudière Bulex",
     "Entretien chaudière annuel",
     "Réparation fuite d'eau",
     "Installation thermostat intelligent",
@@ -33,13 +33,16 @@
   ],
   "faq": [
     {
-      "q": "Êtes-vous disponibles à Ganshoren ?",
-      "a": "Oui, Ganshoren est dans notre zone d'intervention. Nous y intervenons en environ 25 minutes."
+      "q": "Intervenez-vous dans tout Ganshoren (1083) ?",
+      "a": "Oui, nous planifions les entretiens Bulex obligatoires, dépannages et travaux sanitaires dans toute la commune de Ganshoren selon disponibilité."
     },
     {
-      "q": "Installez-vous des thermostats intelligents à Ganshoren ?",
-      "a": "Oui, nous instaurons des thermostats connectés compatibles avec les chaudières Vaillant pour optimiser votre consommation."
+      "q": "Posez-vous des thermostats intelligents compatibles Bulex à Ganshoren ?",
+      "a": "Oui, après vérification de la génération de votre chaudière Bulex pour garantir la compatibilité de la régulation."
     }
   ],
-  "last_updated": "2026-03-05T00:00:00Z"
+  "last_updated": "2026-12-09T00:00:00Z",
+  "overview": "Ganshoren (1083) associe rues résidentielles verdoyantes près du Bois du Laerbeek, maisons familiales des années 50-70 et petits immeubles autour de la Place Reine Astrid. Les chaudières gaz y sont majoritairement installées en cave sur des réseaux à radiateurs.",
+  "heatingNotes": "À Ganshoren, de nombreuses demandes combinent l’entretien périodique Bulex avec la pose d’un thermostat connecté (MiPro Sense ou MiGo Select) pour optimiser le confort entre les étages.",
+  "plumbingNotes": "Les conduites en cuivre en sous-sol et les anciennes vannes d’arrêt présentent parfois des suintements aux raccords qu’il vaut mieux traiter avant la saison froide."
 }

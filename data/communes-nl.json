@@ -1,6 +1,15 @@
 {
   "anderlecht": {
-    "building_profile": "Arbeiderswoningen in rijbebouwing, gerenoveerde sociale woningen, nieuwe residentiële nieuwbouw",
+    "building_profile": "Arbeiderswoningen in rijbebouwing, gerenoveerde sociale woningen en recente residentiële nieuwbouw",
+    "landmarks": [
+      "Constant Vanden Stockstadion",
+      "Parc Astrid",
+      "Erasmusziekenhuis",
+      "Slachthuizen van Anderlecht"
+    ],
+    "overview": "In Anderlecht (1070) varieert het woningbestand van compacte arbeiderswoningen rond Kuregem en Veeweide tot gerenoveerde sociale woonblokken en nieuwbouw nabij Erasmus en Neerpede. Oudere rijwoningen hebben vaak smalle technische nissen, terwijl appartementsgebouwen afstemming met de syndicus vragen.",
+    "heatingNotes": "Veel woningen in Anderlecht stappen over van verouderde toestellen naar een Bulex-condensatieketel zoals Thema Condens of ThemaFast Condens. In meergezinsgebouwen controleren we vooraf het rookgasafvoertype en de condensafvoer.",
+    "plumbingNotes": "Hard Brussels leidingwater en oudere koper- of staalleidingen veroorzaken regelmatig kalkafzetting en drukverlies op hogere verdiepingen. We controleren zichtbare kranen, expansievaten en hoofdafsluiters voordat ingrijpende werken worden voorgesteld.",
     "common_issues": [
       "Verouderde leidingen in arbeiderswoningen",
       "Lekken op oude centrale-verwarmingsinstallaties",
@@ -8,12 +17,27 @@
       "Waterdrukproblemen in recente gebouwen"
     ],
     "faq": [
-      { "q": "Komt u snel langs in Anderlecht?", "a": "Ja, wij komen in heel Anderlecht langs, van de Erasmuswijk tot het centrum, doorgaans binnen 30 minuten." },
-      { "q": "Kunt u mijn ketel vervangen in Anderlecht?", "a": "Zeker. Wij installeren Vaillant condensatieketels ter vervanging van uw oude toestellen." }
+      {
+        "q": "Komt u langs in heel Anderlecht (1070)?",
+        "a": "Ja, wij plannen Bulex-onderhoud, herstellingen en sanitair werk in Kuregem, Veeweide, rond Parc Astrid en in de Erasmuswijk volgens beschikbaarheid."
+      },
+      {
+        "q": "Kunt u mijn oude ketel in Anderlecht vervangen door een Bulex-toestel?",
+        "a": "Zeker. We bespreken het bestaande toestel, de rookgasafvoer en uw warmwaterbehoefte voordat we een Bulex-condensatieketel voorstellen."
+      }
     ]
   },
   "auderghem": {
-    "building_profile": "Residentiële villa's, eengezinswoningen, recente appartementen aan de rand van het bos",
+    "building_profile": "Residentiële villa's, eengezinswoningen en recente appartementen aan de rand van het bos",
+    "landmarks": [
+      "Zoniënwoud",
+      "Rood Klooster",
+      "Vorstlaan",
+      "Sportcentrum Oudergem"
+    ],
+    "overview": "Oudergem (1160) combineert ruime villa’s langs het Zoniënwoud en het Rood Klooster met eengezinswoningen uit de jaren 60–70 en moderne appartementen langs de Vorstlaan. Grote woonoppervlaktes en meerdere verdiepingen vragen een correct ingeregelde ketel en waterzijdig evenwicht.",
+    "heatingNotes": "In grotere woningen in Oudergem plaatsen of onderhouden we vaak krachtiger Bulex-condensatieketels, voorraadtoestellen zoals Isotwin Condens of GeniaAir-warmtepompen bij renovatie.",
+    "plumbingNotes": "Vochtige kelders nabij de bosrand en boomwortels in buitenafvoeren komen regelmatig voor, net als verouderende sanitaire koperen leidingen uit de jaren 70.",
     "common_issues": [
       "Onderhoud van ketels in grote villa's",
       "Vochtproblemen door de nabijheid van het bos",
@@ -21,12 +45,27 @@
       "Lekken op verouderde sanitaire installaties"
     ],
     "faq": [
-      { "q": "Bedient u heel Oudergem?", "a": "Ja, wij komen in heel Oudergem langs, ook in de wijken nabij het Zoniënwoud en het Rood Klooster." },
-      { "q": "Binnen welke termijn komt u langs in Oudergem?", "a": "Gemiddeld komen wij binnen 35 minuten langs in Oudergem, afhankelijk van de beschikbaarheid van onze teams." }
+      {
+        "q": "Bedient u heel Oudergem (1160), inclusief Rood Klooster?",
+        "a": "Ja, wij plannen onderhoud, herstellingen en ketelvervangingen in heel Oudergem volgens beschikbaarheid."
+      },
+      {
+        "q": "Kunnen jullie een grote villa in Oudergem beoordelen voor een Bulex-ketel of warmtepomp?",
+        "a": "Ja. Bezorg uw woninggegevens, afgiftesysteem (radiatoren of vloerverwarming) en huidige toestel voor een gerichte voorbereiding."
+      }
     ]
   },
   "berchem-sainte-agathe": {
-    "building_profile": "Eengezinswoningen, rustige residentiële verkavelingen, enkele appartementsgebouwen",
+    "building_profile": "Eengezinswoningen, rustige residentiële verkavelingen en kleinschalige appartementsgebouwen",
+    "landmarks": [
+      "Koning Boudewijnpark",
+      "Sint-Agathakerk",
+      "Basilix Shopping Center",
+      "Keizer Karellaan"
+    ],
+    "overview": "Sint-Agatha-Berchem (1082) bestaat vooral uit eengezinswoningen uit de jaren 50–70, rustige woonstraten rond het Koning Boudewijnpark en kleinschalige appartementsgebouwen langs de Keizer Karellaan. Ketels staan er vaak in kelders met oudere leidingtracés.",
+    "heatingNotes": "Veel aanvragen in Sint-Agatha-Berchem gaan over het vervangen van oude ketels door een Bulex-condensatieketel en het plaatsen van modulerende thermostaten (MiPro Sense of MiGo Select).",
+    "plumbingNotes": "Verouderde koperen koppelingen en oudere afvoerbuizen richting de straat vragen nauwkeurige lekdetectie of mechanische ontstopping zonder onnodig breekwerk.",
     "common_issues": [
       "Vervanging van oude ketels in eengezinswoningen",
       "Problemen met thermostaat en verwarmingsregeling",
@@ -34,12 +73,27 @@
       "Ontstoppen van afvoeren in oudere woningen"
     ],
     "faq": [
-      { "q": "Komt u langs in Sint-Agatha-Berchem?", "a": "Ja, Sint-Agatha-Berchem behoort tot onze vaste interventiezones. Gemiddeld zijn wij er binnen 30 minuten." },
-      { "q": "Biedt u ketelonderhoud aan in Sint-Agatha-Berchem?", "a": "Ja, wij bieden jaarlijkse onderhoudscontracten aan voor alle Vaillant-ketels in Sint-Agatha-Berchem." }
+      {
+        "q": "Komt u langs voor Bulex-onderhoud in Sint-Agatha-Berchem (1082)?",
+        "a": "Ja, wij plannen wettelijk ketelonderhoud met attest en herstellingen in heel 1082 volgens beschikbaarheid."
+      },
+      {
+        "q": "Kunt u een oude kamerthermostaat in Sint-Agatha-Berchem vervangen?",
+        "a": "Ja, na controle van de compatibiliteit met uw Bulex-ketelmodel bespreken we de geschikte regeling."
+      }
     ]
   },
   "bruxelles-ville": {
-    "building_profile": "Kantoorgebouwen, oude appartementen in de Vijfhoek, gerenoveerde lofts, standingresidenties",
+    "building_profile": "Kantoorgebouwen, oude appartementen in de Vijfhoek, gerenoveerde lofts en standingresidenties",
+    "landmarks": [
+      "Grote Markt",
+      "Centraal Station",
+      "Koninklijk Paleis",
+      "Vijfhoek en Marollen"
+    ],
+    "overview": "Brussel-Stad (1000) omvat historische panden in de Vijfhoek, oude appartementen in de Marollen, gerenoveerde lofts en hogere residenties nabij de Louizalaan en de Europese wijk. Strenge gevelregels en gedeelde schachten vragen vooraf duidelijk overleg.",
+    "heatingNotes": "Een Bulex-ketel vervangen in het centrum van Brussel vereist controle van collectieve rookgasafvoeren, compacte opstelruimtes en een correcte condensafvoer, eventueel met condenspomp.",
+    "plumbingNotes": "Hoogbouw en oude herenhuizen in 1000 kampen geregeld met wisselende waterdruk tussen verdiepingen, lekkende stijgleidingen en nog aanwezige loden leidingstukken.",
     "common_issues": [
       "Lekken op stijgleidingen in oude gebouwen in het centrum",
       "Waterdrukproblemen in hoogbouw",
@@ -47,13 +101,27 @@
       "Verwarmingspannes in historische gebouwen"
     ],
     "faq": [
-      { "q": "Komt u langs in het centrum van Brussel?", "a": "Ja, wij zijn actief in de hele Vijfhoek, evenals in de Europese wijk, de Louizawijk en de Marollen." },
-      { "q": "Wat is de interventietijd in Brussel-Stad?", "a": "Gemiddeld komen wij binnen 25 minuten langs in Brussel-Stad, afhankelijk van het verkeer." },
-      { "q": "Werkt u in oude gebouwen in het centrum?", "a": "Ja, onze technici hebben ervaring met historische Brusselse gebouwen en hun eigenaardigheden (stijgleidingen, loden leidingen, enz.)." }
+      {
+        "q": "Werkt u in oude gebouwen en appartementen in het centrum van Brussel (1000)?",
+        "a": "Ja, wij plannen interventies in de hele Vijfhoek, de Marollen en de Europese wijk mits toegang tot technische kokers."
+      },
+      {
+        "q": "Welke gegevens helpt u voor een ketelvervanging in Brussel-Stad?",
+        "a": "Vermeld verdieping, lifttoegang, huidig Bulex-model, foto’s van de rookgasafvoer en of de schoorsteen gemeenschappelijk is."
+      }
     ]
   },
   "etterbeek": {
-    "building_profile": "Appartementsgebouwen, herenhuizen, residenties in de Europese wijk",
+    "building_profile": "Appartementsgebouwen, herenhuizen en residenties in de Europese wijk",
+    "landmarks": [
+      "Jubelpark",
+      "Europese wijk",
+      "Jourdanplein",
+      "Station Etterbeek"
+    ],
+    "overview": "Etterbeek (1040) bestaat uit 19e-eeuwse herenhuizen die vaak opgedeeld zijn in appartementen rond De Jacht en het Jourdanplein, naast moderne residenties in de Europese wijk. Opgesplitste gebouwen vragen een correcte verhouding tussen ketelvermogen en gelijktijdig watergebruik.",
+    "heatingNotes": "Bij ketelvervanging in Etterbeek bekijken we of een compacte Bulex ThemaFast Condens volstaat of een toestel met extra warmwaterbuffer beter aansluit bij de verdiepingen.",
+    "plumbingNotes": "Kalkrijk water in 1040 belast platenwarmtewisselaars en mengkranen, terwijl oudere stijgleidingen in herenhuizen gevoelig zijn voor drukverschillen.",
     "common_issues": [
       "Lekken in appartementsgebouwen in de Europese wijk",
       "Vervanging van ketels in herenhuizen",
@@ -61,12 +129,27 @@
       "Ontkalken in zones met hard water"
     ],
     "faq": [
-      { "q": "Komt u langs in de buurt van het Jubelpark in Etterbeek?", "a": "Ja, wij komen in heel Etterbeek langs, ook in de Jubelparkwijk en rond het Jourdanplein." },
-      { "q": "Kunt u werken in appartementsgebouwen in Etterbeek?", "a": "Ja, onze technici zijn gewend aan interventies in mede-eigendommen en appartementsgebouwen in Etterbeek." }
+      {
+        "q": "Komt u langs rond het Jubelpark en het Jourdanplein in Etterbeek (1040)?",
+        "a": "Ja, wij plannen Bulex-onderhoud, depannage en sanitair herstel in heel Etterbeek volgens beschikbaarheid."
+      },
+      {
+        "q": "Wat als mijn Bulex-ketel in Etterbeek minder warm water levert door kalk?",
+        "a": "Meld of het probleem bij alle kranen optreedt en geef uw ketelmodel door, zodat we een gerichte controle inplannen."
+      }
     ]
   },
   "evere": {
-    "building_profile": "Rijwoningen, residentiële gebouwen, woonwijken uit de jaren 60-80",
+    "building_profile": "Rijwoningen, residentiële gebouwen en woonwijken uit de jaren 60–80",
+    "landmarks": [
+      "NAVO-hoofdkwartier",
+      "Begraafplaats van Brussel",
+      "Walckierspark",
+      "Wijken Paduwa en Conscience"
+    ],
+    "overview": "Evere (1140) wordt gekenmerkt door rijwoningen en middelhoge appartementsgebouwen uit de jaren 60–80 in wijken zoals Paduwa, Conscience en rond de NAVO. Veel ketels hangen in compacte keukenkasten of kleine bergingen.",
+    "heatingNotes": "Bij onderhoud of vervanging van een Bulex-ketel in Evere controleren we naast de verbranding ook de rookgasafvoer en vastzittende thermostatische radiatorkranen in oudere circuits.",
+    "plumbingNotes": "Oudere stijgleidingen en afvoerbuizen in appartementsblokken uit de jaren 60–80 vertonen geregeld verstoppingen of kleine lekken achter keukenkasten.",
     "common_issues": [
       "Vervanging van verouderde ketels in rijwoningen",
       "Ontstoppen van afvoeren in oudere constructies",
@@ -74,12 +157,27 @@
       "Radiatorproblemen in appartementen"
     ],
     "faq": [
-      { "q": "Komt u langs in Evere?", "a": "Ja, Evere ligt in onze prioritaire interventiezone. Gemiddeld zijn wij er binnen 25 minuten." },
-      { "q": "Vervangt u ketels in Evere?", "a": "Ja, wij vervangen oude ketels door Vaillant condensatiemodellen die geschikt zijn voor de woningen van Evere." }
+      {
+        "q": "Komt u langs voor Bulex-onderhoud en herstelling in Evere (1140)?",
+        "a": "Ja, wij plannen periodiek onderhoud met wettelijk attest, ketelherstellingen en sanitair werk in heel Evere volgens beschikbaarheid."
+      },
+      {
+        "q": "Vervangt u oude gasketels in rijwoningen en appartementen in Evere?",
+        "a": "Ja. We bekijken het huidige toestel, de beschikbare ruimte en de rookgasafvoer om een passend Bulex-condensatiemodel voor te stellen."
+      }
     ]
   },
   "forest": {
-    "building_profile": "Art-decorijwoningen, appartementsgebouwen, groene woonwijken",
+    "building_profile": "Art-decorijwoningen, appartementsgebouwen en groene woonwijken",
+    "landmarks": [
+      "Hoogte 100",
+      "Dudenpark",
+      "Park van Vorst",
+      "Abdijwijk van Vorst"
+    ],
+    "overview": "Vorst (1190) kent grote hoogteverschillen tussen de art-decorijwoningen op Hoogte 100 en rond het Dudenpark enerzijds en de lagergelegen straten nabij de abdij en het kanaal anderzijds. Dat reliëf beïnvloedt zowel waterdruk als kelderafvoer.",
+    "heatingNotes": "Hoge burgerhuizen in Vorst vragen om een goed ingeregeld verwarmingscircuit en voldoende pompopvoerhoogte zodat ook de bovenste verdiepingen gelijkmatig warm worden met uw Bulex-ketel.",
+    "plumbingNotes": "Kelders in lagergelegen wijken van Vorst zijn gevoeliger voor terugslag uit de riolering en vocht, terwijl oudere art-decoleidingen nauwkeurig lekonderzoek vergen.",
     "common_issues": [
       "Lekken in art-decowoningen met oude leidingen",
       "Vervanging van ketels in rijwoningen",
@@ -87,12 +185,27 @@
       "Verwarmingspannes in de winter"
     ],
     "faq": [
-      { "q": "Komt u in heel Vorst langs?", "a": "Ja, wij bedienen heel Vorst, van de wijk Altitude 100 tot het Vorstpark." },
-      { "q": "Wat is de termijn voor een loodgieterspoedgeval in Vorst?", "a": "Bij spoedgevallen in Vorst zijn wij gemiddeld binnen 30 minuten ter plaatse." }
+      {
+        "q": "Komt u in heel Vorst (1190), van Hoogte 100 tot beneden-Vorst?",
+        "a": "Ja, wij plannen Bulex-onderhoud, herstellingen en loodgieterij in heel Vorst volgens beschikbaarheid."
+      },
+      {
+        "q": "Helpt u bij koude radiatoren op de bovenste verdieping in een Vorstse woning?",
+        "a": "Ja, we controleren keteldruk, expansievat, ontluchting en inregeling van het volledige circuit."
+      }
     ]
   },
   "ganshoren": {
-    "building_profile": "Eengezinswoningen, residentiële villa's, enkele kleine appartementsgebouwen",
+    "building_profile": "Eengezinswoningen, residentiële villa's en kleine appartementsgebouwen",
+    "landmarks": [
+      "Laarbeekbos",
+      "Basiliek-omgeving",
+      "Koningin Astridplein",
+      "Van Overbekelaan"
+    ],
+    "overview": "Ganshoren (1083) combineert groene woonstraten nabij het Laarbeekbos met eengezinswoningen uit de jaren 50–70 en kleine appartementsblokken rond het Koningin Astridplein. Ketels staan er meestal in de kelder op traditionele radiatorcircuits.",
+    "heatingNotes": "Bewoners in Ganshoren combineren periodiek Bulex-onderhoud vaak met het plaatsen van een slimme thermostaat (MiPro Sense of MiGo Select) voor zuiniger en gelijkmatiger stookgedrag.",
+    "plumbingNotes": "Oudere koperen kelderleidingen en verouderde stopkranen vertonen soms kleine druppellekken bij koppelingen die we tijdig kunnen verhelpen.",
     "common_issues": [
       "Vervanging van ketels in eengezinswoningen",
       "Onderhoud van verouderende verwarmingssystemen",
@@ -100,40 +213,83 @@
       "Thermostaatproblemen"
     ],
     "faq": [
-      { "q": "Bent u beschikbaar in Ganshoren?", "a": "Ja, Ganshoren ligt in onze interventiezone. Wij zijn er in ongeveer 25 minuten." },
-      { "q": "Installeert u slimme thermostaten in Ganshoren?", "a": "Ja, wij plaatsen verbonden thermostaten die compatibel zijn met Vaillant-ketels om uw verbruik te optimaliseren." }
+      {
+        "q": "Bent u beschikbaar in heel Ganshoren (1083)?",
+        "a": "Ja, wij plannen Bulex-onderhoud, herstellingen en loodgieterij in Ganshoren volgens de beschikbaarheid van onze technici."
+      },
+      {
+        "q": "Installeert u slimme thermostaten op Bulex-ketels in Ganshoren?",
+        "a": "Ja, wij controleren eerst het exacte model van uw Bulex-ketel om de passende MiPro Sense- of MiGo Select-regeling te plaatsen."
+      }
     ]
   },
   "ixelles": {
-    "building_profile": "Art-nouveauherenhuizen, oude appartementen met verouderde stijgleidingen, gerenoveerde mede-eigendommen",
+    "building_profile": "Art-nouveauherenhuizen, oude appartementen met verouderde stijgleidingen en gerenoveerde mede-eigendommen",
+    "landmarks": [
+      "Flageyplein",
+      "Vijvers van Elsene",
+      "Louizalaan",
+      "Kasteleinswijk & ULB"
+    ],
+    "overview": "Elsene (1050) combineert statige art-nouveauherenhuizen rond Kastelein en de Vijvers van Elsene met druk bewoonde appartementen nabij Flagey, Matonge en de ULB. Opgesplitste herenhuizen delen vaak smalle technische kokers en schachten.",
+    "heatingNotes": "In appartementsgebouwen en studio’s in Elsene plaatsen en onderhouden we veel compacte Bulex-ketels zoals ThemaFast Condens, met extra aandacht voor ontkalking en veilige rookgasafvoer.",
+    "plumbingNotes": "Verouderde stijgleidingen, drukverlies op hogere verdiepingen tijdens piekmomenten en kalkaanslag in warmwatertoestellen behoren tot de meest gemelde klachten in 1050.",
     "common_issues": [
       "Lekken op stijgleidingen in oude gebouwen",
-      "Vervanging van Vaillant-ketels in appartementen",
+      "Vervanging van Bulex-ketels in appartementen",
       "Waterdrukproblemen in gebouwen met meerdere verdiepingen",
       "Ontkalken van boilers in zones met hard water"
     ],
     "faq": [
-      { "q": "Wat is de interventietermijn in Elsene?", "a": "Wij komen doorgaans binnen 30 minuten langs in Elsene, afhankelijk van de beschikbaarheid van onze technici." },
-      { "q": "Werkt u aan stijgleidingen van gebouwen in Elsene?", "a": "Ja, onze loodgieters werken regelmatig aan de stijgleidingen van oude gebouwen in de Flageywijk en rond de Vijvers van Elsene." },
-      { "q": "Biedt u onderhoudscontracten voor Vaillant-ketels aan in Elsene?", "a": "Ja, wij bieden jaarlijkse onderhoudscontracten aan voor alle Vaillant-ketels, inclusief volledige controle en reiniging." }
+      {
+        "q": "Biedt u onderhoud en herstelling voor Bulex-ketels in Elsene (1050)?",
+        "a": "Ja, wij voeren periodiek ketelonderhoud met wettelijk attest en depannages uit in heel Elsene volgens beschikbaarheid."
+      },
+      {
+        "q": "Werkt u aan stijgleidingen in oudere appartementsgebouwen in Elsene?",
+        "a": "Ja. Vermeld verdieping en contactgegevens van de eigenaar of syndicus wanneer gemeenschappelijke leidingen betrokken zijn."
+      }
     ]
   },
   "jette": {
-    "building_profile": "Eengezinswoningen, rijwoningen uit de jaren 60–80, enkele nieuwbouwwoningen",
+    "building_profile": "Eengezinswoningen, rijwoningen uit de jaren 60–80 en enkele nieuwbouwwoningen",
+    "landmarks": [
+      "Koning Boudewijnpark",
+      "UZ Brussel / Brugmann",
+      "Kardinaal Mercierplein",
+      "Dielegembos"
+    ],
+    "overview": "Jette (1090) omvat rijwoningen rond het Kardinaal Mercierplein en de Spiegel, eengezinswoningen uit de jaren 60–80 nabij Dielegem en recente appartementen rond het UZ Brussel.",
+    "heatingNotes": "Het vervangen van oudere ketels door een zuinige Bulex-condensatieketel verhelpt in veel Jetse woningen schommelende kamertemperaturen en thermostaatstoringen.",
+    "plumbingNotes": "Afvoeren onder oudere rijwoningen en radiatorkranen die door ouderdom lekken vragen om gerichte controle met camera of mechanische ontstopping.",
     "common_issues": [
       "Vervanging van oude gasketels in rijwoningen",
       "Ontstoppen van afvoeren in oudere woningen",
       "Radiatorlekken in centrale-verwarmingsinstallaties",
-      "Thermostaatproblemen bij Vaillant-ketels"
+      "Thermostaatproblemen bij Bulex-ketels"
     ],
     "faq": [
-      { "q": "Komt u snel langs in Jette?", "a": "Ja, Jette behoort tot onze prioritaire interventiezones. Gemiddeld komen wij binnen 25 minuten langs." },
-      { "q": "Kunt u mijn oude ketel vervangen in Jette?", "a": "Zeker. Wij zijn gespecialiseerd in het vervangen van oude ketels door zuinigere en milieuvriendelijkere Vaillant condensatiemodellen." },
-      { "q": "Ontstopt u afvoeren in Jette?", "a": "Ja, wij ontstoppen mechanisch en met hogedrukspuiten in heel Jette." }
+      {
+        "q": "Komt u langs in heel Jette (1090), ook rond het Kardinaal Mercierplein en UZ Brussel?",
+        "a": "Ja, wij plannen Bulex-onderhoud, ketelherstellingen en ontstoppingen in heel Jette volgens beschikbaarheid."
+      },
+      {
+        "q": "Kunt u een oude ketel in Jette vervangen door een nieuw Bulex-condensatiemodel?",
+        "a": "Zeker. We beoordelen eerst uw huidige toestel, schoorsteen en warmwaterbehoefte voor een duidelijke offerte."
+      }
     ]
   },
   "koekelberg": {
-    "building_profile": "Rijwoningen, kleine appartementsgebouwen, woonwijken rond de Basiliek",
+    "building_profile": "Rijwoningen, kleine appartementsgebouwen en woonwijken rond de Basiliek",
+    "landmarks": [
+      "Basiliek van Koekelberg",
+      "Elisabethpark",
+      "Simonis",
+      "Jettelaan"
+    ],
+    "overview": "Koekelberg (1081) is een compacte gemeente rond het Elisabethpark, Simonis en het Basiliekplateau. Vroeg-20e-eeuwse rijwoningen en kleine appartementsgebouwen vragen vaak modernisering van oudere leidingen en ketels.",
+    "heatingNotes": "Compacte Bulex-wandcondensatieketels passen goed in smalle keukens of bergingen in Koekelberg, mits controle van de rookgasafvoer en condensafvoer.",
+    "plumbingNotes": "Oude loden waterleidingen in vooroorlogse kelders en verstopte afvoeren in kleine mede-eigendommen zijn veelvoorkomende aandachtspunten in 1081.",
     "common_issues": [
       "Vervanging van ketels in rijwoningen",
       "Lekken op oude loden leidingen",
@@ -141,12 +297,27 @@
       "Ontstoppen van afvoeren"
     ],
     "faq": [
-      { "q": "Komt u langs in Koekelberg?", "a": "Ja, Koekelberg ligt in onze interventiezone. Dankzij de nabijheid van onze teams zijn wij er snel." },
-      { "q": "Kunt u loden leidingen vervangen in Koekelberg?", "a": "Ja, wij vervangen oude loden leidingen door moderne materialen die voldoen aan de huidige normen." }
+      {
+        "q": "Komt u langs rond Simonis en de Basiliek in Koekelberg (1081)?",
+        "a": "Ja, wij plannen Bulex-onderhoud, herstellingen en sanitair werk in heel Koekelberg volgens beschikbaarheid."
+      },
+      {
+        "q": "Kunt u oude loden leidingen vervangen in Koekelberg?",
+        "a": "Ja, wij vervangen verouderde loden leidingstukken door moderne, veilige materialen volgens de huidige normen."
+      }
     ]
   },
   "molenbeek": {
-    "building_profile": "Gerenoveerde arbeiderswoningen, appartementsgebouwen, nieuwbouw langs het kanaal",
+    "building_profile": "Gerenoveerde arbeiderswoningen, appartementsgebouwen en nieuwbouw langs het kanaal",
+    "landmarks": [
+      "Kasteel Karreveld",
+      "Scheutbospark",
+      "Kanaalzone",
+      "Graaf van Vlaanderen"
+    ],
+    "overview": "Sint-Jans-Molenbeek (1080) verbindt dichtbebouwde arbeiderswoningen uit de 19e eeuw en moderne lofts langs het kanaal met rustigere woonwijken rond Karreveld en het Scheutbospark.",
+    "heatingNotes": "In gerenoveerde appartementen en rijwoningen in Molenbeek verzorgen we Bulex-onderhoud, storingsdiagnose (F28, F22, F75) en ketelvervanging volgens de huidige normen.",
+    "plumbingNotes": "Vochtige kelders in de kanaalzone en intensief belaste afvoerleidingen vragen vaak gerichte lekdetectie en controle van terugslagkleppen.",
     "common_issues": [
       "Verouderde leidingen in arbeiderswoningen",
       "Vervanging van oude ketels",
@@ -154,12 +325,27 @@
       "Verwarmingspannes in appartementsgebouwen"
     ],
     "faq": [
-      { "q": "Bedient u Sint-Jans-Molenbeek?", "a": "Ja, wij komen in heel Molenbeek langs, van de kanaalwijken tot de residentiële zones." },
-      { "q": "Wat is de interventietermijn in Molenbeek?", "a": "Gemiddeld komen wij binnen 25 minuten langs in Sint-Jans-Molenbeek." }
+      {
+        "q": "Bedient u heel Sint-Jans-Molenbeek (1080), van het kanaal tot Scheutbos?",
+        "a": "Ja, wij plannen Bulex-onderhoud, depannage en sanitair herstel in heel Molenbeek volgens beschikbaarheid."
+      },
+      {
+        "q": "Welke informatie geeft u het best door bij een storing in Molenbeek?",
+        "a": "Vermeld de foutcode op het Bulex-scherm, het volledige model, uw postcode 1080 en of ook warm water uitvalt."
+      }
     ]
   },
   "saint-gilles": {
     "building_profile": "Art-nouveauherenhuizen, oude appartementsgebouwen, lofts en hedendaagse renovaties",
+    "landmarks": [
+      "Sint-Gillisvoorplein",
+      "Hortamuseum",
+      "Bareel van Sint-Gillis",
+      "Hallepoort"
+    ],
+    "overview": "Sint-Gillis (1060) staat bekend om zijn hoge art-nouveauherenhuizen en opgesplitste appartementsgebouwen tussen de Hallepoort, het Voorplein en Ma Campagne. Hoge plafonds en smalle technische kokers bepalen er het ontwerp.",
+    "heatingNotes": "Bij renovatie of vervanging in Sint-Gillis stemmen we de Bulex-ketel en eventuele micro-accumulatie (ThemaFast Condens) af op hoge radiatorcircuits en gelijktijdig sanitair gebruik.",
+    "plumbingNotes": "Gedeelde verticale afvoeren, oude leidingstukken en kalkaanslag in warmwaterwisselaars zijn typische aandachtspunten in 1060.",
     "common_issues": [
       "Lekken op oude leidingen in art-nouveauwoningen",
       "Problemen met stijgleidingen in appartementsgebouwen",
@@ -167,12 +353,27 @@
       "Ontkalken in zones met hard water"
     ],
     "faq": [
-      { "q": "Komt u langs in Sint-Gillis?", "a": "Ja, wij komen in heel Sint-Gillis langs, van het Voorplein tot de Barrière, langs de Zuidwijk." },
-      { "q": "Kent u de eigenaardigheden van art-nouveauwoningen?", "a": "Ja, onze technici hebben ervaring met art-nouveaugebouwen in Sint-Gillis en hun specifieke leidingen en configuraties." }
+      {
+        "q": "Heeft u ervaring met art-nouveauwoningen in Sint-Gillis (1060)?",
+        "a": "Ja, wij plannen Bulex-onderhoud, lekdetectie en ketelvervanging in heel Sint-Gillis volgens beschikbaarheid."
+      },
+      {
+        "q": "Kunt u ook in opgesplitste appartementsgebouwen in Sint-Gillis werken?",
+        "a": "Ja, geef bij gemeenschappelijke schachten of stijgleidingen vooraf door wie toegang verleent."
+      }
     ]
   },
   "saint-josse-ten-noode": {
-    "building_profile": "Oude appartementsgebouwen, handelspanden met woningen op de verdiepingen, recente renovaties",
+    "building_profile": "Oude appartementsgebouwen, handelspanden met woningen en recente renovaties",
+    "landmarks": [
+      "Sint-Joostplein",
+      "Kruidtuin (Botanique)",
+      "Madou & Koningsstraat",
+      "Houwaertplein"
+    ],
+    "overview": "Sint-Joost-ten-Node (1210) is de dichtstbevolkte gemeente van het land, met veel handelspanden op het gelijkvloers en verdiepingsappartementen rond Kruidtuin, Madou en het Sint-Joostplein.",
+    "heatingNotes": "Compact geplaatste Bulex-wandketels in appartementen in Sint-Joost vragen voldoende ventilatie, een conforme rookgasafvoer en regelmatig tweejaarlijks onderhoud met attest.",
+    "plumbingNotes": "Intensief watergebruik in gemengde woon- en handelsgebouwen veroorzaakt regelmatig drukverlies op hogere verdiepingen en verstoppingen op gedeelde afvoeren.",
     "common_issues": [
       "Lekken in oude gebouwen met hoge bevolkingsdichtheid",
       "Verouderde leidingen in gebouwen met handel en wonen",
@@ -180,12 +381,27 @@
       "Waterdrukproblemen"
     ],
     "faq": [
-      { "q": "Komt u langs in Sint-Joost-ten-Node?", "a": "Ja, Sint-Joost is een van de gemeenten die het dichtst bij onze basis liggen. Wij zijn er in ongeveer 20 minuten." },
-      { "q": "Kunt u werken in appartementsgebouwen in Sint-Joost?", "a": "Ja, onze technici zijn gewend aan interventies in appartementsgebouwen en mede-eigendommen in Sint-Joost." }
+      {
+        "q": "Komt u langs in appartementsgebouwen in Sint-Joost-ten-Node (1210)?",
+        "a": "Ja, wij plannen Bulex-onderhoud, herstellingen en loodgieterij in heel Sint-Joost volgens beschikbaarheid."
+      },
+      {
+        "q": "Wat geeft u best door voor een compact geplaatste ketel in 1210?",
+        "a": "Stuur een foto van de opstellingsruimte, het exacte Bulex-model en eventuele parkeer- of toegangsinformatie."
+      }
     ]
   },
   "schaerbeek": {
-    "building_profile": "Art-decoburgerhuizen, appartementsgebouwen, gerenoveerde sociale woningen",
+    "building_profile": "Art-decoburgerhuizen, appartementsgebouwen en gerenoveerde sociale woningen",
+    "landmarks": [
+      "Josaphatpark",
+      "Station Schaarbeek",
+      "Hallen van Schaarbeek",
+      "Colignonplein & Helmet"
+    ],
+    "overview": "Schaarbeek (1030) omvat statige art-decoburgerhuizen rond het Josaphatpark en Diamant, historische rijwoningen rond het Colignonplein en appartementsblokken in Helmet. Hoge verdiepingen en verbouwde schoorstenen vragen nauwkeurig nazicht.",
+    "heatingNotes": "Bij Bulex-onderhoud of ketelvervanging in Schaarbeek controleren we de schouwvoering, de pompopvoerhoogte voor bovenverdiepingen en de geldige rookgasmeting voor het wettelijk attest.",
+    "plumbingNotes": "Lekken ter hoogte van platte daken of goten boven bovenste badkamers en oude loden leidingen in kelders komen regelmatig voor in 1030.",
     "common_issues": [
       "Lekken in platte daken en goten van burgerhuizen",
       "Vervanging van ketels in appartementsgebouwen",
@@ -193,13 +409,27 @@
       "Verwarmingspannes in de winter in sociale woningen"
     ],
     "faq": [
-      { "q": "Komt u in heel Schaarbeek langs?", "a": "Ja, wij bedienen heel Schaarbeek, van de Helmetwijk tot het Colignonplein, langs het Josaphatpark." },
-      { "q": "Kunt u loden leidingen vervangen in Schaarbeek?", "a": "Ja, wij vervangen loden leidingen door moderne materialen die voldoen aan de huidige sanitaire normen." },
-      { "q": "Wat kost het onderhoud van een Vaillant-ketel in Schaarbeek?", "a": "Het tarief voor een jaarlijks onderhoud hangt af van het model. Neem contact met ons op voor een vrijblijvende offerte op maat." }
+      {
+        "q": "Komt u in heel Schaarbeek (1030), van Helmet tot Diamant?",
+        "a": "Ja, wij plannen Bulex-onderhoud met attest, herstellingen en sanitair werk in heel Schaarbeek volgens beschikbaarheid."
+      },
+      {
+        "q": "Vervangt u oude loden leidingen in Schaarbeekse burgerhuizen?",
+        "a": "Ja, wij vervangen toegankelijke loden leidingen door duurzame, normconforme materialen."
+      }
     ]
   },
   "uccle": {
-    "building_profile": "Residentiële villa's, eengezinswoningen met tuin, standingwoningen, enkele recente appartementen",
+    "building_profile": "Residentiële villa's, eengezinswoningen met tuin en enkele recente appartementen",
+    "landmarks": [
+      "Koninklijke Sterrenwacht van België",
+      "Wolvendaelpark",
+      "Fort Jaco",
+      "Dieweg & Diesdelle"
+    ],
+    "overview": "Ukkel (1180) telt veel ruime villa’s met tuin rond Fort Jaco, Diesdelle en Prins van Oranje, naast oudere straten rond de Dieweg en appartementen aan Globe en Wolvendael. Meerdere badkamers vragen een ruime warmwatercapaciteit en zoneregeling.",
+    "heatingNotes": "In Ukkelse villa’s onderhouden en plaatsen we regelmatig krachtige Bulex-condensatieketels, toestellen met voorraadboiler (zoals Isotwin of Magna Aqua) of GeniaAir-warmtepompen met vloerverwarming.",
+    "plumbingNotes": "Hellende tuinpercelen in 1180 hebben vaker last van verzanding of wortelgroei in buitenafvoeren en verouderde koperen of gegalvaniseerde leidingen in bijgebouwen.",
     "common_issues": [
       "Onderhoud van verwarmingssystemen in grote villa's",
       "Vervanging van ketels in standingwoningen",
@@ -207,25 +437,55 @@
       "Afvoerproblemen op hellende terreinen"
     ],
     "faq": [
-      { "q": "Bedient u heel Ukkel?", "a": "Ja, wij komen in heel Ukkel langs, van Fort Jaco tot de Diesdelle, langs Wolvendael." },
-      { "q": "Wat is de interventietermijn in Ukkel?", "a": "Gemiddeld 35 minuten voor Ukkel, afhankelijk van de beschikbaarheid van onze teams en het verkeer." }
+      {
+        "q": "Bedient u heel Ukkel (1180), van Fort Jaco tot Diesdelle?",
+        "a": "Ja, wij plannen Bulex-onderhoud, herstellingen en sanitair werk in heel Ukkel volgens beschikbaarheid."
+      },
+      {
+        "q": "Kunt u een Bulex-ketel of boiler dimensioneren voor een woning met meerdere badkamers?",
+        "a": "Ja. Geef het aantal badkamers, vloerverwarming/radiatoren en uw huidige ketel door voor een passend voorstel."
+      }
     ]
   },
   "watermael-boitsfort": {
-    "building_profile": "Tuinwijken, eengezinswoningen, villa's aan de rand van het bos, erfgoedwoningen van Le Logis-Floréal",
+    "building_profile": "Tuinwijken, eengezinswoningen, villa's aan de rand van het bos en erfgoedwoningen van Le Logis-Floréal",
+    "landmarks": [
+      "Tuinwijk Le Logis-Floréal",
+      "Renbaan van Bosvoorde",
+      "Zoniënwoud",
+      "Keymplein"
+    ],
+    "overview": "Watermaal-Bosvoorde (1170) is bekend om de beschermde tuinwijken Le Logis-Floréal uit de jaren 20–30, rustige gezinsstraten rond het Keymplein en bosvilla’s bij de Renbaan. Erfgoedregels beperken zichtbare geveldoorvoeren.",
+    "heatingNotes": "Bij het vervangen of onderhouden van een Bulex-ketel in Le Logis-Floréal houden we rekening met bestaande schoorsteenkanalen, compacte ruimtes en beschermde gevelregels.",
+    "plumbingNotes": "Bosvocht in kelders en oude gres- of gietijzeren afvoerbuizen uit het interbellum vragen om zorgvuldige inspectie zonder onnodige graafwerken.",
     "common_issues": [
       "Onderhoud van ketels in erfgoedtuinwijken",
       "Vochtproblemen door de nabijheid van het bos",
-      "Vervanging van verwarmingssystemen in woningen uit de jaren 20-30",
+      "Vervanging van verwarmingssystemen in woningen uit de jaren 20–30",
       "Lekken op verouderde sanitaire installaties"
     ],
     "faq": [
-      { "q": "Komt u langs in Watermaal-Bosvoorde?", "a": "Ja, wij komen in heel Watermaal-Bosvoorde langs, ook in de tuinwijken van Le Logis-Floréal." },
-      { "q": "Kent u de eigenaardigheden van het erfgoed van Le Logis?", "a": "Ja, onze technici zijn vertrouwd met de beperkingen van de erfgoedgebouwen in Watermaal-Bosvoorde." }
+      {
+        "q": "Kent u de erfgoedbeperkingen in Le Logis-Floréal in Watermaal-Bosvoorde (1170)?",
+        "a": "Ja, wij passen Bulex-onderhoud en ketelvervangingen aan op bestaande schoorstenen en gevelregels."
+      },
+      {
+        "q": "Komt u ook rond het Keymplein en de Renbaan van Bosvoorde?",
+        "a": "Ja, wij bedienen heel Watermaal-Bosvoorde volgens beschikbaarheid."
+      }
     ]
   },
   "woluwe-saint-lambert": {
-    "building_profile": "Residentiële eengezinswoningen, standingappartementen, groene en luchtige wijken",
+    "building_profile": "Residentiële eengezinswoningen, standingappartementen en groene wijken",
+    "landmarks": [
+      "Woluwe Shopping Center",
+      "UZ Sint-Lucas (Saint-Luc)",
+      "Roodebeekpark",
+      "Georges Henri-wijk"
+    ],
+    "overview": "Sint-Lambrechts-Woluwe (1200) combineert groene woonstraten rond Georges Henri en Roodebeek met standingappartementen nabij het Woluwe Shopping Center en het ziekenhuis Saint-Luc. Stille werking en nauwkeurige regeling staan hier centraal.",
+    "heatingNotes": "Veel gezinnen en mede-eigendommen in 1200 kiezen voor een stille Bulex-condensatieketel met weersafhankelijke of slimme thermostaat (MiPro Sense of MiGo Select).",
+    "plumbingNotes": "Badkamerrenovaties, lekkende mengkranen en preventieve ontkalking van warmwatercircuits vormen de belangrijkste sanitaire werken in Sint-Lambrechts-Woluwe.",
     "common_issues": [
       "Vervanging van ketels in residentiële woningen",
       "Onderhoud van verwarmingssystemen in standingappartementen",
@@ -233,12 +493,27 @@
       "Problemen met thermostaat en regeling"
     ],
     "faq": [
-      { "q": "Komt u langs in Sint-Lambrechts-Woluwe?", "a": "Ja, wij bedienen heel Sint-Lambrechts-Woluwe, ook de wijken rond het Woluwe Shopping Center en het Sint-Lucasziekenhuis." },
-      { "q": "Biedt u verbonden thermostaten aan in Sint-Lambrechts-Woluwe?", "a": "Ja, wij installeren slimme thermostaten die compatibel zijn met Vaillant-ketels om uw energieverbruik te optimaliseren." }
+      {
+        "q": "Komt u langs rond het Woluwe Shopping Center en Saint-Luc in 1200?",
+        "a": "Ja, wij plannen Bulex-onderhoud met attest, depannage en sanitair herstel in heel Sint-Lambrechts-Woluwe volgens beschikbaarheid."
+      },
+      {
+        "q": "Installeert u slimme thermostaten op Bulex-ketels in Sint-Lambrechts-Woluwe?",
+        "a": "Ja, na controle van uw Bulex-model plaatsen en regelen we compatibele MiPro Sense- of MiGo Select-thermostaten."
+      }
     ]
   },
   "woluwe-saint-pierre": {
-    "building_profile": "Standingvilla's, residentiële eigendommen met tuin, kwaliteitsappartementen, diplomatieke wijken",
+    "building_profile": "Standingvilla's, residentiële eigendommen met tuin, kwaliteitsappartementen en diplomatieke wijken",
+    "landmarks": [
+      "Woluwepark",
+      "Kasteel Malou",
+      "Stokkel",
+      "Tervurenlaan"
+    ],
+    "overview": "Sint-Pieters-Woluwe (1150) omvat diplomatieke residenties langs de Tervurenlaan, ruime villa’s rond het Woluwepark en Kasteel Malou en dorpsachtige woningen in Stokkel. Grote woningen vragen betrouwbare meerzoneregeling en ruime warmwaterproductie.",
+    "heatingNotes": "In villa’s in 1150 onderhouden en vervangen we vaak Bulex-systemen met geïntegreerde of aparte boiler (zoals Isotwin Condens of Magna Aqua) en afzonderlijke kringen voor vloerverwarming en radiatoren.",
+    "plumbingNotes": "Tuinaansluitingen, vorstgevoelige buitenkranen en wortelingroei in oude tuinafvoeren zijn typische sanitaire aandachtspunten in Sint-Pieters-Woluwe.",
     "common_issues": [
       "Onderhoud van verwarmingssystemen in standingvilla's",
       "Vervanging van hoogwaardige ketels",
@@ -246,8 +521,14 @@
       "Afvoerproblemen in eigendommen met tuin"
     ],
     "faq": [
-      { "q": "Bedient u Sint-Pieters-Woluwe?", "a": "Ja, wij komen in heel Sint-Pieters-Woluwe langs, van Stokkel tot het Kasteel Malou." },
-      { "q": "Wat is de termijn voor Sint-Pieters-Woluwe?", "a": "Gemiddeld komen wij binnen 30 minuten langs in Sint-Pieters-Woluwe." }
+      {
+        "q": "Bedient u heel Sint-Pieters-Woluwe (1150), van Stokkel tot het Woluwepark?",
+        "a": "Ja, wij plannen Bulex-onderhoud met attest, herstellingen en sanitair werk in heel 1150 volgens beschikbaarheid."
+      },
+      {
+        "q": "Onderhoudt u ook grotere Bulex-installaties met voorraadboiler in Sint-Pieters-Woluwe?",
+        "a": "Ja. Vermeld bij uw aanvraag het toesteltype, de boilerinhoud en het aantal verwarmingskringen."
+      }
     ]
   }
 }

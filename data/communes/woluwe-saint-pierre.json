@@ -20,7 +20,7 @@
   ],
   "services": [
     "Dépannage plomberie urgence",
-    "Remplacement chaudière Vaillant",
+    "Remplacement chaudière Bulex",
     "Entretien chaudière annuel",
     "Réparation fuite d'eau",
     "Installation sanitaire complète",
@@ -33,13 +33,16 @@
   ],
   "faq": [
     {
-      "q": "Desservez-vous Woluwe-Saint-Pierre ?",
-      "a": "Oui, nous intervenons dans tout Woluwe-Saint-Pierre, de Stockel au Château Malou."
+      "q": "Intervenez-vous de Stockel au Château Malou et sur l’avenue de Tervueren (1150) ?",
+      "a": "Oui, nous assurons l’entretien périodique Bulex, le dépannage et la plomberie dans tout Woluwe-Saint-Pierre selon disponibilité."
     },
     {
-      "q": "Quel est le délai pour Woluwe-Saint-Pierre ?",
-      "a": "Nous intervenons en moyenne en 30 minutes à Woluwe-Saint-Pierre."
+      "q": "Entretenez-vous les installations Bulex multi-zones et ballons d’eau chaude à Woluwe-Saint-Pierre ?",
+      "a": "Oui. Indiquez votre modèle Bulex, le volume du ballon et le nombre de circuits pour préparer la visite."
     }
   ],
-  "last_updated": "2026-03-05T00:00:00Z"
+  "last_updated": "2026-12-09T00:00:00Z",
+  "overview": "Woluwe-Saint-Pierre (1150) regroupe des résidences diplomatiques le long de l’avenue de Tervueren, de vastes villas près du Parc de Woluwe et du Château Malou ainsi que le quartier animé de Stockel.",
+  "heatingNotes": "Les grandes habitations du 1150 utilisent fréquemment des chaudières Bulex avec stockage sanitaire (Isotwin Condens ou ballon Magna Aqua) et plusieurs circuits de chauffe à entretenir régulièrement.",
+  "plumbingNotes": "Les propriétés avec jardin demandent un suivi des évacuations extérieures, des robinets antigel et des conduites sanitaires anciennes en sous-sol."
 }

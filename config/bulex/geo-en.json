@@ -1,173 +1,534 @@
 {
   "anderlecht": {
     "profile": "Terraced workers’ houses, renovated social housing and new residential developments",
+    "landmarks": [
+      "Constant Vanden Stock Stadium",
+      "Parc Astrid",
+      "Erasmus Hospital",
+      "Abattoirs Market"
+    ],
+    "overview": "In Anderlecht (1070), heating and plumbing work spans compact 19th-century workers’ terraced houses around Cureghem and Veeweyde, large renovated social-housing blocks, and newer apartments near Erasmus and Neerpede. Older masonry homes frequently hide narrow utility alcoves and legacy supply lines, while multi-storey residences rely on coordinated riser and flue access.",
+    "heatingNotes": "Many terraced homes in Anderlecht still upgrade older atmospheric boilers to Bulex condensing models such as Thema Condens or ThemaFast Condens. Where apartments share vertical shafts, flue configuration and condensate drainage must be checked before ordering equipment.",
+    "plumbingNotes": "Hard Brussels tap water and ageing iron or copper connections in older streets often cause scale buildup on heat exchangers and fluctuating pressure on upper floors. We inspect visible valves, expansion vessels, and supply shut-offs without unnecessary wall opening.",
     "issues": [
       "Ageing pipes in terraced homes",
       "Leaks in older central heating",
       "End-of-life boilers in social housing",
       "Water-pressure issues in newer buildings"
+    ],
+    "faq": [
+      {
+        "q": "Do you service both houses and apartments in Anderlecht (1070)?",
+        "a": "Yes. We handle Bulex maintenance, fault diagnosis and plumbing across Cureghem, Veeweyde, Parc Astrid and the Erasmus district, subject to technician availability."
+      },
+      {
+        "q": "What should I check before replacing a boiler in Anderlecht?",
+        "a": "Share your full existing Bulex model, whether your flue is individual or collective, and whether the building has a syndic or shared technical shaft."
+      }
     ]
   },
   "auderghem": {
     "profile": "Residential villas, family homes and recent apartments near the forest",
+    "landmarks": [
+      "Sonian Forest",
+      "Rouge-Cloître Abbey",
+      "Boulevard du Souverain",
+      "Auderghem Sports Centre"
+    ],
+    "overview": "Auderghem (1160) combines spacious detached villas near the Sonian Forest and Rouge-Cloître, 1960s–1970s family houses around Transvaal and Chant d’Oiseau, and modern apartments along Boulevard du Souverain. Larger floor plans and multi-level circuits place higher demands on boiler sizing and hydraulic balancing.",
+    "heatingNotes": "Detached homes in Auderghem often pair higher-output Bulex boilers or storage tanks (Isotwin Condens) with multi-zone thermostats, or evaluate GeniaAir heat pumps during energy renovations.",
+    "plumbingNotes": "Tree-lined residential plots near the forest frequently experience damp cellars and root intrusion in exterior drains, while 1970s copper sanitary loops benefit from proactive pressure-reducer checks.",
     "issues": [
       "Boiler maintenance in larger villas",
       "Damp in properties near the forest",
       "Replacement heating in 1970s homes",
       "Leaks in ageing sanitary installations"
+    ],
+    "faq": [
+      {
+        "q": "Do you cover the forest edge and Rouge-Cloître in Auderghem (1160)?",
+        "a": "Yes, we schedule maintenance, boiler repairs and heating upgrades across all Auderghem neighbourhoods according to technician availability."
+      },
+      {
+        "q": "Can you assess a Bulex heat pump or high-capacity boiler for a villa in Auderghem?",
+        "a": "Yes. Send your property details, radiator layout and current appliance model so we can prepare a suitable assessment."
+      }
     ]
   },
   "berchem-sainte-agathe": {
     "profile": "Family homes, quiet residential developments and smaller apartment buildings",
+    "landmarks": [
+      "King Baudouin Park",
+      "Saint-Agathe Church",
+      "Basilix Shopping Centre",
+      "Avenue Charles-Quint"
+    ],
+    "overview": "Berchem-Sainte-Agathe (1082) consists primarily of post-war single-family homes, quiet residential crescents near King Baudouin Park, and low-rise apartment buildings along Avenue Charles-Quint. Cellar boiler rooms and older gravity-era pipework are common in mid-century houses.",
+    "heatingNotes": "Homeowners in Berchem-Sainte-Agathe frequently request Bulex boiler replacements alongside modern modulating thermostats (MiPro Sense or MiGo Select) to eliminate uneven temperatures between ground and bedroom floors.",
+    "plumbingNotes": "Ageing copper pipe joints and front-garden drain runs often need careful leak tracing or high-pressure unblocking without disturbing tiled hallways.",
     "issues": [
       "Older boilers in family homes",
       "Thermostat and heating-control problems",
       "Leaks in ageing copper pipes",
       "Blocked drains in older homes"
+    ],
+    "faq": [
+      {
+        "q": "Do you arrange Bulex maintenance and repairs in Berchem-Sainte-Agathe (1082)?",
+        "a": "Yes. We schedule periodic Bulex servicing with legal combustion certificates and fault repairs across 1082 according to availability."
+      },
+      {
+        "q": "Can you upgrade an old room thermostat in Berchem-Sainte-Agathe?",
+        "a": "Yes, provided the control is compatible with your Bulex boiler generation. Share your boiler model when contacting us."
+      }
     ]
   },
   "bruxelles-ville": {
     "profile": "Offices, older city-centre apartments, renovated lofts and residential buildings",
+    "landmarks": [
+      "Grand-Place",
+      "Central Station",
+      "Royal Palace",
+      "Marolles & Pentagone"
+    ],
+    "overview": "Brussels City (1000) covers historic Pentagone townhouses, Marolles walk-ups, renovated canal-side lofts, and tall residences near Louise and the European Quarter. Heritage facade rules and shared technical shafts require careful planning before any heating or flue modification.",
+    "heatingNotes": "Replacing a Bulex boiler in central Brussels apartments often involves checking collective chimneys, tight hallway cupboards, and condensate routing where gravity drainage is unavailable.",
+    "plumbingNotes": "Multi-storey buildings in 1000 regularly deal with pressure variations between lower and upper flats, ageing communal risers, and legacy lead supply sections requiring compliant replacement.",
     "issues": [
       "Leaks in older communal risers",
       "Water pressure in tall buildings",
       "Boiler replacement in renovated apartments",
       "Heating faults in historic buildings"
+    ],
+    "faq": [
+      {
+        "q": "Do you work in historic Pentagone buildings and apartments in Brussels (1000)?",
+        "a": "Yes. Our technicians are familiar with narrow staircases, shared risers and heritage constraints in central Brussels, subject to syndic access."
+      },
+      {
+        "q": "What should apartment residents in 1000 provide before a boiler replacement quote?",
+        "a": "Send the floor, lift availability, current Bulex model, photos of the flue connection and building-manager contact details if chimneys are shared."
+      }
     ]
   },
   "etterbeek": {
     "profile": "Apartment buildings, townhouses and homes in the European quarter",
+    "landmarks": [
+      "Cinquantenaire Park",
+      "European Quarter",
+      "Place Jourdan",
+      "Etterbeek Station"
+    ],
+    "overview": "Etterbeek (1040) features dense 19th-century townhouses (maisons de maître) divided into multiple flats around La Chasse and Place Jourdan, alongside modern residences in the European Quarter. Subdivided properties often combine high hot-water demand with compact boiler locations.",
+    "heatingNotes": "Choosing between a compact Bulex ThemaFast Condens combi unit and a higher-storage configuration depends on simultaneous bathroom use across subdivided floors and chimney routing.",
+    "plumbingNotes": "Hard water around 1040 accelerates scale buildup inside plate heat exchangers and taps, while older townhouse risers require careful pressure-balancing checks.",
     "issues": [
       "Leaks in apartment buildings",
       "Boiler replacement in townhouses",
       "Ageing pipework",
       "Scale in hot-water equipment"
+    ],
+    "faq": [
+      {
+        "q": "Do you service apartments near Cinquantenaire and Place Jourdan in Etterbeek (1040)?",
+        "a": "Yes, we arrange Bulex maintenance, fault diagnosis and plumbing repairs throughout Etterbeek according to availability."
+      },
+      {
+        "q": "Can you descale or diagnose hot-water flow drops in Etterbeek?",
+        "a": "Yes. Share whether the flow drop affects all hot taps or a single outlet along with your Bulex appliance reference."
+      }
     ]
   },
   "evere": {
     "profile": "Terraced houses, apartment buildings and residential districts built in the 1960s–1980s",
+    "landmarks": [
+      "NATO Headquarters",
+      "Brussels Cemetery",
+      "Walckiers Park",
+      "Paduwa & Conscience Districts"
+    ],
+    "overview": "Evere (1140) is characterized by 1960s–1980s terraced houses and mid-rise apartment residences across Paduwa, Conscience, and the NATO corridor. Many dwellings still operate first-generation condensing or older non-condensing boilers housed in compact kitchen or utility alcoves.",
+    "heatingNotes": "When servicing or replacing Bulex boilers in Evere’s 1970s apartment blocks, technicians verify flue-terminal clearance, concentric air intake, and radiator thermostatic valves that tend to stick after decades of service.",
+    "plumbingNotes": "Older multi-unit drain stacks and cast-iron branch lines in 1960s–1980s buildings frequently suffer from slow drainage and hidden weeping joints behind kitchen cabinetry.",
     "issues": [
       "Ageing boilers in terraced homes",
       "Blocked drains in older buildings",
       "Central-heating leaks",
       "Radiator problems in apartments"
+    ],
+    "faq": [
+      {
+        "q": "Do you service 1960s–1980s apartments and terraced houses in Evere (1140)?",
+        "a": "Yes. We provide Bulex boiler maintenance, fault repairs and radiator balancing across Paduwa, Conscience and the NATO area according to availability."
+      },
+      {
+        "q": "What should I mention when booking a boiler check in Evere?",
+        "a": "Share your Bulex model, postcode 1140, whether heating or hot water is affected, and if radiators stay cold in specific rooms."
+      }
     ]
   },
   "forest": {
     "profile": "Art Deco terraced houses, apartments and leafy residential neighbourhoods",
+    "landmarks": [
+      "Altitude 100",
+      "Duden Park",
+      "Forest Park",
+      "Saint-Denis Abbey Quarter"
+    ],
+    "overview": "Forest (1190) has dramatic elevation changes between the hilltop Art Deco townhouses of Altitude 100 and Duden Park and the lower-lying residential and industrial streets near Wiels and the abbey. Slope differences directly influence static water pressure and cellar drainage.",
+    "heatingNotes": "Tall Art Deco homes in upper Forest often suffer from uneven radiator heating across three or four levels and benefit from hydraulic balancing alongside modern Bulex condensing controls.",
+    "plumbingNotes": "Lower-lying basements near Forest’s valley floor are prone to drain backflow and dampness, while upper-hill properties require careful pressure-reducer and expansion-vessel calibration.",
     "issues": [
       "Leaks in older Art Deco pipework",
       "Boiler replacement in terraced homes",
       "Basement drainage problems",
       "Winter heating faults"
+    ],
+    "faq": [
+      {
+        "q": "Do you cover both Altitude 100 and lower Forest (1190)?",
+        "a": "Yes. We schedule heating repairs, Bulex servicing and plumbing across upper and lower Forest according to technician availability."
+      },
+      {
+        "q": "Why do top-floor radiators stay cold in tall Forest townhouses?",
+        "a": "Air pockets, low system pressure or unbalanced radiator lockshields are common on tall circuits. Share your Bulex model and affected floors when booking."
+      }
     ]
   },
   "ganshoren": {
     "profile": "Family homes, residential villas and small apartment buildings",
+    "landmarks": [
+      "Laerbeek Wood",
+      "Basilica Quarter",
+      "Place Reine Astrid",
+      "Avenue Van Overbeke"
+    ],
+    "overview": "Ganshoren (1083) blends leafy suburban streets near Laerbeek Wood with 1950s–1970s family homes and small co-owned apartment residences around Place Reine Astrid. Most heating installations are cellar-mounted gas boilers feeding cast-iron or steel panel radiators.",
+    "heatingNotes": "Many homeowners in Ganshoren upgrade legacy controls to weather-compensated or smart Bulex MiPro Sense / MiGo Select thermostats alongside periodic condensing-boiler servicing.",
+    "plumbingNotes": "Hard-to-reach cellar copper runs and older sanitary shut-off valves often show slow weeping around compression fittings that can be resolved cleanly before winter heating starts.",
     "issues": [
       "Boiler replacement in family homes",
       "Ageing heating systems",
       "Copper-pipe leaks",
       "Thermostat problems"
+    ],
+    "faq": [
+      {
+        "q": "Do you service family homes and apartments in Ganshoren (1083)?",
+        "a": "Yes. We schedule Bulex servicing, fault diagnosis and plumbing repairs across Ganshoren according to availability."
+      },
+      {
+        "q": "Can you install a compatible Bulex smart thermostat in Ganshoren?",
+        "a": "Yes. Share your exact Bulex boiler reference so we can confirm compatibility with MiPro Sense or MiGo Select."
+      }
     ]
   },
   "ixelles": {
     "profile": "Art Nouveau townhouses, older apartments with ageing risers and renovated shared buildings",
+    "landmarks": [
+      "Place Flagey",
+      "Ixelles Ponds",
+      "Avenue Louise",
+      "Châtelain & ULB Quarter"
+    ],
+    "overview": "Ixelles (1050) pairs tall Art Nouveau townhouses around Châtelain and the Ixelles Ponds with high-density subdivided apartments near Flagey, Matonge, and ULB. Multiple independent boilers inside one converted townhouse frequently share technical shafts or narrow rear walls.",
+    "heatingNotes": "High-turnover rental flats and multi-storey townhouses in Ixelles rely on reliable Bulex combi boilers (ThemaFast Condens) with descaled plate heat exchangers and clear syndic access to shared flues.",
+    "plumbingNotes": "Ageing communal risers, multi-floor pressure drops during peak evening showers, and limescale buildup are the primary plumbing issues across 1050.",
     "issues": [
       "Leaks in communal risers",
       "Boiler replacement in apartments",
       "Water pressure across multiple floors",
       "Scale in water heaters"
+    ],
+    "faq": [
+      {
+        "q": "Do you handle Bulex maintenance contracts and repairs in Ixelles (1050)?",
+        "a": "Yes. We provide periodic Bulex servicing with legal certificates, fault repairs and plumbing support across Flagey, Châtelain, Louise and ULB according to availability."
+      },
+      {
+        "q": "Can you work on communal risers or subdivided flats in Ixelles?",
+        "a": "Yes. Mention your floor, whether plumbing or flues are shared, and who authorises technical access."
+      }
     ]
   },
   "jette": {
     "profile": "Family homes, terraced houses from the 1960s–1980s and newer properties",
+    "landmarks": [
+      "King Baudouin Park",
+      "UZ Brussel / Brugmann",
+      "Place Cardinal Mercier",
+      "Dieleghem Wood"
+    ],
+    "overview": "Jette (1090) spans traditional terraced streets around Place Cardinal Mercier and Miroir, 1960s–1980s family houses near Dieleghem, and modern apartment developments close to UZ Brussel. Both residential boiler rooms and apartment alcoves are common.",
+    "heatingNotes": "Upgrading ageing gas boilers to high-efficiency Bulex condensing units in Jette typically resolves erratic thermostat cycling and improves hot-water stability.",
+    "plumbingNotes": "Tree-lined residential avenues and mid-century clay or PVC drain connections frequently require root-safe unblocking alongside radiator valve replacements.",
     "issues": [
       "Replacement of older gas boilers",
       "Blocked drains in older homes",
       "Radiator leaks",
       "Boiler thermostat problems"
+    ],
+    "faq": [
+      {
+        "q": "Do you service Jette (1090) around Place Cardinal Mercier and UZ Brussel?",
+        "a": "Yes. We schedule Bulex boiler servicing, repairs and drain clearing across all Jette districts according to availability."
+      },
+      {
+        "q": "Can you replace an old non-condensing boiler in Jette with a Bulex unit?",
+        "a": "Yes. Send photos of your current boiler, flue and pipe connections so we can prepare an accurate replacement proposal."
+      }
     ]
   },
   "koekelberg": {
     "profile": "Terraced houses, smaller apartment buildings and neighbourhoods around the Basilica",
+    "landmarks": [
+      "National Basilica of Koekelberg",
+      "Elisabeth Park",
+      "Simonis",
+      "Avenue de Jette"
+    ],
+    "overview": "Koekelberg (1081) is compact and densely built around Elisabeth Park, Simonis, and the Basilica plateau. Early 20th-century terraced homes and small co-ownerships frequently require modernization of legacy supply piping and compact boiler installations.",
+    "heatingNotes": "Compact wall-hung Bulex condensing boilers fit neatly into narrow Koekelberg utility spaces once flue clearances and condensate drainage are verified.",
+    "plumbingNotes": "Legacy lead pipe segments in pre-war basements and blocked communal kitchen/bath waste lines are the most common plumbing updates in 1081.",
     "issues": [
       "Boiler replacement",
       "Leaks in older lead pipes",
       "Apartment heating problems",
       "Blocked drains"
+    ],
+    "faq": [
+      {
+        "q": "Do you service homes and small apartments in Koekelberg (1081)?",
+        "a": "Yes. We provide Bulex boiler maintenance, heating repairs and plumbing updates around Simonis and the Basilica according to availability."
+      },
+      {
+        "q": "Can you replace old lead plumbing lines in Koekelberg?",
+        "a": "Yes. We inspect accessible risers and basement runs and quote compliant modern piping replacements."
+      }
     ]
   },
   "molenbeek": {
     "profile": "Renovated workers’ houses, apartment buildings and canal-side developments",
+    "landmarks": [
+      "Karreveld Castle",
+      "Scheutbos Park",
+      "Brussels Canal Basin",
+      "Comte de Flandre"
+    ],
+    "overview": "Molenbeek-Saint-Jean (1080) spans dense 19th-century workers’ houses in historic lower Molenbeek, newly converted canal-side lofts, and green residential zones near Scheutbos and Karreveld. Basement humidity and multi-family pipe loads require robust installations.",
+    "heatingNotes": "In renovated apartments and older terraced houses in Molenbeek, we service and install Bulex condensing boilers with clear combustion checks and safety-valve diagnostics.",
+    "plumbingNotes": "Damp cellars near the canal corridor and heavily used residential drain lines often benefit from backwater check-valve inspections and riser leak tracing.",
     "issues": [
       "Ageing pipework",
       "Older boiler replacement",
       "Damp and basement leaks",
       "Heating faults in apartments"
+    ],
+    "faq": [
+      {
+        "q": "Do you cover both historic lower Molenbeek and upper Karreveld/Scheutbos (1080)?",
+        "a": "Yes. We schedule Bulex maintenance, boiler repairs and plumbing across all of 1080 according to availability."
+      },
+      {
+        "q": "What should I include when reporting a boiler lockout in Molenbeek?",
+        "a": "Share the displayed Bulex fault code (e.g. F28 or F22), appliance model, floor and whether heating or hot water is still working."
+      }
     ]
   },
   "saint-gilles": {
     "profile": "Art Nouveau townhouses, older apartment buildings, lofts and contemporary renovations",
+    "landmarks": [
+      "Parvis de Saint-Gilles",
+      "Horta Museum",
+      "Barrière de Saint-Gilles",
+      "Porte de Hal"
+    ],
+    "overview": "Saint-Gilles (1060) is famous for tall Art Nouveau townhouses and vibrant multi-unit conversions between Porte de Hal, the Parvis, and Ma Campagne. High ceilings, stacked bathrooms, and shared narrow shafts define most heating and plumbing layouts.",
+    "heatingNotes": "Converting or upgrading heating in Saint-Gilles townhouses requires matching Bulex boiler capacity and micro-accumulation (ThemaFast Condens) to tall radiator risers and multi-bathroom usage.",
+    "plumbingNotes": "Communal vertical drain stacks, legacy lead branches, and limescale in hard-water zones are frequent reasons for preventive descaling and riser repairs in 1060.",
     "issues": [
       "Leaks in older townhouse pipework",
       "Communal riser problems",
       "Boiler replacement in renovated homes",
       "Scale in hot-water systems"
+    ],
+    "faq": [
+      {
+        "q": "Are you experienced with Art Nouveau townhouses and subdivided flats in Saint-Gilles (1060)?",
+        "a": "Yes. We regularly service Bulex boilers and trace riser or pipe leaks in multi-storey Saint-Gilles homes according to availability."
+      },
+      {
+        "q": "Can you assess communal riser or flue issues in Saint-Gilles?",
+        "a": "Yes, provided the building manager or co-owners grant access to shared shafts and basement meters."
+      }
     ]
   },
   "saint-josse-ten-noode": {
     "profile": "Older apartments, mixed retail and residential buildings, and recent renovations",
+    "landmarks": [
+      "Place Saint-Josse",
+      "Botanical Garden (Botanique)",
+      "Madou & Rue Royale",
+      "Place Houwaert"
+    ],
+    "overview": "Saint-Josse-ten-Noode (1210) is Belgium’s most densely populated municipality, dominated by mixed ground-floor retail and multi-storey residential flats near Botanique, Madou, and Place Saint-Josse. Tight boiler cupboards and multi-tenant water stacks are standard.",
+    "heatingNotes": "Wall-hung Bulex boilers in Saint-Josse flats require clean combustion-air intake, compliant concentric flues, and careful inspection when installed inside compact kitchen or bathroom alcoves.",
+    "plumbingNotes": "High occupancy across mixed commercial-residential buildings strains pressure reducers, shared shut-off valves, and vertical kitchen drains.",
     "issues": [
       "Leaks in densely occupied buildings",
       "Ageing pipes in mixed-use buildings",
       "Apartment boiler replacement",
       "Water-pressure problems"
+    ],
+    "faq": [
+      {
+        "q": "Do you service apartments and mixed-use buildings in Saint-Josse-ten-Noode (1210)?",
+        "a": "Yes. We schedule Bulex boiler servicing, fault repairs and plumbing across Botanique, Madou and Place Saint-Josse according to availability."
+      },
+      {
+        "q": "What helps speed up a boiler repair in a compact Saint-Josse flat?",
+        "a": "Send a photo of the boiler alcove, exact Bulex model, fault code and parking/access notes before our visit."
+      }
     ]
   },
   "schaerbeek": {
     "profile": "Art Deco townhouses, apartment buildings and renovated social housing",
+    "landmarks": [
+      "Josaphat Park",
+      "Schaerbeek Station",
+      "Halles de Schaerbeek",
+      "Place Colignon & Helmet"
+    ],
+    "overview": "Schaerbeek (1030) spans grand bourgeois Art Deco houses around Josaphat Park and Diamant, historic brick terraces near Place Colignon and Halles de Schaerbeek, and multi-unit residences in Helmet. Tall vertical circuits and mixed-era piping are widespread.",
+    "heatingNotes": "Servicing Bulex boilers in Schaerbeek townhouses includes checking hydraulic balancing across tall storeys and verifying flue liners in converted brick chimneys.",
+    "plumbingNotes": "Roof-terrace and gutter leaks above top-floor bathrooms, legacy lead supply branches, and older cast-iron drain stacks are common plumbing priorities in 1030.",
     "issues": [
       "Leaks around flat roofs and gutters",
       "Boiler replacement in apartments",
       "Older lead pipework",
       "Winter heating faults in social housing"
+    ],
+    "faq": [
+      {
+        "q": "Do you cover all of Schaerbeek (1030), from Helmet to Diamant and Colignon?",
+        "a": "Yes. We schedule Bulex boiler servicing, repairs and plumbing upgrades across every Schaerbeek district according to availability."
+      },
+      {
+        "q": "Can you replace old lead risers or supply lines in Schaerbeek?",
+        "a": "Yes. We inspect accessible basement and riser routing and provide a clear quotation for modern compliant piping."
+      }
     ]
   },
   "uccle": {
     "profile": "Residential villas, family homes with gardens and newer apartments",
+    "landmarks": [
+      "Royal Observatory of Belgium",
+      "Wolvendael Park",
+      "Fort Jaco",
+      "Vivier d’Oie & Dieweg"
+    ],
+    "overview": "Uccle (1180) features large detached villas with landscaped gardens around Fort Jaco, Vivier d’Oie, and Prince d’Orange, alongside historic lanes near Dieweg and modern apartments around Globe and Wolvendael. Large multi-bathroom homes require generous hot-water storage and zoned controls.",
+    "heatingNotes": "Many Uccle properties run higher-output Bulex condensing boilers, floor-standing units with large cylinders, or GeniaAir heat pumps serving mixed underfloor and radiator zones.",
+    "plumbingNotes": "Sloping garden plots in 1180 often face storm-drain silting, root ingress, and ageing copper or galvanized runs in older outbuildings.",
     "issues": [
       "Heating maintenance in larger villas",
       "Boiler replacement",
       "Leaks in older sanitary installations",
       "Drainage on sloping plots"
+    ],
+    "faq": [
+      {
+        "q": "Do you service large villas and multi-zone heating systems in Uccle (1180)?",
+        "a": "Yes. We schedule Bulex maintenance, multi-zone control checks and plumbing across Fort Jaco, Wolvendael, Dieweg and Vivier d’Oie according to availability."
+      },
+      {
+        "q": "Can you size a replacement Bulex boiler or cylinder for a multi-bathroom house in Uccle?",
+        "a": "Yes. Share the number of bathrooms, emitters and current boiler output so we can prepare a tailored proposal."
+      }
     ]
   },
   "watermael-boitsfort": {
     "profile": "Garden suburbs, family houses, forest-edge villas and Le Logis–Floréal heritage housing",
+    "landmarks": [
+      "Le Logis–Floréal Garden Cities",
+      "Boitsfort Hippodrome",
+      "Sonian Forest",
+      "Place Keym"
+    ],
+    "overview": "Watermael-Boitsfort (1170) is renowned for the protected 1920s–1930s Le Logis–Floréal garden cities, leafy family avenues around Place Keym, and forest-edge villas near the Boitsfort Hippodrome. Heritage exterior rules restrict visible facade pipework or flue modifications.",
+    "heatingNotes": "In Le Logis–Floréal cottages and 1930s houses, Bulex condensing upgrades must respect protected chimney routes and compact ground-floor utility corners.",
+    "plumbingNotes": "High forest humidity and 1920s–1930s underground clay or cast-iron drains require gentle inspection and careful damp/leak diagnostics.",
     "issues": [
       "Boiler maintenance in heritage housing",
       "Damp near the forest",
       "Replacement heating in 1920s–1930s homes",
       "Ageing sanitary pipework"
+    ],
+    "faq": [
+      {
+        "q": "Are you familiar with heritage constraints in Le Logis–Floréal (Watermael-Boitsfort 1170)?",
+        "a": "Yes. We adapt Bulex boiler servicing and replacements around existing chimney shafts and protected facades according to availability."
+      },
+      {
+        "q": "Do you also service villas near the Boitsfort Hippodrome and Place Keym?",
+        "a": "Yes, we cover all of Watermael-Boitsfort for heating, Bulex servicing and plumbing repairs."
+      }
     ]
   },
   "woluwe-saint-lambert": {
     "profile": "Family houses, residential apartments and green neighbourhoods",
+    "landmarks": [
+      "Woluwe Shopping Centre",
+      "UCL Saint-Luc Hospital",
+      "Roodebeek Park",
+      "Georges Henri District"
+    ],
+    "overview": "Woluwe-Saint-Lambert (1200) combines tree-lined residential avenues around Georges Henri and Roodebeek with modern mid-rise apartments near Woluwe Shopping Centre and UCL Saint-Luc. Quiet operation, weather-compensated heating, and reliable hot water are top priorities for residents.",
+    "heatingNotes": "Apartments and family homes in 1200 regularly upgrade to modulating Bulex condensing boilers paired with MiPro Sense or MiGo Select smart controls to match occupancy schedules.",
+    "plumbingNotes": "Bathroom renovations, mixer-valve replacements, and preventive scale maintenance keep sanitary pressure stable in both older residential houses and co-owned flats.",
     "issues": [
       "Boiler replacement in family homes",
       "Apartment heating maintenance",
       "Sanitary leaks",
       "Thermostat and control problems"
+    ],
+    "faq": [
+      {
+        "q": "Do you cover Woluwe-Saint-Lambert (1200) around Roodebeek, Georges Henri and Saint-Luc?",
+        "a": "Yes. We schedule periodic Bulex servicing, fault diagnosis and plumbing across all 1200 neighbourhoods according to availability."
+      },
+      {
+        "q": "Can you pair a new smart thermostat with my Bulex boiler in Woluwe-Saint-Lambert?",
+        "a": "Yes. Provide your Bulex model reference so we can confirm compatibility with MiPro Sense or MiGo Select controls."
+      }
     ]
   },
   "woluwe-saint-pierre": {
     "profile": "Villas, homes with gardens, apartments and diplomatic neighbourhoods",
+    "landmarks": [
+      "Woluwe Park",
+      "Malou Castle",
+      "Stockel Quarter",
+      "Avenue de Tervuren"
+    ],
+    "overview": "Woluwe-Saint-Pierre (1150) includes diplomatic residences along Avenue de Tervuren, spacious garden villas around Woluwe Park and Malou Castle, and village-style terraced homes in Stockel. Multi-zone heating and high domestic hot-water output are common requirements.",
+    "heatingNotes": "Larger villas in 1150 often use Bulex Isotwin Condens systems, separate Magna Aqua storage cylinders, or dual-circuit boilers serving independent radiator and underfloor loops.",
+    "plumbingNotes": "Garden irrigation connections, outdoor terrace lines, and older villa basement plumbing require seasonal frost-protection checks and root-safe drain cleaning.",
     "issues": [
       "Villa heating maintenance",
       "Boiler replacement",
       "Leaks in older sanitary systems",
       "Garden-property drainage problems"
+    ],
+    "faq": [
+      {
+        "q": "Do you cover Stockel, Malou Castle and Avenue de Tervuren in Woluwe-Saint-Pierre (1150)?",
+        "a": "Yes. We schedule Bulex boiler servicing, multi-zone diagnostics and plumbing repairs across 1150 according to availability."
+      },
+      {
+        "q": "Can you maintain high-capacity Bulex heating systems in larger Woluwe-Saint-Pierre villas?",
+        "a": "Yes. Share your boiler model, cylinder capacity and number of heating zones when booking."
+      }
     ]
   }
 }

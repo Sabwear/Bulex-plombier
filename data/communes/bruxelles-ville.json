@@ -20,7 +20,7 @@
   ],
   "services": [
     "Dépannage plomberie urgence",
-    "Remplacement chaudière Vaillant",
+    "Remplacement chaudière Bulex",
     "Entretien chaudière annuel",
     "Réparation fuite d'eau",
     "Installation sanitaire complète",
@@ -34,17 +34,16 @@
   ],
   "faq": [
     {
-      "q": "Intervenez-vous dans le centre de Bruxelles ?",
-      "a": "Oui, nous sommes actifs dans tout le Pentagone ainsi que les quartiers européens, Louise et les Marolles."
+      "q": "Intervenez-vous dans le Pentagone et les immeubles anciens de Bruxelles (1000) ?",
+      "a": "Oui, nous planifions les dépannages, entretiens Bulex et travaux de plomberie au centre-ville avec coordination syndic si nécessaire."
     },
     {
-      "q": "Quel est le temps d'intervention au centre-ville ?",
-      "a": "Nous intervenons en moyenne en 25 minutes dans Bruxelles-Ville, selon les conditions de circulation."
-    },
-    {
-      "q": "Intervenez-vous sur les immeubles anciens du centre ?",
-      "a": "Oui, nos techniciens ont l'expérience des bâtiments historiques bruxellois avec leurs spécificités (colonnes montantes, tuyauterie en plomb, etc.)."
+      "q": "Quelles informations transmettre pour remplacer une chaudière en appartement à 1000 Bruxelles ?",
+      "a": "Indiquez l’étage, l’accès ascenseur, le modèle Bulex actuel, des photos du raccordement fumées et si le conduit est collectif."
     }
   ],
-  "last_updated": "2026-03-05T00:00:00Z"
+  "last_updated": "2026-12-09T00:00:00Z",
+  "overview": "Bruxelles-Ville (1000) rassemble les immeubles anciens du Pentagone et des Marolles, les lofts rénovés et les résidences en hauteur vers Louise ou le quartier européen. Les contraintes patrimoniales en façade et les gaines techniques communes demandent une préparation rigoureuse.",
+  "heatingNotes": "Dans les appartements du centre de Bruxelles, le remplacement d’une chaudière Bulex implique de vérifier le conduit collectif, l’encombrement dans un placard technique et l’évacuation des condensats.",
+  "plumbingNotes": "Les immeubles à plusieurs étages connaissent fréquemment des écarts de pression d’eau, des suintements sur colonnes montantes et la présence ponctuelle d’anciens tronçons en plomb à moderniser."
 }

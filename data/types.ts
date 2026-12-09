@@ -15,6 +15,9 @@ export interface Commune {
   distance_minutes: number | null;
   response_time_minutes: number | null;
   building_profile: string | null;
+  overview?: string | null;
+  heatingNotes?: string | null;
+  plumbingNotes?: string | null;
   nearby_landmarks: string[];
   common_issues: string[];
   services: string[];

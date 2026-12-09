@@ -14,13 +14,13 @@
   ],
   "common_issues": [
     "Fuites sur colonnes montantes dans les immeubles anciens",
-    "Remplacement de chaudières Vaillant dans les appartements",
+    "Remplacement de chaudières Bulex dans les appartements",
     "Problèmes de pression d'eau dans les immeubles de plusieurs étages",
     "Détartrage de chauffe-eaux dans les zones à eau calcaire"
   ],
   "services": [
     "Dépannage plomberie urgence",
-    "Remplacement chaudière Vaillant",
+    "Remplacement chaudière Bulex",
     "Entretien chaudière annuel",
     "Réparation fuite d'eau",
     "Installation sanitaire complète",
@@ -33,17 +33,16 @@
   ],
   "faq": [
     {
-      "q": "Quel est le délai d'intervention à Ixelles ?",
-      "a": "Nous intervenons généralement dans les 30 minutes à Ixelles, selon la disponibilité de nos techniciens."
+      "q": "Proposez-vous l’entretien et le dépannage Bulex à Ixelles (1050) ?",
+      "a": "Oui, nous assurons l’entretien périodique avec attestation légale et la réparation de chaudières Bulex à Flagey, Châtelain, Louise et vers l’ULB selon disponibilité."
     },
     {
-      "q": "Intervenez-vous sur les colonnes montantes d'immeubles à Ixelles ?",
-      "a": "Oui, nos plombiers interviennent régulièrement sur les colonnes montantes des immeubles anciens du quartier Flagey et des Étangs d'Ixelles."
-    },
-    {
-      "q": "Proposez-vous des contrats d'entretien pour chaudières Vaillant à Ixelles ?",
-      "a": "Oui, nous proposons des contrats d'entretien annuels pour toutes les chaudières Vaillant, incluant la vérification complète et le nettoyage."
+      "q": "Intervenez-vous sur les colonnes montantes d’immeubles à Ixelles ?",
+      "a": "Oui. Précisez si l’accès passe par les parties communes et indiquez les coordonnées du syndic ou du propriétaire."
     }
   ],
-  "last_updated": "2026-03-05T00:00:00Z"
+  "last_updated": "2026-12-09T00:00:00Z",
+  "overview": "Ixelles (1050) mêle hôtels de maître Art nouveau autour du Châtelain et des Étangs d’Ixelles et immeubles divisés en logements vers Flagey, Louise et l’ULB. Les bâtiments morcelés partagent souvent des gaines techniques étroites et des colonnes montantes anciennes.",
+  "heatingNotes": "Dans les appartements d’Ixelles, l’entretien biennal Bulex et le remplacement par des modèles compacts (ThemaFast Condens) incluent une attention particulière aux échangeurs sanitaires et aux conduits collectifs.",
+  "plumbingNotes": "Les fuites sur colonnes montantes, les baisses de pression aux étages élevés et l’entartrage lié à la dureté de l’eau sont fréquents dans les immeubles anciens du 1050."
 }

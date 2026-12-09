@@ -20,7 +20,7 @@
   ],
   "services": [
     "Dépannage plomberie urgence",
-    "Remplacement chaudière Vaillant",
+    "Remplacement chaudière Bulex",
     "Entretien chaudière annuel",
     "Réparation fuite d'eau",
     "Installation sanitaire complète",
@@ -33,13 +33,16 @@
   ],
   "faq": [
     {
-      "q": "Desservez-vous tout Uccle ?",
-      "a": "Oui, nous intervenons dans tout Uccle, de Fort Jaco au Dieweg en passant par Wolvendael."
+      "q": "Intervenez-vous partout à Uccle (1180), de Fort Jaco au Dieweg ?",
+      "a": "Oui, nous assurons l’entretien périodique Bulex, le dépannage multi-zones et la plomberie dans tout Uccle selon disponibilité."
     },
     {
-      "q": "Quel est le délai d'intervention à Uccle ?",
-      "a": "En moyenne 35 minutes pour Uccle, selon la disponibilité de nos équipes et les conditions de circulation."
+      "q": "Proposez-vous le dimensionnement de chaudières ou ballons pour grandes villas à Uccle ?",
+      "a": "Oui. Précisez le nombre de salles d’eau, vos émetteurs et le modèle actuel pour préparer un devis précis."
     }
   ],
-  "last_updated": "2026-03-05T00:00:00Z"
+  "last_updated": "2026-12-09T00:00:00Z",
+  "overview": "Uccle (1180) réunit de grandes villas avec jardin vers Fort Jaco, le Vivier d’Oie et le Prince d’Orange, des quartiers historiques autour du Dieweg et des appartements récents près du Globe et de Wolvendael.",
+  "heatingNotes": "Les propriétés uccloises exigent souvent des chaudières Bulex à forte puissance, des ballons d’eau chaude séparés ou des pompes à chaleur GeniaAir pilotant plusieurs zones (plancher chauffant et radiateurs).",
+  "plumbingNotes": "Les terrains en pente du 1180 exposent davantage les évacuations extérieures aux racines et aux dépôts, tandis que les anciennes conduites sanitaires méritent une inspection préventive."
 }

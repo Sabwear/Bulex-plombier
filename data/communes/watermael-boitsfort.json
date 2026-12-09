@@ -20,7 +20,7 @@
   ],
   "services": [
     "Dépannage plomberie urgence",
-    "Remplacement chaudière Vaillant",
+    "Remplacement chaudière Bulex",
     "Entretien chaudière annuel",
     "Réparation fuite d'eau",
     "Installation sanitaire complète",
@@ -33,13 +33,16 @@
   ],
   "faq": [
     {
-      "q": "Intervenez-vous à Watermael-Boitsfort ?",
-      "a": "Oui, nous intervenons dans tout Watermael-Boitsfort, y compris les cités-jardins du Logis-Floréal."
+      "q": "Connaissez-vous les contraintes patrimoniales du Logis-Floréal à Watermael-Boitsfort (1170) ?",
+      "a": "Oui, nos techniciens adaptent l’entretien et le remplacement Bulex aux contraintes de façade et de conduits propres aux cités-jardins."
     },
     {
-      "q": "Connaissez-vous les spécificités du patrimoine Le Logis ?",
-      "a": "Oui, nos techniciens sont sensibilisés aux contraintes des bâtiments patrimoniaux de Watermael-Boitsfort."
+      "q": "Intervenez-vous aussi vers la Place Keym et l’Hippodrome de Boitsfort ?",
+      "a": "Oui, nous planifions nos interventions chauffage et plomberie dans tout 1170 selon disponibilité."
     }
   ],
-  "last_updated": "2026-03-05T00:00:00Z"
+  "last_updated": "2026-12-09T00:00:00Z",
+  "overview": "Watermael-Bosvoorde / Watermael-Boitsfort (1170) est réputée pour les cités-jardins patrimoniales du Logis-Floréal (années 20-30), les rues familiales de la Place Keym et les villas en bordure de la Forêt de Soignes.",
+  "heatingNotes": "Dans les maisons classées ou protégées du Logis-Floréal, l’installation ou l’entretien d’une chaudière Bulex respecte strictement les conduits de cheminée existants et l’esthétique des façades.",
+  "plumbingNotes": "L’humidité liée à la proximité de la forêt et l’ancienneté des réseaux sanitaires des années 20-30 justifient un contrôle attentif des évacuations et raccords."
 }

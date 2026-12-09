@@ -20,7 +20,7 @@
   ],
   "services": [
     "Dépannage plomberie urgence",
-    "Remplacement chaudière Vaillant",
+    "Remplacement chaudière Bulex",
     "Entretien chaudière annuel",
     "Réparation fuite d'eau",
     "Remplacement tuyauterie vétuste",
@@ -33,13 +33,16 @@
   ],
   "faq": [
     {
-      "q": "Intervenez-vous à Saint-Josse-ten-Noode ?",
-      "a": "Oui, Saint-Josse est l'une des communes les plus proches de notre base. Nous intervenons en environ 20 minutes."
+      "q": "Intervenez-vous dans les immeubles mixtes et appartements de Saint-Josse (1210) ?",
+      "a": "Oui, nous assurons les entretiens Bulex obligatoires, dépannages et réparations sanitaires dans tout 1210 selon disponibilité."
     },
     {
-      "q": "Pouvez-vous intervenir dans les immeubles à appartements de Saint-Josse ?",
-      "a": "Oui, nos techniciens sont habitués aux interventions dans les immeubles à appartements et copropriétés de Saint-Josse."
+      "q": "Comment préparer l’intervention si la chaudière est dans un placard étroit à Saint-Josse ?",
+      "a": "Dégagez l’accès sous et devant l’appareil et transmettez une photo de la façade de la chaudière et de la plaque signalétique."
     }
   ],
-  "last_updated": "2026-03-05T00:00:00Z"
+  "last_updated": "2026-12-09T00:00:00Z",
+  "overview": "Saint-Josse-ten-Noode (1210), commune la plus dense de Belgique, associe rez-de-chaussée commerciaux et immeubles à appartements entre le Botanique, Madou et la Place Saint-Josse. Les chaudières y sont souvent logées dans des placards exigus.",
+  "heatingNotes": "L’entretien et le remplacement Bulex en 1210 demandent un contrôle strict de l’aération, du conduit d’évacuation des fumées et de la pression dans les étages.",
+  "plumbingNotes": "La forte occupation des immeubles mixtes sollicite particulièrement les réducteurs de pression, vannes d’arrêt et colonnes d’évacuation communes."
 }

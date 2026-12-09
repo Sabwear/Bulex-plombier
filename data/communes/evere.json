@@ -20,7 +20,7 @@
   ],
   "services": [
     "Dépannage plomberie urgence",
-    "Remplacement chaudière Vaillant",
+    "Remplacement chaudière Bulex",
     "Entretien chaudière annuel",
     "Débouchage canalisations",
     "Réparation et remplacement radiateurs",
@@ -33,13 +33,16 @@
   ],
   "faq": [
     {
-      "q": "Intervenez-vous à Evere ?",
-      "a": "Oui, Evere est dans notre zone d'intervention prioritaire. Nous y intervenons en moyenne en 25 minutes."
+      "q": "Intervenez-vous dans tout Evere (1140), de Paduwa au secteur OTAN ?",
+      "a": "Oui, nous planifions les entretiens Bulex obligatoires, dépannages et interventions de plomberie à Evere selon la disponibilité de nos équipes."
     },
     {
-      "q": "Faites-vous le remplacement de chaudière à Evere ?",
-      "a": "Oui, nous remplaçons les anciennes chaudières par des modèles Vaillant à condensation, adaptés aux maisons d'Evere."
+      "q": "Remplacez-vous les anciennes chaudières dans les maisons et appartements d’Evere ?",
+      "a": "Oui, nous proposons des modèles Bulex à condensation adaptés à votre conduit existant et au nombre de points d’eau."
     }
   ],
-  "last_updated": "2026-03-05T00:00:00Z"
+  "last_updated": "2026-12-09T00:00:00Z",
+  "overview": "Evere (1140) se distingue par ses maisons mitoyennes et immeubles résidentiels des années 60 à 80 dans les quartiers Paduwa, Conscience et aux abords de l’OTAN. Les chaudières y sont souvent intégrées en cuisine ou en buanderie étroite.",
+  "heatingNotes": "Lors d’un entretien ou d’un remplacement Bulex à Evere, nous contrôlons particulièrement le conduit concentrique, le circulateur et les vannes thermostatiques de radiateurs parfois grippées sur les réseaux des années 70.",
+  "plumbingNotes": "Les colonnes d’évacuation anciennes des immeubles d’Evere nécessitent régulièrement un débouchage préventif et une vérification des raccords sous évier ou en gaine."
 }

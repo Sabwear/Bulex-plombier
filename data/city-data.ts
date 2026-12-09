@@ -20,6 +20,12 @@ export interface CityEntry {
   response_time_minutes: number | null;
   building_profile: string | null;
   building_profile_nl: string | null;
+  overview?: string | null;
+  overview_nl?: string | null;
+  heatingNotes?: string | null;
+  heatingNotes_nl?: string | null;
+  plumbingNotes?: string | null;
+  plumbingNotes_nl?: string | null;
   nearby_landmarks: string[];
   nearby_landmarks_nl: string[] | null;
   common_issues: string[];
@@ -40,6 +46,10 @@ const COMMUNES_NL_FILE = path.join(process.cwd(), "data", "communes-nl.json");
 /** Dutch translations of the (French) Brussels commune JSON files, keyed by slug. */
 type CommuneNl = {
   building_profile?: string;
+  overview?: string;
+  heatingNotes?: string;
+  plumbingNotes?: string;
+  landmarks?: string[];
   common_issues?: string[];
   faq?: CommuneFaq[];
 };
@@ -52,7 +62,7 @@ const SERVICE_LABELS_NL: Record<string, string> = {
   "Installation chauffage central": "Installatie centrale verwarming",
   "Installation sanitaire complète": "Volledige sanitaire installatie",
   "Installation thermostat intelligent": "Installatie slimme thermostaat",
-  "Remplacement chaudière Vaillant": "Vervanging Vaillant-ketel",
+  "Remplacement chaudière Bulex": "Vervanging Bulex-ketel",
   "Remplacement tuyauterie vétuste": "Vervanging verouderde leidingen",
   "Réparation et remplacement radiateurs": "Herstelling en vervanging van radiatoren",
   "Réparation fuite d'eau": "Waterlek herstellen",
@@ -77,6 +87,9 @@ function loadBrusselsCommunes(): CityEntry[] {
       distance_minutes?: number | null;
       response_time_minutes?: number | null;
       building_profile?: string | null;
+      overview?: string | null;
+      heatingNotes?: string | null;
+      plumbingNotes?: string | null;
       nearby_landmarks?: string[];
       common_issues?: string[];
       services?: string[];
@@ -99,8 +112,14 @@ function loadBrusselsCommunes(): CityEntry[] {
       response_time_minutes: c.response_time_minutes ?? null,
       building_profile: c.building_profile ?? null,
       building_profile_nl: nl?.building_profile ?? null,
+      overview: c.overview ?? null,
+      overview_nl: nl?.overview ?? null,
+      heatingNotes: c.heatingNotes ?? null,
+      heatingNotes_nl: nl?.heatingNotes ?? null,
+      plumbingNotes: c.plumbingNotes ?? null,
+      plumbingNotes_nl: nl?.plumbingNotes ?? null,
       nearby_landmarks: c.nearby_landmarks ?? [],
-      nearby_landmarks_nl: null,
+      nearby_landmarks_nl: nl?.landmarks ?? null,
       common_issues: c.common_issues ?? [],
       common_issues_nl: nl?.common_issues ?? null,
       services: c.services ?? [],
@@ -131,22 +150,22 @@ const OTHER_CITIES: CityEntry[] = [
     nearby_landmarks: [],
     nearby_landmarks_nl: null,
     common_issues: [
-      "Pannes chaudière Vaillant",
+      "Pannes chaudière Bulex",
       "Fuites et entretien chauffage central",
       "Remplacement de chaudière",
     ],
     common_issues_nl: [
-      "Vaillant ketelstoringen",
+      "Bulex ketelstoringen",
       "Lekkages en onderhoud centrale verwarming",
       "Ketelvervanging",
     ],
     services: [
-      "Réparation chaudière Vaillant",
+      "Réparation chaudière Bulex",
       "Entretien chaudière annuel",
       "Installation chauffage central",
     ],
     services_nl: [
-      "Vaillant ketelreparatie",
+      "Bulex ketelreparatie",
       "Jaarlijks ketelonderhoud",
       "Installatie centrale verwarming",
     ],
@@ -154,11 +173,11 @@ const OTHER_CITIES: CityEntry[] = [
     nearby_communes_nl: ["gent", "mechelen", "turnhout"],
     faq: [
       { q: "Intervenez-vous à Anvers ?", a: "Oui, nous planifions des interventions à Anvers selon la disponibilité de nos techniciens." },
-      { q: "Proposez-vous l'entretien Vaillant à Anvers ?", a: "Oui, entretien annuel et dépannage pour chaudières Vaillant." },
+      { q: "Proposez-vous l'entretien Bulex à Anvers ?", a: "Oui, entretien périodique et dépannage pour chaudières Bulex." },
     ],
     faq_nl: [
       { q: "Grijpen jullie in Antwerpen in?", a: "Ja, we plannen interventies in Antwerpen volgens de beschikbaarheid van onze technici." },
-      { q: "Bieden jullie Vaillant-onderhoud in Antwerpen?", a: "Ja, jaarlijks onderhoud en herstelling voor Vaillant-ketels." },
+      { q: "Bieden jullie Bulex-onderhoud in Antwerpen?", a: "Ja, periodiek onderhoud en herstelling voor Bulex-ketels." },
     ],
     last_updated: new Date().toISOString(),
   },
@@ -177,33 +196,33 @@ const OTHER_CITIES: CityEntry[] = [
     nearby_landmarks: [],
     nearby_landmarks_nl: null,
     common_issues: [
-      "Pannes chaudière Vaillant",
+      "Pannes chaudière Bulex",
       "Entretien et remplacement chaudière",
       "Problèmes de chauffage central",
     ],
     common_issues_nl: [
-      "Vaillant ketelstoringen",
+      "Bulex ketelstoringen",
       "Onderhoud en vervanging ketel",
       "Problemen centrale verwarming",
     ],
     services: [
-      "Réparation chaudière Vaillant",
+      "Réparation chaudière Bulex",
       "Entretien annuel",
       "Installation chauffage central",
     ],
     services_nl: [
-      "Vaillant ketelreparatie",
+      "Bulex ketelreparatie",
       "Jaarlijks onderhoud",
       "Installatie centrale verwarming",
     ],
     nearby_communes_fr: ["anvers", "bruges", "courtrai"],
     nearby_communes_nl: ["antwerpen", "brugge", "kortrijk"],
     faq: [
-      { q: "Plombier Vaillant à Gand ?", a: "Oui, nous intervenons à Gand pour réparation, entretien et installation Vaillant." },
+      { q: "Plombier Bulex à Gand ?", a: "Oui, nous intervenons à Gand pour réparation, entretien et installation Bulex." },
       { q: "Délai d'intervention à Gand ?", a: "Interventions planifiées selon disponibilité. Contactez-nous pour un devis." },
     ],
     faq_nl: [
-      { q: "Vaillant loodgieter in Gent?", a: "Ja, we grijpen in Gent in voor reparatie, onderhoud en installatie Vaillant." },
+      { q: "Bulex loodgieter in Gent?", a: "Ja, we grijpen in Gent in voor reparatie, onderhoud en installatie Bulex." },
       { q: "Interventietijd in Gent?", a: "Interventies gepland volgens beschikbaarheid. Neem contact op voor een offerte." },
     ],
     last_updated: new Date().toISOString(),
@@ -223,34 +242,34 @@ const OTHER_CITIES: CityEntry[] = [
     nearby_landmarks: [],
     nearby_landmarks_nl: null,
     common_issues: [
-      "Réparation chaudière Vaillant",
+      "Réparation chaudière Bulex",
       "Entretien et dépannage chauffage",
       "Remplacement chaudière",
     ],
     common_issues_nl: [
-      "Vaillant ketelreparatie",
+      "Bulex ketelreparatie",
       "Onderhoud en herstelling verwarming",
       "Ketelvervanging",
     ],
     services: [
-      "Réparation chaudière Vaillant",
+      "Réparation chaudière Bulex",
       "Entretien chaudière",
       "Installation chauffage",
     ],
     services_nl: [
-      "Vaillant ketelreparatie",
+      "Bulex ketelreparatie",
       "Ketelonderhoud",
       "Verwarmingsinstallatie",
     ],
     nearby_communes_fr: ["verviers", "seraing", "namur"],
     nearby_communes_nl: ["verviers", "seraing", "namen"],
     faq: [
-      { q: "Plombier Vaillant à Liège ?", a: "Oui, nous desservons Liège pour plomberie et chauffage Vaillant." },
-      { q: "Entretien chaudière à Liège ?", a: "Oui, entretien annuel et dépannage sur Liège et environs." },
+      { q: "Plombier Bulex à Liège ?", a: "Oui, nous desservons Liège pour plomberie et chauffage Bulex." },
+      { q: "Entretien chaudière à Liège ?", a: "Oui, entretien périodique et dépannage sur Liège et environs." },
     ],
     faq_nl: [
-      { q: "Vaillant loodgieter in Luik?", a: "Ja, we bedienen Luik voor loodgieterij en Vaillant-verwarming." },
-      { q: "Ketelonderhoud in Luik?", a: "Ja, jaarlijks onderhoud en herstelling in Luik en omgeving." },
+      { q: "Bulex loodgieter in Luik?", a: "Ja, we bedienen Luik voor loodgieterij en Bulex-verwarming." },
+      { q: "Ketelonderhoud in Luik?", a: "Ja, periodiek onderhoud en herstelling in Luik en omgeving." },
     ],
     last_updated: new Date().toISOString(),
   },
@@ -269,33 +288,33 @@ const OTHER_CITIES: CityEntry[] = [
     nearby_landmarks: [],
     nearby_landmarks_nl: null,
     common_issues: [
-      "Pannes chaudière Vaillant",
+      "Pannes chaudière Bulex",
       "Entretien chauffage central",
       "Remplacement chaudière",
     ],
     common_issues_nl: [
-      "Vaillant ketelstoringen",
+      "Bulex ketelstoringen",
       "Onderhoud centrale verwarming",
       "Ketelvervanging",
     ],
     services: [
-      "Réparation chaudière Vaillant",
+      "Réparation chaudière Bulex",
       "Entretien annuel",
       "Installation chauffage",
     ],
     services_nl: [
-      "Vaillant ketelreparatie",
+      "Bulex ketelreparatie",
       "Jaarlijks onderhoud",
       "Verwarmingsinstallatie",
     ],
     nearby_communes_fr: ["bruxelles-ville", "malines", "hasselt"],
     nearby_communes_nl: ["brussel", "mechelen", "hasselt"],
     faq: [
-      { q: "Plombier Vaillant à Louvain ?", a: "Oui, nous intervenons à Louvain pour chauffage et plomberie Vaillant." },
+      { q: "Plombier Bulex à Louvain ?", a: "Oui, nous intervenons à Louvain pour chauffage et plomberie Bulex." },
       { q: "Dépannage chauffage Louvain ?", a: "Oui, dépannage et entretien sur Louvain selon disponibilité." },
     ],
     faq_nl: [
-      { q: "Vaillant loodgieter in Leuven?", a: "Ja, we grijpen in Leuven in voor verwarming en loodgieterij Vaillant." },
+      { q: "Bulex loodgieter in Leuven?", a: "Ja, we grijpen in Leuven in voor verwarming en loodgieterij Bulex." },
       { q: "Verwarmingsherstel Leuven?", a: "Ja, herstelling en onderhoud in Leuven volgens beschikbaarheid." },
     ],
     last_updated: new Date().toISOString(),
@@ -344,32 +363,32 @@ const DEFAULT_ENTRY: Omit<CityEntry, "slugFr" | "slugNl" | "nameFr" | "nameNl" |
   nearby_landmarks: [],
   nearby_landmarks_nl: null,
   common_issues: [
-    "Pannes chaudière Vaillant",
+    "Pannes chaudière Bulex",
     "Entretien et remplacement chaudière",
     "Problèmes de chauffage central",
   ],
   common_issues_nl: [
-    "Vaillant ketelstoringen",
+    "Bulex ketelstoringen",
     "Onderhoud en ketelvervanging",
     "Problemen centrale verwarming",
   ],
   services: [
-    "Réparation chaudière Vaillant",
+    "Réparation chaudière Bulex",
     "Entretien chaudière annuel",
     "Installation chauffage central",
   ],
   services_nl: [
-    "Vaillant ketelreparatie",
+    "Bulex ketelreparatie",
     "Jaarlijks ketelonderhoud",
     "Installatie centrale verwarming",
   ],
   faq: [
     { q: "Intervention dans cette ville ?", a: "Oui, nous planifions des interventions selon la disponibilité de nos techniciens." },
-    { q: "Entretien Vaillant ?", a: "Oui, entretien annuel et dépannage pour chaudières Vaillant." },
+    { q: "Entretien Bulex ?", a: "Oui, entretien périodique et dépannage pour chaudières Bulex." },
   ],
   faq_nl: [
     { q: "Interventie in deze stad?", a: "Ja, we plannen interventies volgens de beschikbaarheid van onze technici." },
-    { q: "Vaillant-onderhoud?", a: "Ja, jaarlijks onderhoud en herstelling voor Vaillant-ketels." },
+    { q: "Bulex-onderhoud?", a: "Ja, periodiek onderhoud en herstelling voor Bulex-ketels." },
   ],
   last_updated: new Date().toISOString(),
 };
@@ -413,6 +432,9 @@ function entryToCommune(e: CityEntry, locale: "fr" | "nl"): Commune {
     distance_minutes: e.distance_minutes,
     response_time_minutes: e.response_time_minutes,
     building_profile: locale === "fr" ? e.building_profile : (e.building_profile_nl ?? e.building_profile),
+    overview: locale === "fr" ? (e.overview ?? null) : (e.overview_nl ?? e.overview ?? null),
+    heatingNotes: locale === "fr" ? (e.heatingNotes ?? null) : (e.heatingNotes_nl ?? e.heatingNotes ?? null),
+    plumbingNotes: locale === "fr" ? (e.plumbingNotes ?? null) : (e.plumbingNotes_nl ?? e.plumbingNotes ?? null),
     nearby_landmarks: locale === "nl" && e.nearby_landmarks_nl?.length ? e.nearby_landmarks_nl : e.nearby_landmarks,
     common_issues: locale === "nl" && e.common_issues_nl?.length ? e.common_issues_nl : e.common_issues,
     services: locale === "nl" && e.services_nl?.length ? e.services_nl : e.services,

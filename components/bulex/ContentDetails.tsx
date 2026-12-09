@@ -1,15 +1,27 @@
 import Link from '@/components/bulex/BulexLink';
-import type { Commune } from '@/data/types';
+import { ChevronRight } from 'lucide-react';
+import type { Commune, CommuneFaq } from '@/data/types';
 import { getCityBySlug } from '@/data/city-data';
 import translations from '@/config/bulex/geo-en.json';
 import { products, faultCodes, faultSource } from '@/config/bulex/products';
 import { getServices } from '@/config/bulex/content';
-import { href, type BulexLocale } from '@/config/bulex/routes';
+import { href, localizedCityName, type BulexLocale } from '@/config/bulex/routes';
+
+type EnCommuneData = {
+  profile: string;
+  landmarks?: string[];
+  overview?: string;
+  heatingNotes?: string;
+  plumbingNotes?: string;
+  issues: string[];
+  faq?: CommuneFaq[];
+};
 
 export function LocalDetails({ city, locale }: { city: Commune; locale: BulexLocale }) {
   const key = city.slug === 'brussel' ? 'bruxelles-ville' : city.slug;
-  const en = (translations as Record<string, { profile: string; issues: string[] }>)[key];
+  const en = (translations as Record<string, EnCommuneData>)[key];
   const frCity = locale === 'fr' ? getCityBySlug('fr', key) : undefined;
+  const cityName = localizedCityName(city.slug, city.name, locale);
 
   const profile =
     locale === 'nl'
@@ -18,6 +30,34 @@ export function LocalDetails({ city, locale }: { city: Commune; locale: BulexLoc
         ? frCity?.building_profile?.replace(/Vaillant[- ]?/gi, '')
         : en?.profile;
 
+  const overview =
+    locale === 'nl'
+      ? city.overview
+      : locale === 'fr'
+        ? frCity?.overview
+        : en?.overview;
+
+  const heatingNotes =
+    locale === 'nl'
+      ? city.heatingNotes
+      : locale === 'fr'
+        ? frCity?.heatingNotes
+        : en?.heatingNotes;
+
+  const plumbingNotes =
+    locale === 'nl'
+      ? city.plumbingNotes
+      : locale === 'fr'
+        ? frCity?.plumbingNotes
+        : en?.plumbingNotes;
+
+  const landmarks =
+    locale === 'en' && en?.landmarks?.length
+      ? en.landmarks
+      : locale === 'fr' && frCity?.nearby_landmarks?.length
+        ? frCity.nearby_landmarks
+        : city.nearby_landmarks;
+
   const issues =
     locale === 'nl'
       ? city.common_issues.map((x) => x.replace(/Vaillant[- ]?/gi, ''))
@@ -25,40 +65,72 @@ export function LocalDetails({ city, locale }: { city: Commune; locale: BulexLoc
         ? (frCity?.common_issues || []).map((x) => x.replace(/Vaillant[- ]?/gi, ''))
         : en?.issues || [];
 
+  const localFaq: CommuneFaq[] =
+    locale === 'en' && en?.faq?.length
+      ? en.faq
+      : locale === 'fr' && frCity?.faq?.length
+        ? frCity.faq
+        : city.faq;
+
   return (
     <div className="bx-local-details">
-      {profile && (
+      {(overview || profile) && (
         <>
           <h2>
             {locale === 'nl'
-              ? 'Uw woning en de lokale situatie'
+              ? `Woningtype & lokale situatie in ${cityName}`
               : locale === 'fr'
-                ? 'Votre logement et le contexte local'
-                : 'Your property and the local setting'}
+                ? `Logements et contexte local à ${cityName}`
+                : `Housing & local context in ${cityName}`}
           </h2>
-          <p>{profile}.</p>
+          {profile && <p>{profile}.</p>}
+          {overview && <p>{overview}</p>}
         </>
       )}
-      {city.nearby_landmarks.length > 0 && (
+      {landmarks.length > 0 && (
         <>
           <h3>
             {locale === 'nl'
-              ? 'Buurten en herkenningspunten'
+              ? `Buurten en herkenningspunten (${city.postal_code || cityName})`
               : locale === 'fr'
-                ? 'Quartiers et points de repère'
-                : 'Neighbourhoods and landmarks'}
+                ? `Quartiers et points de repère (${city.postal_code || cityName})`
+                : `Neighbourhoods and landmarks (${city.postal_code || cityName})`}
           </h3>
-          <p>{city.nearby_landmarks.join(' · ')}</p>
+          <p>{landmarks.join(' · ')}</p>
+        </>
+      )}
+      {heatingNotes && (
+        <>
+          <h3>
+            {locale === 'nl'
+              ? `Bulex-verwarming en ketelonderhoud in ${cityName}`
+              : locale === 'fr'
+                ? `Chauffage Bulex et entretien à ${cityName}`
+                : `Bulex heating & boiler servicing in ${cityName}`}
+          </h3>
+          <p>{heatingNotes}</p>
+        </>
+      )}
+      {plumbingNotes && (
+        <>
+          <h3>
+            {locale === 'nl'
+              ? `Sanitair, leidingen en waterdruk in ${cityName}`
+              : locale === 'fr'
+                ? `Plomberie, canalisations et pression à ${cityName}`
+                : `Plumbing, pipework & water pressure in ${cityName}`}
+          </h3>
+          <p>{plumbingNotes}</p>
         </>
       )}
       {issues.length > 0 && (
         <>
           <h3>
             {locale === 'nl'
-              ? 'Aandachtspunten bij de beoordeling'
+              ? `Aandachtspunten bij een diagnose in ${cityName}`
               : locale === 'fr'
-                ? 'Points d’attention lors du diagnostic'
-                : 'Issues to discuss during assessment'}
+                ? `Points d’attention lors du diagnostic à ${cityName}`
+                : `Common local checks in ${cityName}`}
           </h3>
           <ul>
             {issues.map((i) => (
@@ -67,19 +139,34 @@ export function LocalDetails({ city, locale }: { city: Commune; locale: BulexLoc
           </ul>
         </>
       )}
-      <h3>
-        {locale === 'nl'
-          ? 'Verwarming, sanitair, installatie en herstelling'
-          : locale === 'fr'
-            ? 'Chauffage, plomberie, installation et dépannage'
-            : 'Heating, plumbing, installation and repairs'}
-      </h3>
+      {localFaq.length > 0 && (
+        <>
+          <h3>
+            {locale === 'nl'
+              ? `Veelgestelde vragen voor ${cityName}`
+              : locale === 'fr'
+                ? `Questions fréquentes à ${cityName}`
+                : `Frequently asked questions in ${cityName}`}
+          </h3>
+          <div className="bx-faq">
+            {localFaq.map((item) => (
+              <details key={item.q}>
+                <summary>
+                  {item.q}
+                  <ChevronRight size={18} />
+                </summary>
+                <p>{item.a}</p>
+              </details>
+            ))}
+          </div>
+        </>
+      )}
       <p>
         {locale === 'nl'
-          ? 'Bij oudere leidingen, gedeelde installaties of renovatie bespreken we ook de toegang, bestaande aansluitingen en afstemming met de eigenaar of syndicus. Vermeld uw postcode, verdieping en toestelmodel bij de aanvraag.'
+          ? `Woont u in ${cityName}${city.postal_code ? ` (${city.postal_code})` : ''}? Vermeld bij uw aanvraag het exacte Bulex-toestelmodel, een eventuele foutcode (zoals F28, F22 of F75), uw verdieping en eventuele afspraken met de eigenaar of syndicus zodat we de geschikte technieker en beschikbaarheid kunnen bevestigen.`
           : locale === 'fr'
-            ? 'Pour les conduites anciennes, installations collectives ou rénovations, nous vérifions aussi l’accès, les raccordements existants et la coordination avec le propriétaire ou le syndic. Indiquez votre code postal, étage et modèle Bulex.'
-            : 'For older pipework, shared systems or renovations, we also discuss access, existing connections and coordination with the owner or building manager. Include your postcode, floor and appliance model in your enquiry.'}
+            ? `Vous habitez à ${cityName}${city.postal_code ? ` (${city.postal_code})` : ''} ? Indiquez le modèle exact de votre chaudière Bulex, un éventuel code erreur (F28, F22, F75…), l’étage et les modalités d’accès ou de syndic afin de confirmer la disponibilité et le devis adapté.`
+            : `Based in ${cityName}${city.postal_code ? ` (${city.postal_code})` : ''}? Include your exact Bulex appliance model, any fault code (such as F28, F22 or F75), floor access and owner or syndic contact details so we can confirm technician availability and scope.`}
       </p>
       <div className="bx-local-links">
         {getServices(locale)

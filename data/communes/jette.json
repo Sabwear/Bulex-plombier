@@ -16,11 +16,11 @@
     "Remplacement de vieilles chaudières au gaz dans les maisons mitoyennes",
     "Débouchage de canalisations dans les maisons anciennes",
     "Fuites de radiateurs dans les installations de chauffage central",
-    "Problèmes de thermostat sur chaudières Vaillant"
+    "Problèmes de thermostat sur chaudières Bulex"
   ],
   "services": [
     "Dépannage plomberie urgence",
-    "Remplacement chaudière Vaillant",
+    "Remplacement chaudière Bulex",
     "Entretien chaudière annuel",
     "Débouchage canalisations",
     "Réparation et remplacement radiateurs",
@@ -33,17 +33,16 @@
   ],
   "faq": [
     {
-      "q": "Intervenez-vous rapidement à Jette ?",
-      "a": "Oui, Jette fait partie de nos zones d'intervention prioritaires. Nous intervenons en moyenne en 25 minutes."
+      "q": "Intervenez-vous dans tout Jette (1090), du Miroir à l’UZ Brussel ?",
+      "a": "Oui, nous planifions les entretiens Bulex, dépannages et débouchages dans tout Jette selon la disponibilité de nos techniciens."
     },
     {
-      "q": "Pouvez-vous remplacer ma vieille chaudière à Jette ?",
-      "a": "Absolument. Nous sommes spécialisés dans le remplacement de chaudières anciennes par des modèles Vaillant à condensation, plus économiques et écologiques."
-    },
-    {
-      "q": "Faites-vous le débouchage de canalisations à Jette ?",
-      "a": "Oui, nous intervenons pour le débouchage mécanique et par hydrocurage sur toute la commune de Jette."
+      "q": "Pouvez-vous remplacer une ancienne chaudière à Jette par un modèle Bulex à condensation ?",
+      "a": "Oui. Nous vérifions votre installation existante et le conduit de fumées avant de proposer l’appareil adapté."
     }
   ],
-  "last_updated": "2026-03-05T00:00:00Z"
+  "last_updated": "2026-12-09T00:00:00Z",
+  "overview": "Jette (1090) rassemble des maisons mitoyennes autour de la Place Cardinal Mercier et du Miroir, des habitations des années 60-80 près du Bois de Dieleghem et des immeubles plus récents vers l’UZ Brussel.",
+  "heatingNotes": "Le remplacement d’anciennes chaudières par un modèle Bulex à condensation permet de corriger les problèmes de régulation, d’allumage et d’instabilité sanitaire fréquents dans les maisons jettoises.",
+  "plumbingNotes": "Les raccords de radiateurs vieillissants et les évacuations bordées d’arbres nécessitent souvent un remplacement de vannes ou un débouchage haute pression."
 }

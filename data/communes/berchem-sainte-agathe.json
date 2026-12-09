@@ -20,7 +20,7 @@
   ],
   "services": [
     "Dépannage plomberie urgence",
-    "Remplacement chaudière Vaillant",
+    "Remplacement chaudière Bulex",
     "Entretien chaudière annuel",
     "Réparation fuite d'eau",
     "Installation thermostat intelligent",
@@ -33,13 +33,16 @@
   ],
   "faq": [
     {
-      "q": "Intervenez-vous à Berchem-Sainte-Agathe ?",
-      "a": "Oui, Berchem-Sainte-Agathe fait partie de nos zones d'intervention régulières. Nous y intervenons en moyenne en 30 minutes."
+      "q": "Assurez-vous l’entretien Bulex avec attestation à Berchem-Sainte-Agathe (1082) ?",
+      "a": "Oui, nous réalisons l’entretien périodique obligatoire avec attestation officielle et le dépannage Bulex à Berchem-Sainte-Agathe selon disponibilité."
     },
     {
-      "q": "Proposez-vous l'entretien de chaudière à Berchem-Sainte-Agathe ?",
-      "a": "Oui, nous proposons des contrats d'entretien annuels pour toutes les chaudières Vaillant installées à Berchem-Sainte-Agathe."
+      "q": "Pouvez-vous installer un thermostat connecté sur une chaudière Bulex à Berchem ?",
+      "a": "Oui, après vérification de la compatibilité entre votre modèle Bulex et les régulations MiPro Sense ou MiGo Select."
     }
   ],
-  "last_updated": "2026-03-05T00:00:00Z"
+  "last_updated": "2026-12-09T00:00:00Z",
+  "overview": "Berchem-Sainte-Agathe (1082) regroupe surtout des maisons unifamiliales d’après-guerre, des quartiers résidentiels calmes près du Parc Roi Baudouin et de petits immeubles le long de l’avenue Charles-Quint. Les chaufferies se trouvent souvent en cave sur des réseaux anciens.",
+  "heatingNotes": "De nombreux propriétaires à Berchem-Sainte-Agathe remplacent d’anciens appareils par une chaudière à condensation Bulex associée à une régulation modulante (MiPro Sense ou MiGo Select) pour stabiliser la température des pièces.",
+  "plumbingNotes": "Les soudures en cuivre vieillissantes et les évacuations vers la voirie requièrent une recherche de fuite ciblée ou un débouchage mécanique respectueux des finitions."
 }

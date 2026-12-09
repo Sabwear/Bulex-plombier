@@ -50,13 +50,13 @@ export default async function NotFound() {
           <Link href="/fr" className={`${styles.button} ${styles.primary}`}>
             Retour accueil (FR)
           </Link>
-          <Link href="/nl" className={`${styles.button} ${styles.secondary}`}>
+          <Link href="/" className={`${styles.button} ${styles.secondary}`}>
             Terug naar home (NL)
           </Link>
         </div>
 
         <p className={styles.hint}>
-          Vous pouvez aussi consulter nos articles via /fr/blog ou /nl/blog.
+          Vous pouvez aussi consulter nos guides via /fr/conseils ou /blog.
         </p>
       </section>
     </main>

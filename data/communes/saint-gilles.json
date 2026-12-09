@@ -20,7 +20,7 @@
   ],
   "services": [
     "Dépannage plomberie urgence",
-    "Remplacement chaudière Vaillant",
+    "Remplacement chaudière Bulex",
     "Entretien chaudière annuel",
     "Réparation fuite d'eau",
     "Détartrage chauffe-eau",
@@ -34,13 +34,16 @@
   ],
   "faq": [
     {
-      "q": "Intervenez-vous à Saint-Gilles ?",
-      "a": "Oui, nous intervenons dans tout Saint-Gilles, du Parvis à la Barrière, en passant par le quartier du Midi."
+      "q": "Intervenez-vous dans les maisons Art nouveau de Saint-Gilles (1060) ?",
+      "a": "Oui, nos techniciens interviennent dans tout Saint-Gilles pour l’entretien Bulex, le dépannage et la plomberie selon disponibilité."
     },
     {
-      "q": "Connaissez-vous les spécificités des maisons Art nouveau ?",
-      "a": "Oui, nos techniciens ont l'expérience des bâtiments Art nouveau de Saint-Gilles avec leurs canalisations et configurations spécifiques."
+      "q": "Faut-il prévenir le syndic avant une intervention sur colonne à Saint-Gilles ?",
+      "a": "Oui, si la fuite ou le conduit de fumées concerne une partie commune, l’accord et l’accès du syndic doivent être organisés."
     }
   ],
-  "last_updated": "2026-03-05T00:00:00Z"
+  "last_updated": "2026-12-09T00:00:00Z",
+  "overview": "Saint-Gilles (1060) se caractérise par ses hautes maisons Art nouveau souvent divisées en appartements entre la Porte de Hal, le Parvis et Ma Campagne. Les hauts plafonds et gaines techniques étroites demandent une approche adaptée.",
+  "heatingNotes": "Le dimensionnement d’une chaudière Bulex (notamment ThemaFast Condens) dans les immeubles saint-gillois tient compte des colonnes hautes, des conduits partagés et des besoins sanitaires simultanés.",
+  "plumbingNotes": "Les colonnes descendantes anciennes, les raccords vétustes et le calcaire sont régulièrement contrôlés pour éviter les fuites entre étages et les pertes de débit."
 }

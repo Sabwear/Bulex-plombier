@@ -20,7 +20,7 @@
   ],
   "services": [
     "Dépannage plomberie urgence",
-    "Remplacement chaudière Vaillant",
+    "Remplacement chaudière Bulex",
     "Entretien chaudière annuel",
     "Réparation fuite d'eau",
     "Installation thermostat intelligent",
@@ -34,13 +34,16 @@
   ],
   "faq": [
     {
-      "q": "Intervenez-vous à Woluwe-Saint-Lambert ?",
-      "a": "Oui, nous desservons l'ensemble de Woluwe-Saint-Lambert, y compris les quartiers autour du Woluwe Shopping Center et de l'hôpital Saint-Luc."
+      "q": "Intervenez-vous autour du Woluwe Shopping Center et de Saint-Luc à Woluwe-Saint-Lambert (1200) ?",
+      "a": "Oui, nous couvrons tout 1200 pour l’entretien périodique Bulex, le dépannage et la plomberie selon disponibilité."
     },
     {
-      "q": "Proposez-vous des thermostats connectés à Woluwe-Saint-Lambert ?",
-      "a": "Oui, nous installons des thermostats intelligents compatibles avec les chaudières Vaillant pour optimiser votre consommation énergétique."
+      "q": "Proposez-vous des thermostats connectés compatibles Bulex à Woluwe-Saint-Lambert ?",
+      "a": "Oui, nous vérifions la compatibilité avec votre modèle de chaudière Bulex avant toute installation de régulation connectée."
     }
   ],
-  "last_updated": "2026-03-05T00:00:00Z"
+  "last_updated": "2026-12-09T00:00:00Z",
+  "overview": "Woluwe-Saint-Lambert (1200) associe avenues résidentielles arborées autour de Georges Henri et Roodebeek et appartements de standing près du Woluwe Shopping Center et des Cliniques universitaires Saint-Luc.",
+  "heatingNotes": "Les résidences du 1200 privilégient le fonctionnement silencieux des chaudières à condensation Bulex et l’ajout de thermostats modulants (MiPro Sense ou MiGo Select) adaptés au rythme du foyer.",
+  "plumbingNotes": "Nous intervenons régulièrement pour l’entretien anti-calcaire, le remplacement de robinetterie lors de rénovations et la recherche de fuites en appartement."
 }

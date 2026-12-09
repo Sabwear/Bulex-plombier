@@ -3,6 +3,7 @@ import { BULEX_GEO, BULEX_MAPS_URL, BULEX_POSTAL_ADDRESS, getBusinessAddress } f
 import ReviewsHub, { ItemReviewsSection } from '@/components/bulex/ReviewsHub';
 import { getReviewsForItem } from '@/config/bulex/reviews';
 import { isIndexableAdvice, isIndexableArea } from '@/config/bulex/indexability';
+import geoEn from '@/config/bulex/geo-en.json';
 import { getPublicPhoneE164Digits, getPublicPhoneDisplay, getPublicPhoneTelHref, getWhatsAppE164Digits } from '@/config/public-phone';
 import { getBulexOrigin } from '@/config/bulex/request-origin';
 import { googleBusinessProfileUrl } from '@/config/bulex/google-business';
@@ -128,6 +129,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const alt = (l: BulexLocale) =>
     href(l, r.key, r.slug ? (r.key === 'blog' ? adviceAlternate(r.slug, l) : equivalentSlug(r.slug, l, r.key)) : undefined);
   const article = r.key === 'blog' && r.slug ? getAdvice(locale).find((a) => a.slug === r.slug) : undefined;
+  const isIndexableRoute =
+    (r.key !== 'areas' || !r.slug || isIndexableArea(r.slug)) &&
+    (r.key !== 'blog' || !r.slug || isIndexableAdvice({ blogPost: article?.blogPost }));
+  const isIndexable = bulexIndexable && isIndexableRoute;
   const image = article ? `/bulex/${article.image}.webp` : '/bulex/hero.webp';
   const ogLocale = locale === 'nl' ? 'nl_BE' : locale === 'fr' ? 'fr_BE' : 'en_BE';
   const ogAlternates = (['nl_BE', 'en_BE', 'fr_BE'] as const).filter((l) => l !== ogLocale);
@@ -138,18 +143,19 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     description,
     alternates: {
       canonical: href(locale, r.key, r.slug),
-      languages: {
-        'nl-BE': alt('nl'),
-        'en-BE': alt('en'),
-        'fr-BE': alt('fr'),
-        'x-default': alt('nl'),
-      },
+      ...(isIndexableRoute
+        ? {
+            languages: {
+              'nl-BE': alt('nl'),
+              'en-BE': alt('en'),
+              'fr-BE': alt('fr'),
+              'x-default': alt('nl'),
+            },
+          }
+        : {}),
     },
     robots: {
-      index:
-        bulexIndexable &&
-        (r.key !== 'areas' || !r.slug || isIndexableArea(r.slug)) &&
-        (r.key !== 'blog' || !r.slug || isIndexableAdvice({ blogPost: article?.blogPost })),
+      index: isIndexable,
       follow: true,
     },
     openGraph: {
@@ -197,20 +203,31 @@ export default async function Page({ params }: Props) {
     : solution
       ? getReviewsForItem('solutions', solution.slug)
       : [];
+  const cityIntro = city
+    ? locale === 'en'
+      ? (geoEn as Record<string, { profile?: string }>)[city.slug === 'brussel' ? 'bruxelles-ville' : city.slug]?.profile ||
+        `Heating and plumbing assistance in ${cityName}.`
+      : locale === 'fr'
+        ? getCityBySlug('fr', city.slug === 'brussel' ? 'bruxelles-ville' : city.slug)?.building_profile ||
+          `Chauffage et plomberie Bulex à ${cityName}.`
+        : city.building_profile || `Verwarming en loodgieterij in ${cityName}.`
+    : '';
   const intro =
     service?.short ||
     solution?.short ||
-    (isContact
-      ? t.contactText
-      : key === 'areas'
-        ? t.areasText
-        : key === 'solutions'
-          ? t.solutionsText
-          : key === 'services'
-            ? t.helpText
-            : !slug
-              ? mainMeta(locale, key)[1]
-              : '');
+    (city
+      ? `${cityName}${city.postal_code ? ` (${city.postal_code})` : ''} — ${cityIntro}`
+      : isContact
+        ? t.contactText
+        : key === 'areas'
+          ? t.areasText
+          : key === 'solutions'
+            ? t.solutionsText
+            : key === 'services'
+              ? t.helpText
+              : !slug
+                ? mainMeta(locale, key)[1]
+                : '');
 
   const language = locale === 'nl' ? 'nl-BE' : locale === 'fr' ? 'fr-BE' : 'en-BE';
   const businessId = `${bulexOrigin}/#organization`;
@@ -458,11 +475,24 @@ export default async function Page({ params }: Props) {
                       cities={getCities('nl')
                         .slice()
                         .sort((a, b) => Number(isIndexableArea(b.slug)) - Number(isIndexableArea(a.slug)))
-                        .map((c) => ({
-                          slug: c.slug,
-                          name: localizedCityName(c.slug, c.name, locale),
-                          postal_code: c.postal_code,
-                        }))}
+                        .map((c) => {
+                          const profileKey = c.slug === 'brussel' ? 'bruxelles-ville' : c.slug;
+                          const featured = isIndexableArea(c.slug);
+                          const summary = featured
+                            ? locale === 'en'
+                              ? (geoEn as Record<string, { profile?: string }>)[profileKey]?.profile
+                              : locale === 'fr'
+                                ? getCityBySlug('fr', profileKey)?.building_profile || undefined
+                                : c.building_profile || undefined
+                            : undefined;
+                          return {
+                            slug: c.slug,
+                            name: localizedCityName(c.slug, c.name, locale),
+                            postal_code: c.postal_code,
+                            featured,
+                            summary,
+                          };
+                        })}
                     />
                   </>
                 )}
@@ -470,33 +500,13 @@ export default async function Page({ params }: Props) {
                   <>
                     <div className="bx-detail-grid">
                       <div className="bx-prose">
-                        <h2>
-                          {locale === 'nl'
-                            ? `Bulex-service in ${cityName}`
-                            : locale === 'fr'
-                              ? `Service Bulex à ${cityName}`
-                              : `Bulex service in ${cityName}`}
-                        </h2>
-                        <p>
-                          {locale === 'nl'
-                            ? `Woont u in ${cityName}${city.postal_code ? ' (' + city.postal_code + ')' : ''}? Vertel ons wat u nodig heeft voor uw verwarming of sanitair. Ons team bespreekt de mogelijkheden en bevestigt de beschikbaarheid voor uw adres.`
-                            : locale === 'fr'
-                              ? `Vous habitez à ${cityName}${city.postal_code ? ' (' + city.postal_code + ')' : ''} ? Expliquez-nous votre besoin en chauffage Bulex ou en plomberie. Notre équipe examine les options et confirme la disponibilité à votre adresse.`
-                              : `Do you live in ${cityName}${city.postal_code ? ' (' + city.postal_code + ')' : ''}? Tell us what you need for your heating or plumbing. Our team will discuss the options and confirm availability for your address.`}
-                        </p>
                         <LocalDetails city={city} locale={locale} />
-                        <h2>{t.help}</h2>
-                        <p>{t.helpText}</p>
-                        <Checklist items={t.advantages} />
                       </div>
                       <aside className="bx-sidebar">
                         <h2>{t.book}</h2>
                         <p>{t.availability}</p>
                         <Actions locale={locale} />
                       </aside>
-                    </div>
-                    <div style={{ marginTop: 48 }}>
-                      <Services locale={locale} />
                     </div>
                     {city.nearby_communes.length > 0 && (
                       <div style={{ marginTop: 40 }}>
@@ -642,7 +652,7 @@ export default async function Page({ params }: Props) {
                 )}
               </div>
             </section>
-            {(service || solution || city) && (
+            {(service || solution) && (
               <section className="bx-content-section">
                 <div className="bx-container">
                   <div className="bx-section-heading">

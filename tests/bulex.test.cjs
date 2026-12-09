@@ -554,7 +554,7 @@ test('GSC fixes: robots omits unsupported Host directive, Service JSON-LD omits 
   }
 
   // Thin legacy advice stubs (~25-32 words) stay live with noindex and are excluded from sitemap.xml
-  const {isIndexableAdvice}=require('../config/bulex/indexability.ts');
+  const {isIndexableAdvice,isIndexableArea}=require('../config/bulex/indexability.ts');
   const {generateMetadata}=require('../app/bulex/[locale]/[[...path]]/page.tsx');
   const sitemapEntries=await require('../config/bulex/sitemap.ts').default();
   for(const locale of ['nl','en','fr']){
@@ -565,7 +565,48 @@ test('GSC fixes: robots omits unsupported Host directive, Service JSON-LD omits 
     assert.equal(inSitemap,expected,`${locale}:${article.slug} sitemap`);
     const meta=await generateMetadata({params:Promise.resolve({locale,path:parsePublicPath(urlPath).segments})});
     assert.equal(meta.robots.index,expected,`${locale}:${article.slug} robots.index`);
+    assert.equal(Boolean(meta.alternates?.languages),expected,`${locale}:${article.slug} hreflang`);
    }
+   const unprofiledMeta=await generateMetadata({params:Promise.resolve({locale,path:parsePublicPath(href(locale,'areas','seraing')).segments})});
+   assert.equal(unprofiledMeta.robots.index,false);
+   assert.equal(Boolean(unprofiledMeta.alternates?.languages),false);
+  }
+
+  // Indexed Brussels communes meet >=45% unique main-content gate and have zero Vaillant leaks
+  const indexedSlugs=require('../data/city-data.ts').getAllSlugsNl().filter(isIndexableArea);
+  assert.equal(indexedSlugs.length,19);
+  for(const locale of ['nl','en','fr']){
+   const bags={};
+   for(const slug of indexedSlugs){
+    const html=renderToStaticMarkup(await Page({params:Promise.resolve({locale,path:parsePublicPath(href(locale,'areas',slug)).segments})}));
+    assert.doesNotMatch(html,/vaillant/i,`${locale}:${slug}`);
+    const main=(html.match(/<main[^>]*>([\s\S]*?)<\/main>/)||['',''])[1].replace(/<[^>]+>/g,' ').toLowerCase();
+    bags[slug]=main.match(/[a-zàâäéèêëïîôöùûüç0-9]+/g)||[];
+    assert.ok(bags[slug].length>=300,`${locale}:${slug} words=${bags[slug].length}`);
+   }
+   for(let i=0;i<indexedSlugs.length;i++){
+    for(let j=i+1;j<indexedSlugs.length;j++){
+     const a=bags[indexedSlugs[i]],b=bags[indexedSlugs[j]];
+     const sa=new Set(a.slice(0,-2).map((_,k)=>a[k]+' '+a[k+1]+' '+a[k+2]));
+     const sb=new Set(b.slice(0,-2).map((_,k)=>b[k]+' '+b[k+1]+' '+b[k+2]));
+     let u=0;for(const g of sa)if(!sb.has(g))u++;
+     assert.ok(100*u/sa.size>=45,`${locale} ${indexedSlugs[i]} vs ${indexedSlugs[j]} uniqueness=${(100*u/sa.size).toFixed(1)}%`);
+    }
+   }
+  }
+
+  // Blog posts and editorial blocks have unique sections in NL, EN, and FR
+  const {blogPosts}=require('../config/bulex/blog.ts');
+  const editorial=require('../config/bulex/editorial.json');
+  for(const post of blogPosts){
+   for(const locale of ['nl','en','fr']){
+    const bodies=post.sections.map(s=>s.body[locale]);
+    assert.equal(new Set(bodies).size,bodies.length,`${post.id}:${locale}`);
+   }
+  }
+  for(const locale of ['nl','en','fr']){
+   const firstBlocks=Object.values(editorial).map(v=>v[locale][0].text);
+   assert.equal(new Set(firstBlocks).size,firstBlocks.length,`editorial:${locale}`);
   }
  }finally{
   brand.bulexIndexable=previous;
