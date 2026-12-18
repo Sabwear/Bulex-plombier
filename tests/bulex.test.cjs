@@ -107,7 +107,9 @@ test('Main pages have unique metadata and translated editorial sections',async()
   for(const key of Object.keys(pageSegments)){
    const metadata=await generateMetadata({params:Promise.resolve({locale,path:parsePublicPath(href(locale,key)).segments})});
    assert.ok(metadata.description.length>60,key);descriptions.push(metadata.description);
-   assert.equal(metadata.alternates.languages['x-default'],href('nl',key));
+   if(require('../config/bulex/indexability.ts').isIndexablePageKey(key)){
+    assert.equal(metadata.alternates.languages['x-default'],href('nl',key));
+   }
   }
   assert.equal(new Set(descriptions).size,descriptions.length);
   for(const topic of ['services','solutions','areas','about','contact','booking','blog',...Array.from({length:8},(_,i)=>'service-'+i),...Array.from({length:3},(_,i)=>'solution-'+i)]){
@@ -553,10 +555,23 @@ test('GSC fixes: robots omits unsupported Host directive, Service JSON-LD omits 
    assert.doesNotMatch(html,/href="\/nl(?:"|\/)/);
   }
 
-  // Thin legacy advice stubs (~25-32 words) stay live with noindex and are excluded from sitemap.xml
-  const {isIndexableAdvice,isIndexableArea}=require('../config/bulex/indexability.ts');
+  // Thin legacy advice stubs (~25-32 words) and utility/legal pages stay live with noindex and are excluded from sitemap.xml
+  const {isIndexableAdvice,isIndexableArea,isIndexablePageKey}=require('../config/bulex/indexability.ts');
   const {generateMetadata}=require('../app/bulex/[locale]/[[...path]]/page.tsx');
   const sitemapEntries=await require('../config/bulex/sitemap.ts').default();
+  for(const locale of ['nl','en','fr']){
+   for(const key of ['privacy','cookies','consumer','accessibility','terms','legal']){
+    assert.equal(isIndexablePageKey(key),false,`${locale}:${key}`);
+    const urlPath=href(locale,key);
+    assert.equal(sitemapEntries.some(e=>new URL(e.url).pathname===urlPath),false,`${locale}:${key} excluded from sitemap`);
+    const meta=await generateMetadata({params:Promise.resolve({locale,path:parsePublicPath(urlPath).segments})});
+    assert.equal(meta.robots.index,false,`${locale}:${key} robots.index`);
+    assert.equal(meta.robots.follow,true,`${locale}:${key} robots.follow`);
+    assert.equal(Boolean(meta.alternates?.languages),false,`${locale}:${key} hreflang`);
+   }
+  }
+  const htmlSitemapMeta=await require('../app/sitemap/page.tsx').generateMetadata();
+  assert.equal(htmlSitemapMeta.robots.index,false);
   for(const locale of ['nl','en','fr']){
    for(const article of getAdvice(locale)){
     const urlPath=href(locale,'blog',article.slug);

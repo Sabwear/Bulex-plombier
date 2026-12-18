@@ -28,6 +28,25 @@ const legacyFrCityMap: Record<string, string> = {
 
 export function bulexMiddleware(request: NextRequest) {
   const path = request.nextUrl.pathname;
+  const configuredSite = process.env.BULEX_SITE_URL?.trim();
+  if (configuredSite && /^https?:\/\//i.test(configuredSite)) {
+    try {
+      const canonical = new URL(configuredSite);
+      const canonicalHost = canonical.hostname.toLowerCase();
+      const alternateHost = canonicalHost.startsWith('www.') ? canonicalHost.slice(4) : `www.${canonicalHost}`;
+      const rawHost = (request.headers.get('x-forwarded-host') || request.headers.get('host') || '')
+        .split(',')[0]
+        ?.trim()
+        .toLowerCase()
+        .replace(/:\d+$/, '');
+      if (rawHost && rawHost === alternateHost) {
+        const target = new URL(path + request.nextUrl.search, canonical.origin);
+        return NextResponse.redirect(target, 308);
+      }
+    } catch {
+      // Ignore malformed BULEX_SITE_URL
+    }
+  }
   if (path === '/sitemap') {
     const headers = new Headers(request.headers);
     headers.set('x-bulex-locale', 'en');

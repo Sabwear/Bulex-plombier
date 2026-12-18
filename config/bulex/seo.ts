@@ -63,6 +63,19 @@ export function mainMeta(locale: BulexLocale, key: PageKey): [string, string] {
   return entries[locale][key];
 }
 
+export function formatSeoTitle(title: string, max = 60): string {
+  const clean = title.replace(/\s+/g, ' ').trim();
+  const withBrand = `${clean} | Bulex Plombier`;
+  if (withBrand.length <= max) return withBrand;
+  if (clean.length <= max) return clean;
+  const excerpt = clean.slice(0, max - 1);
+  return (
+    excerpt
+      .slice(0, excerpt.lastIndexOf(' ') > max * 0.6 ? excerpt.lastIndexOf(' ') : excerpt.length)
+      .replace(/[ ,;:.|\-–—]+$/, '') + '…'
+  );
+}
+
 export function metaSummary(text: string, max = 160) {
   const clean = text.replace(/\s+/g, ' ').trim();
   if (clean.length <= max) return clean;

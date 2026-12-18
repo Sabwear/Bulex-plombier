@@ -11,7 +11,7 @@ export async function generateMetadata(): Promise<Metadata> {
     title: 'Sitemap | Bulex Plombier',
     description: 'Browse the published Dutch, French and English pages on Bulex Plombier.',
     alternates: { canonical: (await getBulexOrigin()) + '/sitemap' },
-    robots: { index: bulexIndexable, follow: true },
+    robots: { index: false, follow: true },
   };
 }
 

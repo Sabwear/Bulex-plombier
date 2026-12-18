@@ -1,4 +1,4 @@
-import { isIndexableAdvice, isIndexableArea } from '@/config/bulex/indexability';
+import { isIndexableAdvice, isIndexableArea, isIndexablePageKey } from '@/config/bulex/indexability';
 import { getBulexOrigin } from '@/config/bulex/request-origin';
 import { bulexIndexable } from '@/config/bulex/brand';
 import { getAdvice } from '@/config/bulex/advice';
@@ -20,7 +20,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   if (!bulexIndexable) return [];
 
   return BULEX_LOCALES.flatMap((locale) => {
-    const paths = (Object.keys(pageSegments) as PageKey[]).map((key) => href(locale, key));
+    const paths = (Object.keys(pageSegments) as PageKey[])
+      .filter(isIndexablePageKey)
+      .map((key) => href(locale, key));
     paths.push(
       ...getServices(locale).map((service) => href(locale, 'services', service.slug)),
       ...getSolutions(locale).map((solution) => href(locale, 'solutions', solution.slug)),
@@ -45,7 +47,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
             'x-default': bulexOrigin + alternatePath(path, 'nl'),
           },
         },
-        ...(article?.blogPost ? { lastModified: article.blogPost.publishAt } : {}),
+        lastModified: article?.blogPost?.publishAt || '2026-12-18',
       };
     });
   });

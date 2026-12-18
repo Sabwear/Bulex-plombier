@@ -2,12 +2,12 @@ import EmailLink from '@/components/bulex/EmailLink';
 import { BULEX_GEO, BULEX_MAPS_URL, BULEX_POSTAL_ADDRESS, getBusinessAddress } from '@/config/bulex/address';
 import ReviewsHub, { ItemReviewsSection } from '@/components/bulex/ReviewsHub';
 import { getReviewsForItem } from '@/config/bulex/reviews';
-import { isIndexableAdvice, isIndexableArea } from '@/config/bulex/indexability';
+import { isIndexableAdvice, isIndexableArea, isIndexablePageKey } from '@/config/bulex/indexability';
 import geoEn from '@/config/bulex/geo-en.json';
 import { getPublicPhoneE164Digits, getPublicPhoneDisplay, getPublicPhoneTelHref, getWhatsAppE164Digits } from '@/config/public-phone';
 import { getBulexOrigin } from '@/config/bulex/request-origin';
 import { googleBusinessProfileUrl } from '@/config/bulex/google-business';
-import { mainMeta, metaSummary } from '@/config/bulex/seo';
+import { formatSeoTitle, mainMeta, metaSummary } from '@/config/bulex/seo';
 import BlogIndex from '@/components/bulex/BlogIndex';
 import BlogArticle from '@/components/bulex/BlogArticle';
 import { getPublishedBlogPosts, getScheduledBlogPosts } from '@/config/bulex/blog';
@@ -105,7 +105,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const r = resolve(locale, path);
   if (!r) return { title: '404 | Bulex Plombier', robots: { index: false, follow: false } };
 
-  const title = r.slug ? titleFor(locale, r.key, r.slug) : mainMeta(locale, r.key)[0];
+  const rawTitle =
+    r.key === 'solutions' && r.slug === 'boilers' && locale === 'nl'
+      ? 'Bulex-boilers en warm water'
+      : r.slug
+        ? titleFor(locale, r.key, r.slug)
+        : mainMeta(locale, r.key)[0];
+  const seoTitle = formatSeoTitle(rawTitle);
   let description: string;
   if (r.key === 'areas' && r.slug) {
     const city = getCityBySlug('nl', r.slug)!;
@@ -130,6 +136,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     href(l, r.key, r.slug ? (r.key === 'blog' ? adviceAlternate(r.slug, l) : equivalentSlug(r.slug, l, r.key)) : undefined);
   const article = r.key === 'blog' && r.slug ? getAdvice(locale).find((a) => a.slug === r.slug) : undefined;
   const isIndexableRoute =
+    isIndexablePageKey(r.key) &&
     (r.key !== 'areas' || !r.slug || isIndexableArea(r.slug)) &&
     (r.key !== 'blog' || !r.slug || isIndexableAdvice({ blogPost: article?.blogPost }));
   const isIndexable = bulexIndexable && isIndexableRoute;
@@ -139,7 +146,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   return {
     metadataBase: new URL(bulexOrigin),
-    title: `${title} | Bulex Plombier`,
+    title: seoTitle,
     description,
     alternates: {
       canonical: href(locale, r.key, r.slug),
@@ -163,7 +170,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       ...(article?.blogPost
         ? { publishedTime: article.blogPost.publishAt, modifiedTime: article.blogPost.publishAt }
         : {}),
-      title: `${title} | Bulex Plombier`,
+      title: seoTitle,
       description,
       url: href(locale, r.key, r.slug),
       siteName: 'Bulex Plombier',
@@ -173,7 +180,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     },
     twitter: {
       card: 'summary_large_image',
-      title: `${title} | Bulex Plombier`,
+      title: seoTitle,
       description,
       images: [image],
     },
@@ -251,7 +258,7 @@ export default async function Page({ params }: Props) {
         geo: { '@type': 'GeoCoordinates', ...BULEX_GEO },
         hasMap: BULEX_MAPS_URL,
         areaServed: ['Belgium', 'Brussels', 'Flanders', 'Wallonia'],
-        availableLanguage: ['Dutch', 'French', 'English'],
+        knowsLanguage: ['Dutch', 'French', 'English'],
         ...(phone ? { telephone: '+' + phone } : {}),
         ...(process.env.NEXT_PUBLIC_SUPPORT_EMAIL ? { email: process.env.NEXT_PUBLIC_SUPPORT_EMAIL } : {}),
         ...(validVat ? { vatID: validVat } : {}),
@@ -321,6 +328,37 @@ export default async function Page({ params }: Props) {
               provider: { '@id': businessId },
               areaServed: 'Belgium',
               inLanguage: language,
+            },
+          ]
+        : []),
+      ...(city && isIndexableArea(city.slug)
+        ? [
+            {
+              '@type': 'Service',
+              name: title,
+              description: intro,
+              url: bulexOrigin + href(locale, 'areas', city.slug),
+              provider: { '@id': businessId },
+              areaServed: { '@type': 'City', name: cityName },
+              inLanguage: language,
+            },
+          ]
+        : []),
+      ...(key === 'faq'
+        ? [
+            {
+              '@type': 'FAQPage',
+              name: title,
+              inLanguage: language,
+              url: bulexOrigin + href(locale, 'faq'),
+              mainEntity: t.faqItems.map(([question, answer]) => ({
+                '@type': 'Question',
+                name: question,
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: answer,
+                },
+              })),
             },
           ]
         : []),
