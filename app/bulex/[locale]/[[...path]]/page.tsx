@@ -7,7 +7,7 @@ import geoEn from '@/config/bulex/geo-en.json';
 import { getPublicPhoneE164Digits, getPublicPhoneDisplay, getPublicPhoneTelHref, getWhatsAppE164Digits } from '@/config/public-phone';
 import { getBulexOrigin } from '@/config/bulex/request-origin';
 import { googleBusinessProfileUrl } from '@/config/bulex/google-business';
-import { formatSeoTitle, mainMeta, metaSummary } from '@/config/bulex/seo';
+import { blogSeoOverrides, formatSeoTitle, mainMeta, metaSummary, serviceMetaDescriptions } from '@/config/bulex/seo';
 import BlogIndex from '@/components/bulex/BlogIndex';
 import BlogArticle from '@/components/bulex/BlogArticle';
 import { getPublishedBlogPosts, getScheduledBlogPosts } from '@/config/bulex/blog';
@@ -105,12 +105,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const r = resolve(locale, path);
   if (!r) return { title: '404 | Bulex Plombier', robots: { index: false, follow: false } };
 
+  const matchedArticle = r.key === 'blog' && r.slug ? getAdvice(locale).find((a) => a.slug === r.slug) : undefined;
+  const blogSeo = matchedArticle?.blogPost ? blogSeoOverrides[matchedArticle.blogPost.id]?.[locale] : undefined;
   const rawTitle =
     r.key === 'solutions' && r.slug === 'boilers' && locale === 'nl'
       ? 'Bulex-boilers en warm water'
-      : r.slug
-        ? titleFor(locale, r.key, r.slug)
-        : mainMeta(locale, r.key)[0];
+      : blogSeo?.title
+        ? blogSeo.title
+        : r.slug
+          ? titleFor(locale, r.key, r.slug)
+          : mainMeta(locale, r.key)[0];
   const seoTitle = formatSeoTitle(rawTitle);
   let description: string;
   if (r.key === 'areas' && r.slug) {
@@ -123,11 +127,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
           ? `Chauffagiste, plombier, entretien et dépannage chaudière Bulex à ${cityName}. Informations locales et prise de rendez-vous selon disponibilité.`
           : `Verwarming, sanitair, installatie en Bulex-herstellingen in ${cityName}. Lokale woninginformatie en afspraken volgens beschikbaarheid.`;
   } else if (r.key === 'services' && r.slug) {
-    description = metaSummary(getServices(locale).find((s) => s.slug === r.slug)!.body.join(' '));
+    const svc = getServices(locale).find((s) => s.slug === r.slug)!;
+    description = serviceMetaDescriptions[locale][svc.index] ?? metaSummary(svc.short);
   } else if (r.key === 'solutions' && r.slug) {
     description = metaSummary(getSolutions(locale).find((s) => s.slug === r.slug)!.body.join(' '));
   } else if (r.key === 'blog' && r.slug) {
-    description = metaSummary(getAdvice(locale).find((a) => a.slug === r.slug)!.body);
+    description = blogSeo?.description ?? metaSummary(matchedArticle!.body);
   } else {
     description = mainMeta(locale, r.key)[1];
   }
@@ -341,24 +346,6 @@ export default async function Page({ params }: Props) {
               provider: { '@id': businessId },
               areaServed: { '@type': 'City', name: cityName },
               inLanguage: language,
-            },
-          ]
-        : []),
-      ...(key === 'faq'
-        ? [
-            {
-              '@type': 'FAQPage',
-              name: title,
-              inLanguage: language,
-              url: bulexOrigin + href(locale, 'faq'),
-              mainEntity: t.faqItems.map(([question, answer]) => ({
-                '@type': 'Question',
-                name: question,
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: answer,
-                },
-              })),
             },
           ]
         : []),

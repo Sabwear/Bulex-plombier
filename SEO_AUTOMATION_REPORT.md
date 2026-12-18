@@ -76,3 +76,37 @@
 - **`config/bulex/middleware.ts`:** Added single-hop `308` redirect from `www.` to canonical host whenever `BULEX_SITE_URL` is configured.
 - **`scripts/submit-sitemap.mjs`:** Created zero-dependency GSC helper supporting both sitemap submission (`webmasters.sitemaps.submit`) and automated URL Inspection error validation (`searchconsole/v1/urlInspection/index:inspect`).
 - **Verification Gatekeeper:** `npm run test:bulex` (**53/53 pass**), `APP_MODE=production npm run build` (**pass**), and 153-URL live crawl confirmed `0` missing `<lastmod>`, `0` non-200/noindex URLs, `0` thin pages (<300w), `0` short/long titles, `0` invalid JSON-LD blocks, `3` `FAQPage` schemas, and `90` `Service` schemas.
+
+
+---
+
+# SEO Automation Run 3 — 2026-12-18 (AGENTS.md Schema Compliance & Metadata Truncation Fix)
+
+**Status:** COMPLETED & PUSHED TO `origin/main` (untracked user files `Logo Bulex-plombier.png` and `Pasted 2026-12-02 at 12.10.24 AM.textClipping` left untouched and unstaged).  
+**Site:** `Bulex Plombier` (`nl-BE` default at `/`, `en-BE` at `/en/*`, `fr-BE` at `/fr/*`)
+
+## 1. Detected Issues (Phase 1 Live Crawl Audit — 153 Sitemap URLs)
+- **AGENTS.md Commercial `FAQPage` Schema Violation:** Run 2 added `FAQPage` JSON-LD on `/faq`, `/en/faq`, and `/fr/faq`, conflicting with `AGENTS.md` Section 3 (*"Never use deprecated `HowTo` or restricted `FAQPage` schema on commercial sites"*).
+- **14 Clipped Blog Titles (`…`):** 14 localized article routes (`fr` 10, `en` 3, `nl` 1) still triggered ellipsis truncation in `formatSeoTitle()` because their H1 headlines exceeded 60 chars.
+- **54 Clipped Meta Descriptions (`…`):** All 24 localized service pages (`services/*`, `diensten/*`) and 30 published blog articles (`blog/*`, `conseils/*`, `advice/*`) passed multi-sentence body text through `metaSummary(..., 160)`, truncating mid-sentence with `…`.
+- **GSC Credentials Check:** No `GOOGLE_APPLICATION_CREDENTIALS` or local GSC CSV exports present in workspace.
+
+## 2. Fixes Applied (Phase 2 Remediation)
+- **`config/bulex/seo.ts`:** Added complete, unclipped `serviceMetaDescriptions` (`8` services × `3` locales, `120–155` chars) and `blogSeoOverrides` (`12` blog posts × `3` locales with concise `<=60` char titles and `115–155` char meta descriptions).
+- **`app/bulex/[locale]/[[...path]]/page.tsx`:**
+  - Wired `blogSeoOverrides` and `serviceMetaDescriptions` into `generateMetadata`, eliminating all 14 clipped titles and 54 clipped descriptions while keeping full editorial H1s and body copy intact.
+  - Removed the restricted `FAQPage` JSON-LD block on `/faq` routes to align strictly with `AGENTS.md` (`LocalBusiness`/`Plumber`/`HVACBusiness`, `WebSite`, `BreadcrumbList`, `Service`, `BlogPosting`).
+
+## 3. Verification Gatekeeper & Sitemap/GSC Status (Phase 3)
+- `npm run test:bulex`: **53/53 PASS**
+- `npx tsc --noEmit`: **PASS (0 errors)**
+- `APP_MODE=production npm run build`: **PASS (0 errors)**
+- **Post-Fix 153-URL Live Crawl (`APP_MODE=production next start`):**
+  - `SITEMAP=153`, `MISSING_LASTMOD=0`, `BAD_HTTP=0`, `BAD_CANON=0`, `NOINDEX=0`, `NONRECIP=0`, `BAD_VP=0`
+  - `THIN(<300 words)=0`, `SHORT_T=0`, `CLIPPED_T=0`, `SHORT_D=0`, `CLIPPED_D=0`
+  - `DUP_T=0`, `DUP_D=0`, `BAD_H1=0`, `PLAIN_IMGS=0`, `LD_ERR=0`
+  - `SCHEMA_TYPES`: `LocalBusiness` (153), `Plumber` (153), `HVACBusiness` (153), `WebSite` (153), `BreadcrumbList` (150), `Service` (90), `BlogPosting` (30)
+- **Sitemap & GSC Inspection:** `/sitemap.xml` validated (`153` canonical 200 OK URLs with `<lastmod>`). Live `scripts/submit-sitemap.mjs` skipped (`GOOGLE_APPLICATION_CREDENTIALS` not configured).
+- **Manual GSC "Validate Fix" Checklist:**
+  - [ ] Confirm production deploys `APP_MODE=production` and canonical `BULEX_SITE_URL`, then re-submit `/sitemap.xml` in GSC.
+  - [ ] Validate unclipped titles/descriptions on `/blog/*`, `/fr/conseils/*`, `/en/advice/*`, and `/diensten/*` / `/services/*`.
