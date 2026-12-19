@@ -5,7 +5,7 @@ export function mainMeta(locale: BulexLocale, key: PageKey): [string, string] {
     nl: {
       reviews: ['Klantervaringen en feedback over Bulex-service', 'Bekijk de beoordelingssectie en deel uw ervaring met verwarming, sanitair of een Bulex-herstelling. Neem contact op met vragen over uw interventie.'],
       home: ['Bulex verwarming en loodgieterij in België', 'Bulex-ketelherstelling, tweejaarlijks onderhoud met attest, installatie en sanitair in België. Foutcodes F28, F22, F75 en duidelijke prijzen.'],
-      services: ['Verwarming en sanitair: herstelling en installatie', 'Vergelijk ketelherstelling, onderhoud met wettelijk attest, nieuwe verwarming, warm water en sanitaire werken. Bereid uw aanvraag voor met toestel- en adresgegevens.'],
+      services: ['Verwarming en sanitair: herstelling en installatie', 'Vergelijk Bulex-ketelherstelling, onderhoud met wettelijk attest, nieuwe verwarming, warm water en sanitair. Deel toestel- en adresgegevens.'],
       solutions: ['Bulex-ketels, warmtepompen en boilers', 'Vergelijk Bulex-condensatieketels, GeniaAir-warmtepompen en boilers. Lees welke aansluitingen, regeling en woninggegevens de keuze bepalen.'],
       areas: ['Werkgebied voor Bulex-service in België', 'Zoek uw gemeente voor lokale woninginformatie en Bulex-service. Deel postcode en toegangsgegevens om beschikbaarheid voor uw adres te bespreken.'],
       about: ['Over Bulex Plombier: verwarming en sanitair', 'Leer hoe Bulex Plombier aanvragen voor verwarming en sanitair behandelt, bestaande toestellen beoordeelt en de omvang van werken bespreekt.'],
@@ -30,7 +30,7 @@ export function mainMeta(locale: BulexLocale, key: PageKey): [string, string] {
       about: ['About Bulex Plombier: heating and plumbing', 'Learn how Bulex Plombier handles heating and plumbing requests, considers existing equipment and discusses the scope of proposed work.'],
       contact: ['Contact for Bulex heating and plumbing', 'Ask about a Bulex appliance, water leak or installation. Send your model, postcode and problem description so we can discuss the next step.'],
       booking: ['Request a Bulex technician', 'Request a repair, maintenance visit or installation. Share the appliance model, fault code and address to discuss availability, scope and quotation.'],
-      blog: ['Bulex heating and hot-water advice', 'Practical guides to boiler pressure, fault codes F28/F22/F75, radiators, hot water and equipment choices. Find useful observations to share with your technician.'],
+      blog: ['Bulex heating and hot-water advice', 'Practical guides to boiler pressure, fault codes F28/F22/F75, radiators, hot water and equipment choices. Share useful checks with your technician.'],
       faq: ['Bulex service and appointment questions', 'Answers about enquiries, quotations, coverage, legal boiler maintenance certificates, appliance identification and preparing for a visit.'],
       credentials: ['Bulex partnership and appliance documentation', 'Read about partner services, appliance identification and checking the right model documentation and conditions for your Bulex installation.'],
       privacy: ['Privacy policy', 'Learn which enquiry data Bulex Plombier processes, why it is needed, who receives it and how to exercise your data-protection rights.'],
@@ -42,7 +42,7 @@ export function mainMeta(locale: BulexLocale, key: PageKey): [string, string] {
     },
     fr: {
       reviews: ['Avis clients sur nos interventions Bulex', 'Consultez les retours d’expérience de nos clients sur le dépannage, l’entretien et l’installation de chauffage Bulex et plomberie en Belgique.'],
-      home: ['Chauffagiste & plombier Bulex en Belgique', 'Dépannage chaudière Bulex, entretien périodique obligatoire avec attestation, installation et plomberie en Belgique. Codes erreur F28, F22, F75 et tarifs clairs.'],
+      home: ['Chauffagiste & plombier Bulex en Belgique', 'Dépannage chaudière Bulex, entretien obligatoire avec attestation, installation et plomberie en Belgique. Codes F28, F22, F75 et tarifs clairs.'],
       services: ['Dépannage, entretien chaudière Bulex et plomberie', 'Comparez nos services de réparation Bulex, entretien légal avec attestation, installation chaudière, eau chaude et plomberie sanitaire en Belgique.'],
       solutions: ['Chaudières Bulex, pompes à chaleur et chauffe-eau', 'Comparez les chaudières gaz à condensation Bulex, pompes à chaleur GeniaAir et chauffe-eau. Découvrez les critères techniques pour votre logement.'],
       areas: ['Zones d’intervention plombier chauffagiste Bulex', 'Trouvez votre commune à Bruxelles ou en Belgique pour les informations locales et confirmer la disponibilité d’un technicien Bulex.'],

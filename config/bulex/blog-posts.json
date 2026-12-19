@@ -668,6 +668,18 @@
           "nl": "Meld als huurder een terugkerende storing aan de eigenaar en spreek af wie werken kan toestaan. Geef adres, verdieping, toegangsbeperkingen en gedeelde verwarming door. Gebruik voortdurend resetten niet als oplossing. Contacteer bij vermoed direct gevaar de hulpdienst en wacht niet op een gewone afspraak.",
           "fr": "En location, prévenez le propriétaire afin d’autoriser le diagnostic technique. Évitez d’appuyer sans cesse sur Reset pour forcer le redémarrage : une récidive impose un contrôle professionnel du bloc gaz, de l’électrode d’ionisation et de l’évacuation des fumées."
         }
+      },
+      {
+        "heading": {
+          "en": "Check statutory servicing records and condensation drainage",
+          "nl": "Controleer het laatste onderhoudsattest en de condensafvoer",
+          "fr": "Vérifier l’attestation d’entretien et l’écoulement des condensats"
+        },
+        "body": {
+          "en": "On condensing Bulex boilers such as ThemaFast or IsoFast Condens, a blocked condensate trap can cause combustion instability and repeated F.29 lockouts. Keep your latest statutory two-yearly Flemish or Brussels combustion certificate handy and check externally that the condensate drain pipe is not frozen or kinked before booking a diagnostic visit.",
+          "nl": "Bij condenserende Bulex-ketels zoals ThemaFast of IsoFast Condens kan een verstopte condenssifon de verbranding verstoren en herhaalde F.29-uitval veroorzaken. Houd uw laatste tweejaarlijkse onderhoudsattest bij de hand en controleer uitwendig of de condensafvoerleiding niet geknikt of bevroren is voordat u een diagnose aanvraagt.",
+          "fr": "Sur les chaudières à condensation Bulex (ThemaFast, IsoFast Condens), un siphon à condensats obstrué perturbe la combustion et peut provoquer des coupures F29 répétées. Gardez votre dernière attestation bisannuelle d’entretien et vérifiez visuellement que le flexible de condensats n’est ni plié ni gelé avant la visite."
+        }
       }
     ],
     "takeaways": {
@@ -754,6 +766,18 @@
           "en": "Ask whether controls, adaptation of connections, removal, commissioning and applicable taxes are included. Describe any new bathroom or household change affecting hot-water demand. A lower appliance-only price cannot be compared directly with a complete installation proposal. Keep the accepted scope so later changes can be discussed clearly.",
           "nl": "Vraag of regeling, aangepaste aansluitingen, verwijdering, ingebruikname en belastingen inbegrepen zijn. Vermeld een nieuwe badkamer of veranderd gezinspatroon. Een toestelprijs alleen is niet rechtstreeks vergelijkbaar met een volledig installatievoorstel. Bewaar de aanvaarde scope om wijzigingen duidelijk te bespreken.",
           "fr": "Vérifiez que la proposition inclut la dépose et l’évacuation de l’ancienne chaudière, les adaptations hydrauliques, le tubage ou la ventouse, le thermostat, la mise en service et la TVA applicable (6 % ou 21 %) plutôt que le prix de l’appareil seul."
+        }
+      },
+      {
+        "heading": {
+          "en": "Brussels EPB/PEB reception and 6% vs. 21% VAT context",
+          "nl": "Brusselse EPB-keuring en btw-tarief (6% vs. 21%)",
+          "fr": "Réception PEB à Bruxelles et règles de TVA (6 % ou 21 %)"
+        },
+        "body": {
+          "en": "In Brussels-Capital, installing or replacing a boiler requires an EPB/PEB reception inspection certificate and regular two-yearly periodic controls afterwards. Under Belgian federal VAT rules, fossil-fuel boiler supply and fitting is taxed at 21% VAT, while ancillary heating work and servicing on private dwellings over 10 years old should be itemised clearly on your quote.",
+          "nl": "In het Brussels Hoofdstedelijk Gewest vereist de plaatsing of vervanging van een ketel een EPB-opleveringsattest en nadien een tweejaarlijkse periodieke controle. Volgens de federale btw-regels geldt 21% btw voor de levering en plaatsing van gasketels, terwijl toebehorende werken op een duidelijke offerte apart worden uitgesplitst.",
+          "fr": "En Région de Bruxelles-Capitale, le remplacement d’une chaudière implique une réception PEB puis un contrôle périodique tous les deux ans. Conformément à la fiscalité belge, la fourniture et la pose d’une chaudière gaz relèvent de la TVA à 21 % et doivent figurer distinctement sur le devis."
         }
       }
     ],
@@ -842,6 +866,18 @@
           "nl": "Vermeld bij een appartement of radiatoren aan een privatieve ketel of collectieve verwarming hangen. Regel toegang tot relevante gedeelde ruimtes en overleg met de syndicus. Stuur een korte kamerlijst, ketelmodel en foutcode. Een nuttig bezoek begint bij welke delen werkelijk toegankelijk zijn.",
           "fr": "En appartement, vérifiez si les radiateurs dépendent d’une chaudière individuelle Bulex ou d’une chaufferie collective. Transmettez la liste des pièces concernées, la pression lue au manomètre et le modèle exact de votre appareil."
         }
+      },
+      {
+        "heading": {
+          "en": "Bleeding, cold pressure and diverter-valve checks",
+          "nl": "Ontluchten, waterdruk en driewegklep onderscheiden",
+          "fr": "Distinguer purge, pression à froid et vanne trois voies"
+        },
+        "body": {
+          "en": "Before booking, check that cold boiler pressure sits between 1.0 and 1.5 bar; radiators cold only at the top often point to trapped air, whereas radiators cold throughout the home while hot taps still work can indicate a sticking 3-way diverter valve or circulation fault that needs technician diagnosis.",
+          "nl": "Controleer vóór uw aanvraag of de koude keteldruk tussen 1,0 en 1,5 bar staat. Radiatoren die enkel bovenaan koud zijn wijzen vaak op lucht, terwijl volledig koude radiatoren bij werkend warm water eerder op een vastgelopen driewegklep of circulatiestoring wijzen.",
+          "fr": "Avant de réserver, vérifiez que la pression à froid reste comprise entre 1,0 et 1,5 bar. Un haut de radiateur froid signale souvent de l’air, tandis que tous les radiateurs froids avec de l’eau chaude sanitaire orientent plutôt vers une vanne 3 voies grippée ou un défaut de circulation."
+        }
       }
     ],
     "takeaways": {
@@ -927,6 +963,18 @@
           "en": "For a Leuven renovation, mention planned emitter changes and household routines. Ask which thermostat, connection module and commissioning are included, and where controls will be installed. Manufacturer documentation should match the exact variants in the proposal. Do not assume a generic percentage energy saving: results depend on the building, system and use.",
           "nl": "Vermeld bij een Leuvense renovatie geplande afgiftewijzigingen en gezinspatroon. Vraag welke thermostaat, verbindingsmodule en ingebruikname inbegrepen zijn en waar bediening komt. Fabrikantdocumentatie hoort bij de exacte varianten te passen. Veronderstel geen vast besparingspercentage: resultaat hangt af van gebouw, installatie en gebruik.",
           "fr": "Pour une rénovation à Louvain ou ailleurs en Belgique, demandez que la proposition détaille le thermostat (MiPro Sense ou MiGo Select), l’éventuel module MiGo Link, l’emplacement de pose et le paramétrage final sans promesse chiffrée irréaliste d’économie."
+        }
+      },
+      {
+        "heading": {
+          "en": "Check eBUS compatibility vs. 230V on/off terminals",
+          "nl": "Controleer eBUS-compatibiliteit en het type aansluiting",
+          "fr": "Vérifier la compatibilité eBUS face aux bornes tout-ou-rien"
+        },
+        "body": {
+          "en": "Modulating Bulex controls such as MiGo Select and MiPro Sense communicate over the boiler's low-voltage eBUS interface to adjust burner output smoothly, whereas older boilers or third-party smart relays may rely on a standard 24V/230V switched live. Sharing a photo of your current wall thermostat and boiler rating plate prevents ordering incompatible hardware.",
+          "nl": "Modulerende Bulex-regelaars zoals MiGo Select en MiPro Sense communiceren via de eBUS-aansluiting van de ketel voor een vlotte brandermodulatie, terwijl oudere ketels of universele schakelrelais op een 24V/230V aan/uit-contact werken. Een foto van het typeplaatje en de huidige thermostaat voorkomt een verkeerde bestelling.",
+          "fr": "Les régulations modulantes Bulex MiGo Select et MiPro Sense dialoguent via le bus eBUS basse tension pour adapter finement la puissance du brûleur, contrairement aux anciens thermostats tout-ou-rien 24V/230V. Transmettre une photo de la plaque signalétique et du thermostat existant évite toute erreur de compatibilité."
         }
       }
     ],

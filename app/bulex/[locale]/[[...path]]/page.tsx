@@ -349,6 +349,30 @@ export default async function Page({ params }: Props) {
             },
           ]
         : []),
+      ...(!slug && ['services', 'solutions', 'areas', 'blog'].includes(key)
+        ? [
+            {
+              '@type': 'CollectionPage',
+              name: title,
+              description: intro,
+              url: bulexOrigin + href(locale, key),
+              inLanguage: language,
+              about: { '@id': businessId },
+            },
+          ]
+        : []),
+      ...(!slug && (key === 'about' || key === 'contact' || key === 'booking')
+        ? [
+            {
+              '@type': key === 'about' ? 'AboutPage' : 'ContactPage',
+              name: title,
+              description: intro,
+              url: bulexOrigin + href(locale, key),
+              inLanguage: language,
+              about: { '@id': businessId },
+            },
+          ]
+        : []),
     ],
   };
 
