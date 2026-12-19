@@ -110,3 +110,41 @@
 - **Manual GSC "Validate Fix" Checklist:**
   - [ ] Confirm production deploys `APP_MODE=production` and canonical `BULEX_SITE_URL`, then re-submit `/sitemap.xml` in GSC.
   - [ ] Validate unclipped titles/descriptions on `/blog/*`, `/fr/conseils/*`, `/en/advice/*`, and `/diensten/*` / `/services/*`.
+
+
+---
+
+# SEO Automation Run 4 — 2026-12-19 (Meta Description Length Fixes, Article Depth & Hub JSON-LD)
+
+**Branch:** `main` (untracked root files `Logo Bulex-plombier.png` and `Pasted 2026-12-02 at 12.10.24 AM.textClipping` left untouched and unstaged)  
+**Site:** `Bulex Plombier` (`nl-BE` default at `/`, `en-BE` at `/en/*`, `fr-BE` at `/fr/*`)  
+**SEO Changes Commit:** `fe7c6a915b4abb1e9844d86e09ecdcd6017dc419`
+
+## 1. Detected Issues (Phase 1 Live Crawl Audit — 153 Sitemap URLs)
+- **GSC / Credentials Check:** No local GSC export CSVs or `GOOGLE_APPLICATION_CREDENTIALS` present in `.env.local` or workspace.
+- **3 Over-Length Meta Descriptions (> 160 chars):**
+  - `/diensten` (`165` chars), `/en/advice` (`161` chars), `/fr` (`161` chars).
+- **Editorial Depth Opportunity on 4 Bulex Blog Guides (12 URLs):**
+  - `bulex-thermostaat-leuven` (341w), `themafast-vervangen-brussel` (346w), `koude-radiatoren-gent` (357w), and `bulex-f29-antwerpen` (371w) lacked regional Belgian compliance / technical troubleshooting sections compared to earlier guides.
+- **Hub / Page-Level Structured Data Gaps:**
+  - Commercial hubs (`services`, `solutions`, `areas`, `blog`) and utility/conversion pages (`about`, `contact`, `booking`) emitted only `LocalBusiness`, `WebSite`, and `BreadcrumbList` without `CollectionPage`, `AboutPage`, or `ContactPage` types.
+- **Note on Root Canonical:** `/` renders canonical without a trailing slash (`http(s)://host`) via Next.js Metadata normalization while `sitemap.xml` emits `http(s)://host/`.
+
+## 2. Fixes Applied (Phase 2 Remediation)
+- **`config/bulex/seo.ts`:** Tightened meta descriptions for `nl.services` (140 chars), `en.blog` (147 chars), and `fr.home` (146 chars) to eliminate all descriptions > 160 chars.
+- **`config/bulex/blog-posts.json`:** Added a fourth technical & Belgian regulatory section (in `en`, `nl`, `fr`) to `f29` (condensate trap / two-yearly attestation), `replacement` (Brussels EPB/PEB reception & 21% vs. 6% VAT rules), `radiators` (cold pressure 1.0–1.5 bar vs. 3-way diverter valve), and `controls` (eBUS vs. 24V/230V compatibility) — lifting all 12 URLs to 404–500+ words.
+- **`app/bulex/[locale]/[[...path]]/page.tsx`:** Emitted `CollectionPage` (12 hub URLs), `AboutPage` (3 URLs), and `ContactPage` (6 URLs) JSON-LD linked to `#organization`, while preserving strict `AGENTS.md` compliance (no `FAQPage` or `HowTo` schemas on commercial routes).
+- **`config/bulex/sitemap.ts`:** Updated `<lastmod>` to `2026-12-19` for the 36 materially refreshed URLs (`f29`, `replacement`, `radiators`, `controls` across `nl`/`en`/`fr`, plus the 8 core hub/home/about/contact/booking routes across 3 locales).
+
+## 3. Build, Test, Crawl & Sitemap/GSC Status (Phase 2 & 3)
+- `npm run test:bulex` (`node --test tests/bulex.test.cjs`): **53/53 PASS**
+- `npx tsc --noEmit`: **PASS (0 errors)**
+- `APP_MODE=production npm run build`: **PASS (0 errors)**
+- **Post-Fix 153-URL Live Crawl (`APP_MODE=production next start`):**
+  - `SITEMAP=153`, `UNIQUE=153`, `BAD_HTTP=0`, `NOINDEX=0`, `NONRECIP=0`, `ORPHANS=0`
+  - `THIN(<300)=0`, `SHORT_T=0`, `CLIP_OR_LONG_T=0`, `SHORT_D=0`, `CLIP_OR_LONG_D=0`
+  - `DUP_T=0`, `DUP_D=0`, `BAD_H1=0`, `PLAIN_IMG=0`, `LD_ERR=0`
+  - JSON-LD counts: `LocalBusiness` (153), `Plumber` (153), `HVACBusiness` (153), `WebSite` (153), `BreadcrumbList` (150), `Service` (90), `BlogPosting` (30), `CollectionPage` (12), `ContactPage` (6), `AboutPage` (3).
+- **Sitemap & GSC Inspection Status:** `/sitemap.xml` validated (`153` unique 200 OK URLs with accurate `<lastmod>`; `36` updated to `2026-12-19`). Live `scripts/submit-sitemap.mjs --inspect ...` skipped because `GOOGLE_APPLICATION_CREDENTIALS` is not configured.
+- **GSC Manual "Validate Fix" Checklist (post-deploy):**
+  - [ ] Confirm `/sitemap.xml` (`153` URLs) re-read in GSC and verify unclipped snippets on `/diensten`, `/en/advice`, `/fr`, and refreshed Bulex guides.
