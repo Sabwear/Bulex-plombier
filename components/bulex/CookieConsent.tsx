@@ -143,10 +143,10 @@ export default function CookieConsent({ locale }: { locale: BulexLocale }) {
             </label>
             <p>
               {nl
-                ? 'Google Ads wordt alleen geladen na uw toestemming. Google kan apparaat-, browser- en advertentiegegevens verwerken.'
+                ? 'Google Ads gebruikt Google Consent Mode v2: advertentiecookies worden pas geplaatst na uw toestemming. Zonder toestemming ontvangt Google alleen anonieme signalen zonder cookies.'
                 : fr
-                  ? 'Google Ads n’est chargé qu’après votre accord.'
-                  : 'Google Ads loads only after your consent. Google may process device, browser and advertising-interaction data.'}
+                  ? 'Google Ads utilise Google Consent Mode v2 : les cookies publicitaires ne sont déposés qu’après votre accord. Sans accord, seuls des signaux sans cookie sont envoyés.'
+                  : 'Google Ads uses Google Consent Mode v2: advertising cookies are set only after your consent. Without consent, Google receives only cookieless pings.'}
             </p>
             {storageError && (
               <p className="bx-cookie-storage" role="status">

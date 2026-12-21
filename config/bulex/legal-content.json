@@ -31,7 +31,7 @@
       },
       {
         "title": "Cookies and external websites",
-        "text": "Google Ads is loaded only after advertising consent to measure enquiries and advertising results. Google may process device, browser, page and advertising-interaction data and use advertising storage. Reject or withdraw consent through Cookie settings; enquiry forms remain available. Google processes data under its privacy policy at https://policies.google.com/privacy. No Google Analytics tag is installed."
+        "text": "Google Ads loads with Google Consent Mode v2 with advertising storage denied by default. Advertising cookies are set only after your consent; without consent, Google receives cookieless pings for conversion modeling. Reject or withdraw consent through Cookie settings; enquiry forms remain available. Google processes data under its privacy policy at https://policies.google.com/privacy. No Google Analytics tag is installed."
       }
     ],
     "nl": [
@@ -65,7 +65,7 @@
       },
       {
         "title": "Cookies en externe websites",
-        "text": "Google Ads wordt alleen geladen na toestemming voor advertenties om aanvragen en advertentieresultaten te meten. Google kan apparaat-, browser-, pagina- en advertentie-interactiegegevens verwerken en advertentieopslag gebruiken. Weiger of trek toestemming in via Cookie-instellingen; formulieren blijven beschikbaar. Google verwerkt gegevens volgens https://policies.google.com/privacy. Er is geen Google Analytics-tag geïnstalleerd."
+        "text": "Google Ads laadt met Google Consent Mode v2 waarbij advertentieopslag standaard op geweigerd staat. Advertentiecookies worden pas geplaatst na uw toestemming; zonder toestemming ontvangt Google alleen anonieme signalen zonder cookies voor conversiemodellering. Weiger of trek toestemming in via Cookie-instellingen; formulieren blijven beschikbaar. Google verwerkt gegevens volgens https://policies.google.com/privacy. Er is geen Google Analytics-tag geïnstalleerd."
       }
     ],
     "fr": [
@@ -91,7 +91,7 @@
       },
       {
         "title": "Optional Google Ads measurement",
-        "text": "Google Ads (AW-11417443258) loads after you accept advertising cookies. It measures submitted enquiries, WhatsApp clicks and eligible website phone-call conversions and may use Google advertising cookies, including _gcl_au (typically up to 90 days). Google may process device, browser, page and advertising-interaction data. Rejecting leaves this tag unloaded. Google Analytics is not installed. Choices expire after six months and a changed policy requests fresh consent."
+        "text": "Google Ads (AW-11417443258) loads on all pages using Google Consent Mode v2 with advertising storage denied by default. Without consent, no advertising cookies are stored and Google receives cookieless pings. After you accept advertising cookies, it may use Google advertising cookies, including _gcl_au (typically up to 90 days), to measure submitted enquiries, WhatsApp clicks and phone-call conversions. Google Analytics is not installed. Choices expire after six months and a changed policy requests fresh consent."
       },
       {
         "title": "Change or withdraw your choice",
@@ -117,7 +117,7 @@
       },
       {
         "title": "Optionele Google Ads-meting",
-        "text": "Google Ads (AW-11417443258) wordt geladen nadat u advertentiecookies accepteert. Het meet verzonden aanvragen, WhatsApp-klikken en in aanmerking komende website-oproepconversies en kan Google-advertentiecookies gebruiken, waaronder _gcl_au (doorgaans maximaal 90 dagen). Google kan apparaat-, browser-, pagina- en advertentie-interactiegegevens verwerken. Bij weigering wordt de tag niet geladen. Google Analytics is niet geïnstalleerd. Keuzes vervallen na zes maanden; een gewijzigd beleid vraagt opnieuw toestemming."
+        "text": "Google Ads (AW-11417443258) laadt op alle pagina’s met Google Consent Mode v2 waarbij advertentieopslag standaard op geweigerd staat. Zonder toestemming worden geen advertentiecookies geplaatst en ontvangt Google alleen anonieme signalen zonder cookies. Na uw toestemming kan Google advertentiecookies gebruiken, waaronder _gcl_au (doorgaans maximaal 90 dagen), om verzonden aanvragen, WhatsApp-klikken en oproepconversies te meten. Google Analytics is niet geïnstalleerd. Keuzes vervallen na zes maanden; een gewijzigd beleid vraagt opnieuw toestemming."
       },
       {
         "title": "Uw keuze wijzigen of intrekken",
@@ -143,7 +143,7 @@
       },
       {
         "title": "Mesure publicitaire soumise à consentement",
-        "text": "Les balises Google Ads ne sont chargées qu’après votre consentement explicite. Vous pouvez refuser ou retirer votre consentement à tout moment tout en continuant à utiliser le site et les formulaires normalement."
+        "text": "La balise Google Ads (AW-11417443258) se charge avec Google Consent Mode v2 en refusant le stockage publicitaire par défaut. Sans votre accord, aucun cookie publicitaire n’est déposé et seuls des signaux sans cookie sont envoyés. Vous pouvez refuser ou retirer votre consentement à tout moment tout en continuant à utiliser le site et les formulaires normalement."
       }
     ]
   },

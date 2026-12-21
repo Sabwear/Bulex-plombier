@@ -125,21 +125,20 @@ test('All policy routes render linked localized content without invented company
   assert.doesNotMatch(html,/Cookiebot|googletagmanager\.com|application\/ld\+json[^]*FAQPage/);
  }
 });
-test('Legacy conversion events are blocked without valid marketing consent',()=>{
- const originalWindow=global.window,originalStorage=global.localStorage,calls=[];
- const {CONSENT_KEY,CONSENT_VERSION}=require('../config/bulex/consent.ts');
- const {trackFormSubmitConversion}=require('../lib/gtagConversions.ts');
- let stored=null;
- global.window={gtag:(...args)=>calls.push(args)};
- global.localStorage={getItem:key=>key===CONSENT_KEY?stored:null};
+test('Conversion events delegate consent handling to Google Consent Mode v2 via gtag',()=>{
+ const originalWindow=global.window,calls=[];
+ const {trackFormSubmitConversion,trackWhatsAppClickConversion,FORM_SUBMIT_SEND_TO,WHATSAPP_CLICK_SEND_TO}=require('../lib/gtagConversions.ts');
+ global.window={};
  try{
   trackFormSubmitConversion();assert.equal(calls.length,0);
-  stored=JSON.stringify({version:CONSENT_VERSION,necessary:true,analytics:false,marketing:false,updatedAt:Date.now()});
-  trackFormSubmitConversion();assert.equal(calls.length,0);
-  stored=JSON.stringify({version:CONSENT_VERSION,necessary:true,analytics:false,marketing:true,updatedAt:Date.now()});
-  trackFormSubmitConversion();assert.equal(calls.length,1);
-  stored=null;trackFormSubmitConversion();assert.equal(calls.length,1);
- }finally{global.window=originalWindow;global.localStorage=originalStorage}
+  global.window={gtag:(...args)=>calls.push(args)};
+  trackFormSubmitConversion();
+  trackWhatsAppClickConversion();
+  assert.deepEqual(calls,[
+   ['event','conversion',{send_to:FORM_SUBMIT_SEND_TO}],
+   ['event','conversion',{send_to:WHATSAPP_CLICK_SEND_TO}],
+  ]);
+ }finally{global.window=originalWindow}
 });
 test('Customer reviews display all 30 published entries and keep an honest empty state when overridden',()=>{
  const React=require('react'),{renderToStaticMarkup}=require('react-dom/server');
@@ -359,22 +358,30 @@ test('Hostinger mail logs are single-line JSON and include diagnostic stages wit
  try{logMailEvent('ERROR','test-request','enquiry',Object.assign(new Error('secret visitor@example.test'),{code:'ETIMEDOUT',responseCode:421}));assert.equal(lines.length,1);const entry=JSON.parse(lines[0]);assert.ok(Date.parse(entry.timestamp));assert.equal(entry.level,'ERROR');assert.match(entry.message,/enquiry request=test-request code=ETIMEDOUT responseCode=421/);assert.doesNotMatch(lines[0],/secret|visitor@example/);}finally{console.error=original;}
 });
 
- test('Google Ads loads once after consent and updates denial on withdrawal',()=>{
+ test('Google Ads loads once with Consent Mode v2 denied by default and updates consent on grant/withdrawal',()=>{
  const previous={window:global.window,document:global.document,localStorage:global.localStorage};
  const {CONSENT_KEY,CONSENT_VERSION,denyMarketingForSession}=require('../config/bulex/consent.ts');const {syncGoogleTag}=require('../lib/google-tag.ts');
  let saved=null;const scripts=[];
  global.window={};global.localStorage={getItem:key=>key===CONSENT_KEY?saved:null};
  global.document={getElementById:id=>scripts.find(script=>script.id===id),createElement:()=>({}),head:{appendChild:script=>scripts.push(script)}};
  try{
-  syncGoogleTag();assert.equal(scripts.length,0);assert.equal(global.window.gtag,undefined);
-  saved=JSON.stringify({version:CONSENT_VERSION,necessary:true,analytics:false,marketing:true,updatedAt:Date.now()});syncGoogleTag();syncGoogleTag();
-  assert.equal(scripts.length,1);assert.equal(scripts[0].src,'https://www.googletagmanager.com/gtm.js?id=AW-11417443258');
-  const calls=global.window.dataLayer.map(args=>Array.from(args));assert.equal(calls.filter(args=>args[0]==='js').length,1);assert.equal(calls[0][2].ad_storage,'denied');
-  const phoneCalls=calls.filter(args=>args[0]==='config');
-  assert.deepEqual(phoneCalls,[['config','AW-11417443258/sMZZCOKQqpscELq3ocQq',{phone_conversion_number:'+32467802090'}]]);
+  syncGoogleTag();
+  assert.equal(scripts.length,1);assert.equal(scripts[0].src,'https://www.googletagmanager.com/gtag/js?id=AW-11417443258');
+  let calls=global.window.dataLayer.map(args=>Array.from(args));
+  assert.deepEqual(calls[0],['consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500}]);
+  assert.deepEqual(calls[1],['set','ads_data_redaction',true]);
+  assert.equal(calls.filter(args=>args[0]==='js').length,1);
+  const configCalls=calls.filter(args=>args[0]==='config');
+  assert.deepEqual(configCalls,[['config','AW-11417443258'],['config','AW-11417443258/sMZZCOKQqpscELq3ocQq',{phone_conversion_number:'+32467802090'}]]);
   assert.ok(calls.findIndex(args=>args[0]==='config')>calls.findIndex(args=>args[0]==='js'));
+  assert.equal(calls.filter(args=>args[0]==='consent'&&args[1]==='update').length,0);
+  saved=JSON.stringify({version:CONSENT_VERSION,necessary:true,analytics:false,marketing:true,updatedAt:Date.now()});syncGoogleTag();syncGoogleTag();
+  assert.equal(scripts.length,1);
+  assert.equal(global.window.dataLayer.at(-1)[2].ad_storage,'granted');
+  assert.equal(global.window.dataLayer.at(-1)[2].ad_user_data,'granted');
+  assert.equal(global.window.dataLayer.at(-1)[2].ad_personalization,'granted');
   saved=JSON.stringify({version:CONSENT_VERSION,necessary:true,analytics:false,marketing:false,updatedAt:Date.now()});syncGoogleTag();assert.equal(global.window.dataLayer.at(-1)[2].ad_storage,'denied');
-  assert.equal(global.window.dataLayer.filter(args=>args[0]==='config').length,1);
+  assert.equal(global.window.dataLayer.filter(args=>args[0]==='config').length,2);
   saved=JSON.stringify({version:CONSENT_VERSION,necessary:true,analytics:false,marketing:true,updatedAt:Date.now()});denyMarketingForSession(true);syncGoogleTag();assert.equal(global.window.dataLayer.at(-1)[2].ad_storage,'denied');
  }finally{denyMarketingForSession(false);global.window=previous.window;global.document=previous.document;global.localStorage=previous.localStorage;}
 });
