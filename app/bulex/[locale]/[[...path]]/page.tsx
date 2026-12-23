@@ -173,7 +173,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     openGraph: {
       type: article ? 'article' : 'website',
       ...(article?.blogPost
-        ? { publishedTime: article.blogPost.publishAt, modifiedTime: article.blogPost.publishAt }
+        ? {
+            publishedTime: article.blogPost.publishAt,
+            modifiedTime: article.blogPost.id === 'noise' ? '2026-12-23T00:00:00+01:00' : article.blogPost.publishAt,
+          }
         : {}),
       title: seoTitle,
       description,
@@ -314,7 +317,7 @@ export default async function Page({ params }: Props) {
               headline: article.title,
               description: article.body,
               datePublished: article.blogPost.publishAt,
-              dateModified: article.blogPost.publishAt,
+              dateModified: article.blogPost.id === 'noise' ? '2026-12-23T00:00:00+01:00' : article.blogPost.publishAt,
               inLanguage: language,
               image: bulexOrigin + '/bulex/' + article.image + '.webp',
               author: { '@id': businessId },
@@ -369,6 +372,19 @@ export default async function Page({ params }: Props) {
               description: intro,
               url: bulexOrigin + href(locale, key),
               inLanguage: language,
+              about: { '@id': businessId },
+            },
+          ]
+        : []),
+      ...(!slug && (key === 'faq' || key === 'credentials' || key === 'reviews')
+        ? [
+            {
+              '@type': 'WebPage',
+              name: title,
+              description: intro,
+              url: bulexOrigin + href(locale, key),
+              inLanguage: language,
+              isPartOf: { '@id': `${bulexOrigin}/#website` },
               about: { '@id': businessId },
             },
           ]
@@ -583,7 +599,7 @@ export default async function Page({ params }: Props) {
                 {(key === 'about' || key === 'credentials') && (
                   <>
                     <Partner locale={locale} />
-                    <Editorial locale={locale} topic="about" />
+                    <Editorial locale={locale} topic={key} />
                     <div style={{ marginTop: 80 }}>
                       <Process locale={locale} />
                     </div>

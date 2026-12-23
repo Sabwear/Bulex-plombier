@@ -62,6 +62,9 @@ export const copy = {
       ['Can you help me choose a new heating system?', 'Yes. We discuss your home, hot-water needs and existing installation before recommending a suitable solution.'],
       ['Do you cover my town?', 'View our service areas and provide your postcode when contacting us. We confirm availability for your address before scheduling.'],
       ['What should I include in my request?', 'The appliance model, a description of the issue, any displayed error code and a photograph can help us prepare. Never dismantle the appliance yourself.'],
+      ['How often is Bulex gas boiler maintenance mandatory in Belgium?', 'In Brussels-Capital (PEB/EPB) and Flanders, central gas boilers of 20 kW or more must be serviced every two years by an accredited technician, with an official cleaning and combustion certificate issued on completion. Keep at least the two most recent certificates for your insurer or landlord.'],
+      ['What do common Bulex fault codes like F28, F29, F22 or F75 mean?', 'F28 and F29 relate to ignition or flame loss, F22 indicates low heating-water pressure (check whether the cold gauge is below 1.0 bar), and F75 points to a pressure-sensor or pump-startup reading fault. Record the exact code and model without opening the boiler casing.'],
+      ['Does 6% or 21% VAT apply to Bulex servicing and repairs?', 'In Belgium, routine boiler servicing, maintenance and general repairs in a private home over 10 years old normally qualify for 6% VAT, whereas newer homes, commercial premises and supplying/installing fossil-fuel boilers fall under 21% VAT per federal rules.'],
     ],
   },
   nl: {
@@ -125,6 +128,9 @@ export const copy = {
       ['Helpen jullie bij de keuze van een nieuwe verwarming?', 'Ja. We bespreken uw woning, warmwaterbehoefte en bestaande installatie voordat we een passende oplossing voorstellen.'],
       ['Werken jullie in mijn gemeente?', 'Bekijk ons werkgebied en vermeld uw postcode bij uw aanvraag. We bevestigen de beschikbaarheid voor uw adres voordat we een afspraak plannen.'],
       ['Wat vermeld ik in mijn aanvraag?', 'Het toestelmodel, een omschrijving van het probleem, een eventuele foutcode en een foto helpen ons bij de voorbereiding. Demonteer het toestel nooit zelf.'],
+      ['Hoe vaak is Bulex-gasketelonderhoud wettelijk verplicht in België?', 'In Vlaanderen en het Brussels Hoofdstedelijk Gewest (EPB/PEB) is het onderhoud van een centrale gasketel vanaf 20 kW om de twee jaar verplicht door een erkend technicus, met aflevering van een officieel reinigings- en verbrandingsattest. Bewaar steeds minstens de twee laatste attesten.'],
+      ['Wat betekenen veelvoorkomende Bulex-foutcodes zoals F28, F29, F22 of F75?', 'F28 en F29 verwijzen naar een ontstekings- of vlamstoring, F22 duidt op te lage waterdruk in het cv-circuit (controleer of de koude druk onder 1,0 bar staat) en F75 wijst op een drukdetectie- of pompstartmelding. Noteer de exacte code en het model zonder de ketelmantel te openen.'],
+      ['Geldt 6 % of 21 % btw voor onderhoud en herstelling van een Bulex-ketel?', 'Voor periodiek onderhoud en algemene herstellingen in een Belgische privéwoning ouder dan 10 jaar geldt doorgaans 6 % btw. Voor woningen jonger dan 10 jaar, handelsruimten en de levering met plaatsing van nieuwe fossiele verwarmingsketels geldt 21 % btw volgens de federale regels.'],
     ],
   },
   fr: {
@@ -188,6 +194,9 @@ export const copy = {
       ['Pouvez-vous m’aider à choisir une nouvelle chaudière ?', 'Oui. Nous évaluons votre logement, vos besoins en eau chaude et votre installation existante avant de recommander une solution Bulex adaptée.'],
       ['Intervenez-vous dans ma commune ?', 'Consultez nos zones d’intervention et indiquez votre code postal lors de votre demande. Nous confirmons la disponibilité avant de planifier.'],
       ['Que dois-je indiquer dans ma demande ?', 'Le modèle de l’appareil, la description du souci, tout code erreur affiché (F28, F22, F75…) et une photo nous aident à préparer la visite. Ne démontez jamais l’appareil.'],
+      ['À quelle fréquence l’entretien d’une chaudière gaz Bulex est-il obligatoire en Belgique ?', 'À Bruxelles (PEB) comme en Flandre, l’entretien périodique d’une chaudière gaz centrale dès 20 kW est obligatoire tous les deux ans par un technicien agréé, avec remise de l’attestation officielle de nettoyage et de combustion. Conservez au moins les deux dernières attestations.'],
+      ['Que signifient les codes erreur Bulex courants comme F28, F29, F22 ou F75 ?', 'F28 et F29 signalent un défaut d’allumage ou de flamme, F22 indique une pression d’eau trop basse (vérifiez si le manomètre à froid descend sous 1,0 bar) et F75 concerne le capteur de pression ou le démarrage du circulateur. Relevez le code complet sans ouvrir le capot.'],
+      ['Quel taux de TVA (6 % ou 21 %) s’applique à l’entretien et au dépannage Bulex ?', 'En Belgique, l’entretien périodique et les réparations courantes dans un logement privé de plus de 10 ans bénéficient généralement du taux réduit de 6 %. Pour les logements plus récents, locaux professionnels et la fourniture avec pose d’une nouvelle chaudière fossile, le taux de 21 % s’applique selon les règles fédérales.'],
     ],
   },
 };

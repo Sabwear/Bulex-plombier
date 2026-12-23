@@ -39,10 +39,14 @@
     {
       "q": "Quel est le coût d’un entretien de chaudière Bulex à Schaerbeek ?",
       "a": "Un entretien périodique gaz avec attestation officielle démarre généralement autour de 110 € à 150 € HTVA selon le modèle et la configuration ; un devis précis vous est confirmé avant passage."
+    },
+    {
+      "q": "Pourquoi les radiateurs des derniers étages restent-ils parfois froids à Schaerbeek ?",
+      "a": "Une pression à froid sous 1,0 bar, de l’air en haut de colonne ou un déséquilibre hydraulique dans une grande maison de maître est souvent en cause ; relevez la pression affichée sur votre chaudière Bulex avant notre venue."
     }
   ],
-  "last_updated": "2026-12-09T00:00:00Z",
-  "overview": "Schaerbeek (1030) réunit de vastes maisons bourgeoises Art déco autour du Parc Josaphat et de Diamant, des maisons anciennes vers la Place Colignon et les Halles, et des immeubles à appartements à Helmet.",
-  "heatingNotes": "L’entretien et le remplacement de chaudières Bulex à Schaerbeek prennent en compte le tubage des anciennes cheminées en brique, la pression sur plusieurs étages et l’équilibrage des radiateurs.",
-  "plumbingNotes": "Les infiltrations liées aux toitures plates, le remplacement de tronçons en plomb et la rénovation des colonnes sanitaires figurent parmi les travaux fréquents en 1030."
+  "last_updated": "2026-12-23T00:00:00Z",
+  "overview": "Schaerbeek (1030) réunit de vastes maisons bourgeoises Art déco autour du Parc Josaphat et de Diamant, des maisons mitoyennes anciennes vers la Place Colignon et les Halles, et des immeubles à appartements à Helmet. Les hauteurs sous plafond et colonnes montantes sur plusieurs étages exigent un dimensionnement soigné.",
+  "heatingNotes": "L’entretien PEB biennal et le remplacement de chaudières Bulex à Schaerbeek prennent en compte le tubage des anciennes cheminées en brique, la taille du vase d’expansion sur plusieurs niveaux et l’équilibrage des radiateurs.",
+  "plumbingNotes": "Les infiltrations liées aux toitures plates, l’entartrage des échangeurs à plaques, le remplacement de tronçons en plomb en cave et la rénovation des colonnes sanitaires figurent parmi les travaux fréquents en 1030."
 }

@@ -144,6 +144,10 @@
       {
         "title": "Clear scope before an appointment becomes work",
         "text": "An online request lets us understand the problem and contact you. It does not place a paid order or confirm a visit. Scope, availability and the quotation are discussed separately. Keep the agreed proposal and appliance documents together so the work and any follow-up can be traced. Our service and solution pages explain the practical questions for each type of installation."
+      },
+      {
+        "title": "Hands-on focus on Bulex condensing boilers, heat pumps and controls",
+        "text": "Belgian homes run several generations of Bulex equipment — from wall-hung Thema Condens and ThemaFast Condens combis to IsoFast storage boilers, GeniaAir heat pumps and modulating MiPro Sense or MiGo Select controllers. Sharing the rating-plate model code and any displayed fault (such as F28, F29, F22 or F75) helps us match the right checks, spare-part compatibility and maintenance documentation before arriving on site."
       }
     ],
     "nl": [
@@ -158,6 +162,10 @@
       {
         "title": "Een duidelijke opdracht voordat de werken starten",
         "text": "Via een online aanvraag begrijpen we het probleem en kunnen we u contacteren. U plaatst daarmee geen betaalde bestelling en bevestigt geen bezoek. Omvang, beschikbaarheid en offerte worden afzonderlijk besproken. Bewaar het voorstel bij de toesteldocumenten om werken en opvolging te kunnen terugvinden. Onze diensten- en oplossingenpagina’s lichten de praktische vragen toe."
+      },
+      {
+        "title": "Gerichte kennis van Bulex-condensatieketels, warmtepompen en regelingen",
+        "text": "In Belgische woningen draaien uiteenlopende generaties Bulex-toestellen — van Thema Condens en ThemaFast Condens wandketels tot IsoFast-voorraadketels, GeniaAir-warmtepompen en modulerende MiPro Sense- of MiGo Select-thermostaten. Het exacte typeplaatje en een eventuele foutcode (zoals F28, F29, F22 of F75) laten toe om meteen gericht voor te bereiden."
       }
     ],
     "fr": [
@@ -172,6 +180,66 @@
       {
         "title": "Un périmètre clair avant tout engagement",
         "text": "L’envoi du formulaire en ligne permet à notre équipe d’analyser votre besoin et de vous recontacter. Il ne constitue ni une commande payante ni un rendez-vous confirmé : la disponibilité, l’étendue du travail et le tarif sont validés ensemble au préalable."
+      },
+      {
+        "title": "Maîtrise des gammes Bulex : chaudières, pompes à chaleur et régulations",
+        "text": "Nous accompagnons les installations équipées de chaudières murales Bulex Thema Condens, ThemaFast Condens et IsoFast, de pompes à chaleur GeniaAir et de régulateurs modulants MiPro Sense ou MiGo Select. Transmettre la référence exacte de la plaque signalétique et tout code erreur affiché (F28, F29, F22, F75) accélère la préparation du diagnostic."
+      }
+    ]
+  },
+  "credentials": {
+    "en": [
+      {
+        "title": "Regional Belgian heating accreditation frameworks",
+        "text": "In Belgium, periodic boiler servicing and combustion certificates are regulated separately by each region: Brussels-Capital requires a PEB/EPB accredited heating technician (G1/G2 for gas, L for oil), Flanders requires recognised GV/TV technicians, and Wallonia follows AwAC G1/G2/L rules. Before confirming a statutory maintenance visit, ask which regional certificate will be issued for your postcode and fuel type."
+      },
+      {
+        "title": "What an official cleaning and combustion certificate records",
+        "text": "A valid statutory attestation documents the technician’s accreditation reference, the Bulex appliance model and serial number, flue-gas combustion readings (CO, CO2/O2, flue temperature and efficiency), ventilation and flue-draught checks, and the inspection date. Owners and tenants should keep at least the two most recent certificates for insurers, tenancy handovers or property sales."
+      },
+      {
+        "title": "Statutory maintenance frequency across Belgium",
+        "text": "Central gas boilers rated at 20 kW or above require mandatory periodic servicing every two years in Flanders and Brussels-Capital, and every two or three years in Wallonia depending on rated output; oil boilers require annual servicing nationwide. New installations and replacements also require a commissioning or reception report confirming safe flue routing and combustion."
+      },
+      {
+        "title": "Transparent documentation and homeowner safety boundaries",
+        "text": "We keep all service claims factual: quotes, scope and applicable VAT rates (6% for routine maintenance and repairs in private homes over 10 years old, or 21% for newer homes, commercial premises and fossil-fuel boiler installations under federal rules) are confirmed beforehand. Homeowner checks stop at the closed casing — gas, combustion and sealed-chamber work always belongs to an accredited technician."
+      }
+    ],
+    "nl": [
+      {
+        "title": "Gewestelijke erkenningen voor verwarming in België",
+        "text": "In België zijn het verplichte ketelonderhoud en de bijhorende attesten per gewest geregeld: in Brussel werkt een EPB/PEB-erkend verwarmingstechnicus (G1/G2 voor gas, L voor stookolie), in Vlaanderen een erkend technicus GV/TV en in Wallonië gelden de AwAC-erkenningen (G1/G2/L). Vraag vóór het bevestigen van uw afspraak welk gewestelijk attest voor uw postcode en brandstof wordt afgeleverd."
+      },
+      {
+        "title": "Wat een geldig reinigings- en verbrandingsattest bevat",
+        "text": "Een volledig wettelijk attest vermeldt het erkenningsnummer van de uitvoerende technicus, merk, model en serienummer van uw Bulex-ketel, de gemeten verbrandingswaarden (CO, CO2/O2, rookgastemperatuur en rendement), de controle van rookgasafvoer en ventilatie en de uitvoeringsdatum. Bewaar minstens de twee laatste attesten voor uw brandverzekering, huurcontract of woningverkoop."
+      },
+      {
+        "title": "Wettelijke onderhoudstermijnen in Vlaanderen, Brussel en Wallonië",
+        "text": "Centrale gasketels vanaf 20 kW moeten in Vlaanderen en het Brussels Hoofdstedelijk Gewest om de twee jaar verplicht onderhouden worden, en in Wallonië om de twee of drie jaar volgens het vermogen; mazoutketels vereisen jaarlijks onderhoud. Bij een nieuwe plaatsing of ketelvervanging hoort bovendien een indienststellings- of keuringsverslag van de rookgasafvoer en verbranding."
+      },
+      {
+        "title": "Transparante afspraken en veilige grenzen voor bewoners",
+        "text": "Wij houden afspraken en documentatie feitelijk: vooraf bevestigde omvang, indicatieve offerte en het geldende btw-tarief (6 % voor onderhoud en algemene herstellingen in privéwoningen ouder dan 10 jaar; 21 % voor jongere woningen, handelsruimten en de levering met plaatsing van nieuwe fossiele ketels volgens de federale regels). Werken aan gasblok, verbranding en rookgasafvoer blijven altijd voorbehouden aan een erkend technicus."
+      }
+    ],
+    "fr": [
+      {
+        "title": "Cadre des agréments régionaux en Belgique",
+        "text": "En Belgique, l’entretien obligatoire et la remise d’attestations relèvent de chaque région : technicien chaudière PEB agréé à Bruxelles (G1/G2 pour le gaz, L pour le mazout), technicien reconnu GV/TV en Flandre et agrément AwAC G1/G2/L en Wallonie. Avant de confirmer votre rendez-vous, demandez quel certificat officiel correspond à votre code postal et à votre combustible."
+      },
+      {
+        "title": "Ce que contient une attestation officielle de nettoyage et de combustion",
+        "text": "Une attestation réglementaire complète indique le numéro d’agrément du technicien, le modèle et le numéro de série de votre chaudière Bulex, les mesures de combustion (CO, CO2/O2, température des fumées et rendement), le contrôle du conduit d’évacuation et de la ventilation ainsi que la date du contrôle. Conservez au moins les deux dernières attestations pour votre assureur ou votre bailleur."
+      },
+      {
+        "title": "Fréquences légales d’entretien selon la région",
+        "text": "Les chaudières gaz centrales dès 20 kW doivent faire l’objet d’un contrôle périodique tous les deux ans à Bruxelles (PEB) et en Flandre, et tous les deux ou trois ans en Wallonie selon la puissance ; le mazout impose un contrôle annuel. Une nouvelle installation ou un remplacement s’accompagne également d’une réception officielle."
+      },
+      {
+        "title": "Transparence documentaire et sécurité des occupants",
+        "text": "Nous privilégions des informations vérifiables : périmètre confirmé avant travaux, devis clair et taux de TVA applicable précisé sur facture (6 % pour l’entretien et les réparations courantes en logement privé de plus de 10 ans ; 21 % pour les logements plus récents, locaux professionnels et la fourniture avec pose de chaudières à combustible fossile selon les règles fédérales)."
       }
     ]
   },

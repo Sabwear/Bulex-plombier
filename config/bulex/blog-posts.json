@@ -1063,6 +1063,18 @@
           "nl": "Stuur model, vorig onderhoudsattest, beschrijving en eventueel veilige opname. Vraag of het bezoek voor diagnose dient en hoe bijkomende herstelling wordt afgesproken. Geluid betekent niet automatisch vervanging. Gebruik bij direct gevaar de hulpdienst en wacht niet tot een opname beoordeeld is.",
           "fr": "Transmettez le modèle exact, votre dernière attestation d’entretien et un enregistrement sonore si possible. Un bruit anormal ne signifie pas d’office que la chaudière doit être remplacée ; un contrôle ciblé permet d’en trouver la cause."
         }
+      },
+      {
+        "heading": {
+          "en": "Common acoustic clues and preventive PEB servicing in Anderlecht",
+          "nl": "Veelvoorkomende geluiden en preventief EPB-onderhoud in Anderlecht",
+          "fr": "Types de bruits fréquents et contrôle PEB préventif à Anderlecht"
+        },
+        "body": {
+          "en": "Gurgling in upper radiators often points to trapped air or cold water pressure dropping below 1.0 bar, whereas kettle-like boiling during hot-water draw can indicate limescale in hard Brussels water inside the heat exchanger. A steady hum or vibration when the burner modulates warrants checking the circulation pump, fan bearings and gas-air calibration during Brussels’ mandatory two-yearly PEB boiler service.",
+          "nl": "Borrelende geluiden in radiatoren wijzen vaak op lucht in het circuit of een koude waterdruk onder 1,0 bar, terwijl een kokend of sissend geluid bij warmwaterafname in hard Brussels water kan samenhangen met kalkafzetting in de warmtewisselaar. Een constant gebrom of resonantie tijdens het moduleren vraagt een controle van circulatiepomp, ventilator en gas-luchtverhouding tijdens het tweejaarlijkse Brusselse EPB-onderhoud.",
+          "fr": "Des gargouillis dans les radiateurs évoquent souvent de l’air dans le circuit ou une pression à froid inférieure à 1,0 bar, tandis qu’un bruit de bouilloire lors du puisage sanitaire dans l’eau calcaire bruxelloise peut signaler un entartrage de l’échangeur. Un bourdonnement continu ou une résonance à l’allumage justifie de faire contrôler le circulateur, le ventilateur et le réglage gaz-air lors du contrôle périodique PEB obligatoire tous les deux ans."
+        }
       }
     ],
     "takeaways": {

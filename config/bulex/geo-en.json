@@ -203,9 +203,9 @@
       "Place Reine Astrid",
       "Avenue Van Overbeke"
     ],
-    "overview": "Ganshoren (1083) blends leafy suburban streets near Laerbeek Wood with 1950s–1970s family homes and small co-owned apartment residences around Place Reine Astrid. Most heating installations are cellar-mounted gas boilers feeding cast-iron or steel panel radiators.",
-    "heatingNotes": "Many homeowners in Ganshoren upgrade legacy controls to weather-compensated or smart Bulex MiPro Sense / MiGo Select thermostats alongside periodic condensing-boiler servicing.",
-    "plumbingNotes": "Hard-to-reach cellar copper runs and older sanitary shut-off valves often show slow weeping around compression fittings that can be resolved cleanly before winter heating starts.",
+    "overview": "Ganshoren (1083) blends leafy suburban streets near Laerbeek Wood with 1950s–1970s family homes and small co-owned apartment residences around Place Reine Astrid. Most heating installations are cellar-mounted gas boilers feeding cast-iron or steel panel radiators across multiple floors, making stable system pressure and clean circulation essential.",
+    "heatingNotes": "Many homeowners in Ganshoren pair Brussels’ mandatory two-yearly PEB condensing-boiler service with upgrading legacy controls to weather-compensated or smart Bulex MiPro Sense / MiGo Select thermostats for even comfort across ground and upper floors.",
+    "plumbingNotes": "Hard-to-reach cellar copper runs, pressure-reducing valves and older sanitary shut-off valves around Avenue Van Overbeke often show slow weeping around compression fittings that can be resolved cleanly before winter heating starts.",
     "issues": [
       "Boiler replacement in family homes",
       "Ageing heating systems",
@@ -220,6 +220,10 @@
       {
         "q": "Can you install a compatible Bulex smart thermostat in Ganshoren?",
         "a": "Yes. Share your exact Bulex boiler reference so we can confirm compatibility with MiPro Sense or MiGo Select."
+      },
+      {
+        "q": "Do you issue the official Brussels PEB certificate after boiler servicing in Ganshoren?",
+        "a": "Yes. Following a compliant two-yearly inspection, you receive the official cleaning and combustion certificate for your lease or insurer."
       }
     ]
   },
@@ -259,9 +263,9 @@
       "Place Cardinal Mercier",
       "Dieleghem Wood"
     ],
-    "overview": "Jette (1090) spans traditional terraced streets around Place Cardinal Mercier and Miroir, 1960s–1980s family houses near Dieleghem, and modern apartment developments close to UZ Brussel. Both residential boiler rooms and apartment alcoves are common.",
-    "heatingNotes": "Upgrading ageing gas boilers to high-efficiency Bulex condensing units in Jette typically resolves erratic thermostat cycling and improves hot-water stability.",
-    "plumbingNotes": "Tree-lined residential avenues and mid-century clay or PVC drain connections frequently require root-safe unblocking alongside radiator valve replacements.",
+    "overview": "Jette (1090) spans traditional terraced streets around Place Cardinal Mercier and Miroir, 1960s–1980s family houses near Dieleghem, and modern apartment developments close to UZ Brussel. Both cellar-mounted boiler rooms and compact kitchen alcoves are common across the municipality.",
+    "heatingNotes": "Upgrading ageing non-condensing gas boilers to high-efficiency Bulex Thema Condens or ThemaFast Condens units in Jette typically resolves erratic thermostat cycling, recurring F28 lockouts and unstable hot-water temperatures.",
+    "plumbingNotes": "Tree-lined residential avenues, hard Brussels mains water scaling plate heat exchangers, and mid-century clay or PVC drain connections frequently require descaling, radiator-valve replacements or mechanical unblocking.",
     "issues": [
       "Replacement of older gas boilers",
       "Blocked drains in older homes",
@@ -276,6 +280,10 @@
       {
         "q": "Can you replace an old non-condensing boiler in Jette with a Bulex unit?",
         "a": "Yes. Send photos of your current boiler, flue and pipe connections so we can prepare an accurate replacement proposal."
+      },
+      {
+        "q": "How often is statutory Bulex gas boiler maintenance required in Jette (1090)?",
+        "a": "Under Brussels-Capital PEB rules, central gas boilers must undergo a periodic inspection and combustion check every two years by an accredited technician."
       }
     ]
   },
@@ -287,9 +295,9 @@
       "Simonis",
       "Avenue de Jette"
     ],
-    "overview": "Koekelberg (1081) is compact and densely built around Elisabeth Park, Simonis, and the Basilica plateau. Early 20th-century terraced homes and small co-ownerships frequently require modernization of legacy supply piping and compact boiler installations.",
-    "heatingNotes": "Compact wall-hung Bulex condensing boilers fit neatly into narrow Koekelberg utility spaces once flue clearances and condensate drainage are verified.",
-    "plumbingNotes": "Legacy lead pipe segments in pre-war basements and blocked communal kitchen/bath waste lines are the most common plumbing updates in 1081.",
+    "overview": "Koekelberg (1081) is compact and densely built around Elisabeth Park, Simonis, and the Basilica plateau. Early 20th-century terraced homes and small co-ownerships without dedicated boiler rooms frequently require modernization of legacy supply piping, tight concentric flues and compact wall-hung boilers.",
+    "heatingNotes": "Compact wall-hung Bulex condensing boilers (such as Thema Condens and ThemaFast Condens) fit neatly into narrow Koekelberg kitchens or utility cupboards once flue clearances, condensate drainage and two-yearly Brussels PEB combustion compliance are verified.",
+    "plumbingNotes": "Legacy lead pipe segments in pre-war basements, hard-water scale inside combi plate heat exchangers, and blocked communal kitchen or bath waste lines are the most common plumbing priorities in 1081.",
     "issues": [
       "Boiler replacement",
       "Leaks in older lead pipes",
@@ -304,6 +312,10 @@
       {
         "q": "Can you replace old lead plumbing lines in Koekelberg?",
         "a": "Yes. We inspect accessible risers and basement runs and quote compliant modern piping replacements."
+      },
+      {
+        "q": "What details help when booking a visit in a small Koekelberg apartment building?",
+        "a": "Mention your floor, the exact Bulex model reference, any fault code (such as F22 or F28) and parking or entry notes around Simonis or Avenue de Jette."
       }
     ]
   },
@@ -399,9 +411,9 @@
       "Halles de Schaerbeek",
       "Place Colignon & Helmet"
     ],
-    "overview": "Schaerbeek (1030) spans grand bourgeois Art Deco houses around Josaphat Park and Diamant, historic brick terraces near Place Colignon and Halles de Schaerbeek, and multi-unit residences in Helmet. Tall vertical circuits and mixed-era piping are widespread.",
-    "heatingNotes": "Servicing Bulex boilers in Schaerbeek townhouses includes checking hydraulic balancing across tall storeys and verifying flue liners in converted brick chimneys.",
-    "plumbingNotes": "Roof-terrace and gutter leaks above top-floor bathrooms, legacy lead supply branches, and older cast-iron drain stacks are common plumbing priorities in 1030.",
+    "overview": "Schaerbeek (1030) spans grand bourgeois Art Deco houses around Josaphat Park and Diamant, historic brick terraces near Place Colignon and Halles de Schaerbeek, and multi-unit residences in Helmet. Tall vertical heating circuits, subdivided townhouses and mixed-era piping require careful sizing and pressure verification.",
+    "heatingNotes": "Servicing or replacing Bulex boilers in Schaerbeek townhouses includes checking expansion-vessel sizing, hydraulic balancing across tall storeys, flue liners in converted brick chimneys and two-yearly Brussels PEB combustion measurements.",
+    "plumbingNotes": "Roof-terrace and gutter leaks above top-floor bathrooms, limescale build-up in hot-water exchangers, legacy lead supply branches and older cast-iron drain stacks are common plumbing priorities in 1030.",
     "issues": [
       "Leaks around flat roofs and gutters",
       "Boiler replacement in apartments",
@@ -416,6 +428,10 @@
       {
         "q": "Can you replace old lead risers or supply lines in Schaerbeek?",
         "a": "Yes. We inspect accessible basement and riser routing and provide a clear quotation for modern compliant piping."
+      },
+      {
+        "q": "Why do top-floor radiators stay cold in tall Schaerbeek townhouses?",
+        "a": "Cold boiler pressure below 1.0 bar, trapped air at the top of the riser or hydraulic imbalance is a frequent culprit; note the gauge reading on your Bulex display before our visit."
       }
     ]
   },

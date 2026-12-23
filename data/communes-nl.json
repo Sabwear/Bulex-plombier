@@ -203,9 +203,9 @@
       "Koningin Astridplein",
       "Van Overbekelaan"
     ],
-    "overview": "Ganshoren (1083) combineert groene woonstraten nabij het Laarbeekbos met eengezinswoningen uit de jaren 50–70 en kleine appartementsblokken rond het Koningin Astridplein. Ketels staan er meestal in de kelder op traditionele radiatorcircuits.",
-    "heatingNotes": "Bewoners in Ganshoren combineren periodiek Bulex-onderhoud vaak met het plaatsen van een slimme thermostaat (MiPro Sense of MiGo Select) voor zuiniger en gelijkmatiger stookgedrag.",
-    "plumbingNotes": "Oudere koperen kelderleidingen en verouderde stopkranen vertonen soms kleine druppellekken bij koppelingen die we tijdig kunnen verhelpen.",
+    "overview": "Ganshoren (1083) combineert groene woonstraten nabij het Laarbeekbos met eengezinswoningen uit de jaren 50–70 en kleine appartementsblokken rond het Koningin Astridplein. Ketels staan er meestal in de kelder op traditionele radiatorcircuits, wat extra aandacht vraagt voor pompdruk en waterkwaliteit over meerdere woonlagen.",
+    "heatingNotes": "Bewoners in Ganshoren combineren het tweejaarlijkse Brusselse EPB-ketelonderhoud met attest vaak met het plaatsen van een modulerende Bulex-thermostaat (MiPro Sense of MiGo Select) voor zuiniger en gelijkmatiger stookgedrag over gelijkvloers en slaapkamers.",
+    "plumbingNotes": "Oudere koperen kelderleidingen, drukregelaars en verouderde stopkranen in woningen rond de Van Overbekelaan vertonen soms kleine druppellekken bij koppelingen die we vóór het stookseizoen gericht kunnen verhelpen.",
     "common_issues": [
       "Vervanging van ketels in eengezinswoningen",
       "Onderhoud van verouderende verwarmingssystemen",
@@ -220,6 +220,10 @@
       {
         "q": "Installeert u slimme thermostaten op Bulex-ketels in Ganshoren?",
         "a": "Ja, wij controleren eerst het exacte model van uw Bulex-ketel om de passende MiPro Sense- of MiGo Select-regeling te plaatsen."
+      },
+      {
+        "q": "Levert u het verplichte Brusselse EPB-attest af na ketelonderhoud in Ganshoren?",
+        "a": "Ja, na een goedgekeurde tweejaarlijkse periodieke controle ontvangt u het officiële reinigings- en verbrandingsattest voor uw huur- of verzekeringsdossier."
       }
     ]
   },
@@ -259,9 +263,9 @@
       "Kardinaal Mercierplein",
       "Dielegembos"
     ],
-    "overview": "Jette (1090) omvat rijwoningen rond het Kardinaal Mercierplein en de Spiegel, eengezinswoningen uit de jaren 60–80 nabij Dielegem en recente appartementen rond het UZ Brussel.",
-    "heatingNotes": "Het vervangen van oudere ketels door een zuinige Bulex-condensatieketel verhelpt in veel Jetse woningen schommelende kamertemperaturen en thermostaatstoringen.",
-    "plumbingNotes": "Afvoeren onder oudere rijwoningen en radiatorkranen die door ouderdom lekken vragen om gerichte controle met camera of mechanische ontstopping.",
+    "overview": "Jette (1090) omvat rijwoningen rond het Kardinaal Mercierplein en de Spiegel, eengezinswoningen uit de jaren 60–80 nabij Dielegem en recente appartementen rond het UZ Brussel. Zowel kelderketels als compacte wandketels in keukens en bergingen komen er veel voor.",
+    "heatingNotes": "Het vervangen van oudere niet-condenserende ketels door een zuinige Bulex Thema Condens of ThemaFast Condens verhelpt in veel Jetse woningen schommelende warmwatertemperaturen, F28-storingen en ongelijke warmteverdeling.",
+    "plumbingNotes": "Afvoeren onder oudere rijwoningen langs boomrijke lanen, kalkaanslag door hard Brussels leidingwater en verouderde radiatorkranen vragen regelmatig om gerichte ontkalking, kraanvervanging of mechanische ontstopping.",
     "common_issues": [
       "Vervanging van oude gasketels in rijwoningen",
       "Ontstoppen van afvoeren in oudere woningen",
@@ -276,6 +280,10 @@
       {
         "q": "Kunt u een oude ketel in Jette vervangen door een nieuw Bulex-condensatiemodel?",
         "a": "Zeker. We beoordelen eerst uw huidige toestel, schoorsteen en warmwaterbehoefte voor een duidelijke offerte."
+      },
+      {
+        "q": "Hoe vaak is een Bulex-ketelonderhoud in Jette (1090) wettelijk verplicht?",
+        "a": "In het Brussels Hoofdstedelijk Gewest is voor centrale gasketels om de twee jaar een periodieke EPB-controle door een erkend technicus verplicht."
       }
     ]
   },
@@ -287,9 +295,9 @@
       "Simonis",
       "Jettelaan"
     ],
-    "overview": "Koekelberg (1081) is een compacte gemeente rond het Elisabethpark, Simonis en het Basiliekplateau. Vroeg-20e-eeuwse rijwoningen en kleine appartementsgebouwen vragen vaak modernisering van oudere leidingen en ketels.",
-    "heatingNotes": "Compacte Bulex-wandcondensatieketels passen goed in smalle keukens of bergingen in Koekelberg, mits controle van de rookgasafvoer en condensafvoer.",
-    "plumbingNotes": "Oude loden waterleidingen in vooroorlogse kelders en verstopte afvoeren in kleine mede-eigendommen zijn veelvoorkomende aandachtspunten in 1081.",
+    "overview": "Koekelberg (1081) is een compacte, dichtbebouwde gemeente rond het Elisabethpark, Simonis en het Basiliekplateau. Vroeg-20e-eeuwse rijwoningen en kleine appartementsgebouwen zonder aparte stookruimte vragen vaak modernisering van oudere leidingen, krappe rookgasafvoeren en compacte ketels.",
+    "heatingNotes": "Compacte Bulex-wandcondensatieketels (zoals Thema Condens en ThemaFast Condens) passen goed in smalle keukens of bergingen in Koekelberg, mits controle van de concentrische rookgasafvoer, condensafvoer en tweejaarlijkse Brusselse EPB-verbrandingsmeting.",
+    "plumbingNotes": "Oude loden waterleidingen in vooroorlogse kelders, verkalkte warmwaterwisselaars in hard Brussels water en verstopte gedeelde afvoeren in kleine mede-eigendommen zijn veelvoorkomende aandachtspunten in 1081.",
     "common_issues": [
       "Vervanging van ketels in rijwoningen",
       "Lekken op oude loden leidingen",
@@ -304,6 +312,10 @@
       {
         "q": "Kunt u oude loden leidingen vervangen in Koekelberg?",
         "a": "Ja, wij vervangen verouderde loden leidingstukken door moderne, veilige materialen volgens de huidige normen."
+      },
+      {
+        "q": "Wat moet ik vermelden bij een aanvraag in een klein appartementsgebouw in Koekelberg?",
+        "a": "Geef uw verdieping, het exacte Bulex-model, eventuele foutcodes (zoals F22 of F28) en toegangs- of parkeerdetails rond Simonis of de Jettelaan door."
       }
     ]
   },
@@ -399,9 +411,9 @@
       "Hallen van Schaarbeek",
       "Colignonplein & Helmet"
     ],
-    "overview": "Schaarbeek (1030) omvat statige art-decoburgerhuizen rond het Josaphatpark en Diamant, historische rijwoningen rond het Colignonplein en appartementsblokken in Helmet. Hoge verdiepingen en verbouwde schoorstenen vragen nauwkeurig nazicht.",
-    "heatingNotes": "Bij Bulex-onderhoud of ketelvervanging in Schaarbeek controleren we de schouwvoering, de pompopvoerhoogte voor bovenverdiepingen en de geldige rookgasmeting voor het wettelijk attest.",
-    "plumbingNotes": "Lekken ter hoogte van platte daken of goten boven bovenste badkamers en oude loden leidingen in kelders komen regelmatig voor in 1030.",
+    "overview": "Schaarbeek (1030) omvat statige art-decoburgerhuizen rond het Josaphatpark en Diamant, historische rijwoningen rond het Colignonplein en appartementsblokken in Helmet. Hoge verdiepingen, opgesplitste burgerwoningen en verbouwde schoorstenen vragen nauwkeurig nazicht van druk, trek en ketelvermogen.",
+    "heatingNotes": "Bij Bulex-onderhoud of ketelvervanging in Schaarbeek controleren we de schouwvoering, de expansiecapaciteit en pompopvoerhoogte voor bovenverdiepingen en de verplichte rookgasmeting voor het tweejaarlijkse Brusselse EPB-attest.",
+    "plumbingNotes": "Lekken ter hoogte van platte daken of goten boven bovenste badkamers, kalkaanslag op platenwisselaars en oude loden leidingen in kelders komen regelmatig voor in 1030.",
     "common_issues": [
       "Lekken in platte daken en goten van burgerhuizen",
       "Vervanging van ketels in appartementsgebouwen",
@@ -416,6 +428,10 @@
       {
         "q": "Vervangt u oude loden leidingen in Schaarbeekse burgerhuizen?",
         "a": "Ja, wij vervangen toegankelijke loden leidingen door duurzame, normconforme materialen."
+      },
+      {
+        "q": "Waarom blijven bovenste radiatoren in hoge Schaarbeekse woningen soms koud?",
+        "a": "Een lage koude keteldruk onder 1,0 bar, lucht in de hoogste radiatoren of een onvoldoende ingeregeld circuit is vaak de oorzaak; noteer de druk op uw Bulex-display vóór onze komst."
       }
     ]
   },

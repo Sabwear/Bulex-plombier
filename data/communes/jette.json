@@ -39,10 +39,14 @@
     {
       "q": "Pouvez-vous remplacer une ancienne chaudière à Jette par un modèle Bulex à condensation ?",
       "a": "Oui. Nous vérifions votre installation existante et le conduit de fumées avant de proposer l’appareil adapté."
+    },
+    {
+      "q": "À quelle fréquence entretenir sa chaudière gaz Bulex à Jette (1090) ?",
+      "a": "En Région de Bruxelles-Capitale, le contrôle périodique PEB par un technicien agréé est obligatoire tous les deux ans pour les chaudières gaz centrales."
     }
   ],
-  "last_updated": "2026-12-09T00:00:00Z",
-  "overview": "Jette (1090) rassemble des maisons mitoyennes autour de la Place Cardinal Mercier et du Miroir, des habitations des années 60-80 près du Bois de Dieleghem et des immeubles plus récents vers l’UZ Brussel.",
-  "heatingNotes": "Le remplacement d’anciennes chaudières par un modèle Bulex à condensation permet de corriger les problèmes de régulation, d’allumage et d’instabilité sanitaire fréquents dans les maisons jettoises.",
-  "plumbingNotes": "Les raccords de radiateurs vieillissants et les évacuations bordées d’arbres nécessitent souvent un remplacement de vannes ou un débouchage haute pression."
+  "last_updated": "2026-12-23T00:00:00Z",
+  "overview": "Jette (1090) rassemble des maisons mitoyennes autour de la Place Cardinal Mercier et du Miroir, des habitations des années 60-80 près du Bois de Dieleghem et des immeubles plus récents vers l’UZ Brussel. Les chaufferies en cave y côtoient les installations murales en appartement.",
+  "heatingNotes": "Le remplacement d’anciennes chaudières atmosphériques par une Bulex Thema Condens ou ThemaFast Condens permet de corriger les problèmes de régulation, les codes F28 répétés et les variations d’eau chaude fréquents dans les maisons jettoises.",
+  "plumbingNotes": "Les raccords de radiateurs vieillissants, l’entartrage lié à l’eau calcaire bruxelloise et les évacuations bordées d’arbres nécessitent souvent un détartrage, un remplacement de vannes ou un débouchage mécanique."
 }

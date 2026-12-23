@@ -39,10 +39,14 @@
     {
       "q": "Posez-vous des thermostats intelligents compatibles Bulex à Ganshoren ?",
       "a": "Oui, après vérification de la génération de votre chaudière Bulex pour garantir la compatibilité de la régulation."
+    },
+    {
+      "q": "Délivrez-vous l’attestation PEB obligatoire après l’entretien à Ganshoren ?",
+      "a": "Oui, après un contrôle périodique conforme tous les deux ans, vous recevez l’attestation officielle de nettoyage et de combustion pour votre bailleur ou assureur."
     }
   ],
-  "last_updated": "2026-12-09T00:00:00Z",
-  "overview": "Ganshoren (1083) associe rues résidentielles verdoyantes près du Bois du Laerbeek, maisons familiales des années 50-70 et petits immeubles autour de la Place Reine Astrid. Les chaudières gaz y sont majoritairement installées en cave sur des réseaux à radiateurs.",
-  "heatingNotes": "À Ganshoren, de nombreuses demandes combinent l’entretien périodique Bulex avec la pose d’un thermostat connecté (MiPro Sense ou MiGo Select) pour optimiser le confort entre les étages.",
-  "plumbingNotes": "Les conduites en cuivre en sous-sol et les anciennes vannes d’arrêt présentent parfois des suintements aux raccords qu’il vaut mieux traiter avant la saison froide."
+  "last_updated": "2026-12-23T00:00:00Z",
+  "overview": "Ganshoren (1083) associe rues résidentielles verdoyantes près du Bois du Laerbeek, maisons familiales des années 50-70 et petits immeubles autour de la Place Reine Astrid. Les chaudières gaz y sont majoritairement installées en cave sur des réseaux à radiateurs répartis sur plusieurs niveaux.",
+  "heatingNotes": "À Ganshoren, de nombreuses demandes combinent le contrôle périodique PEB obligatoire tous les deux ans avec la pose d’un thermostat modulant Bulex (MiPro Sense ou MiGo Select) pour stabiliser la température entre rez-de-chaussée et chambres.",
+  "plumbingNotes": "Les conduites en cuivre en sous-sol, réducteurs de pression et anciennes vannes d’arrêt autour de l’avenue Van Overbeke présentent parfois des suintements aux raccords qu’il vaut mieux traiter avant la saison froide."
 }

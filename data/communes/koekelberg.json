@@ -40,10 +40,14 @@
     {
       "q": "Remplacez-vous les anciennes conduites en plomb à Koekelberg ?",
       "a": "Oui, nous diagnostiquons les sections accessibles et proposons un remplacement conforme aux normes actuelles."
+    },
+    {
+      "q": "Quelles informations indiquer pour un appartement à Koekelberg (1081) ?",
+      "a": "Précisez l’étage, le modèle exact de votre chaudière Bulex, tout code erreur (F22, F28…) et les conditions d’accès autour de Simonis ou de l’avenue de Jette."
     }
   ],
-  "last_updated": "2026-12-09T00:00:00Z",
-  "overview": "Koekelberg (1081) est une commune compacte structurée autour du Parc Élisabeth, de Simonis et du plateau de la Basilique. Les maisons mitoyennes du début XXe siècle et petites copropriétés y requièrent souvent une mise à niveau des réseaux.",
-  "heatingNotes": "Les chaudières murales Bulex compactes s’intègrent facilement dans les espaces restreints à Koekelberg après vérification du conduit et de l’évacuation des condensats.",
-  "plumbingNotes": "Le remplacement de vieux tronçons en plomb en cave et le débouchage des colonnes sanitaires comptent parmi les interventions les plus courantes en 1081."
+  "last_updated": "2026-12-23T00:00:00Z",
+  "overview": "Koekelberg (1081) est une commune compacte et densément bâtie autour du Parc Élisabeth, de Simonis et du plateau de la Basilique. Les maisons mitoyennes du début XXe siècle et petites copropriétés sans local chaufferie dédié requièrent souvent une mise à niveau des réseaux, conduits concentriques et chaudières murales.",
+  "heatingNotes": "Les chaudières murales Bulex compactes (Thema Condens et ThemaFast Condens) s’intègrent facilement dans les cuisines ou placards techniques de Koekelberg après vérification du conduit, de l’évacuation des condensats et du contrôle périodique PEB bruxellois tous les deux ans.",
+  "plumbingNotes": "Le remplacement de vieux tronçons en plomb en cave, le détartrage des échangeurs sanitaires soumis à l’eau calcaire bruxelloise et le débouchage des colonnes communes comptent parmi les interventions les plus courantes en 1081."
 }
