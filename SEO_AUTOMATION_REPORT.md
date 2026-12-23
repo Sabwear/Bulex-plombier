@@ -148,3 +148,48 @@
 - **Sitemap & GSC Inspection Status:** `/sitemap.xml` validated (`153` unique 200 OK URLs with accurate `<lastmod>`; `36` updated to `2026-12-19`). Live `scripts/submit-sitemap.mjs --inspect ...` skipped because `GOOGLE_APPLICATION_CREDENTIALS` is not configured.
 - **GSC Manual "Validate Fix" Checklist (post-deploy):**
   - [ ] Confirm `/sitemap.xml` (`153` URLs) re-read in GSC and verify unclipped snippets on `/diensten`, `/en/advice`, `/fr`, and refreshed Bulex guides.
+
+
+---
+
+# SEO Automation Run 5 — 2026-12-23 (Credentials Differentiation, FAQ/Blog/Commune Enrichment & WebPage Schema)
+
+**Branch:** `main` (unrelated untracked root files `Logo Bulex-plombier.png` and `Pasted 2026-12-02 at 12.10.24 AM.textClipping` left untouched and unstaged)  
+**Site:** `Bulex Plombier` (`nl-BE` default at `/`, `en-BE` at `/en/*`, `fr-BE` at `/fr/*`)  
+**SEO Changes Commit:** `799cff48d08697898a72fdf3dd571c4e4834cc63`
+
+## 1. Detected Issues (Phase 1 Live Crawl Audit — 156 Sitemap URLs)
+- **GSC / Credentials Check:** No local GSC export CSVs or `GOOGLE_APPLICATION_CREDENTIALS` present in workspace.
+- **Duplicate Editorial Body on `/certificeringen` (`/credentials`, `/fr/certifications`) vs. `/over-ons` (`/about`, `/fr/a-propos`):**
+  - `app/bulex/[locale]/[[...path]]/page.tsx` rendered `<Editorial locale={locale} topic="about" />` on both `about` and `credentials`, causing overlapping body content (`327–356` words) across all 3 locales.
+- **Light Trust, Blog & Brussels Commune Pages (`314–340` words):**
+  - `/faq` (`319w`), `/en/faq` (`333w`), `/fr/faq` (`335w`) covered only 4 generic questions without Belgian Bulex maintenance intervals, fault codes, or VAT context.
+  - Newly published `noise` article (`2026-12-20`: `/blog/bulex-geluid-anderlecht` `338w`, `/en/advice/bulex-noise-anderlecht`, `/fr/conseils/bruit-chaudiere-bulex-anderlecht`) lacked a 4th technical diagnostic section.
+  - Four lightest profiled Brussels communes (`koekelberg` `314w`, `ganshoren` `324w`, `jette` `325w`, `schaerbeek` `327w` across `nl`/`en`/`fr` — `12` URLs) could deepen unique local PEB/heating/plumbing context.
+- **Primary Page-Level Structured Data Gaps:**
+  - `/faq`, `/certificeringen` (`/credentials`), and `/klantervaringen` (`/reviews`) across `nl`/`en`/`fr` (`9` URLs) lacked a primary `WebPage` JSON-LD node (keeping strict `AGENTS.md` compliance with zero `FAQPage` or `HowTo` schemas).
+- **Healthy Baseline Confirmed:** `0` HTTP/redirect/canonical/noindex/hreflang/H1/duplicate/clipped-title/clipped-description/JSON-LD errors, `200 OK` on `/`, and `53/53` unit tests passing.
+
+## 2. Fixes Applied (Phase 2 Remediation)
+- **`config/bulex/editorial.json` & `app/bulex/[locale]/[[...path]]/page.tsx`:**
+  - Created a bespoke `"credentials"` topic (`nl`/`en`/`fr`) covering Belgian regional accreditation frameworks (Brussels PEB/EPB `G1`/`G2`/`L`, Flanders `GV`/`TV`, Wallonia AwAC), cleaning & combustion certificate details, two-yearly statutory intervals, and factual VAT/safety boundaries.
+  - Wired `<Editorial locale={locale} topic={key} />` so `credentials` no longer duplicates `about`, and added a 4th Bulex equipment-range expertise section to `"about"` (`6` URLs upgraded).
+- **`config/bulex/content.ts`:** Expanded visible `faqItems` across `en`, `nl`, and `fr` (`3` URLs) with 3 people-first Belgian Bulex FAQs (2-year maintenance rule & attestation, common fault codes `F28`/`F29`/`F22`/`F75`, and 6% vs. 21% VAT rules) — without emitting restricted `FAQPage` JSON-LD.
+- **`config/bulex/blog-posts.json`:** Added a 4th technical troubleshooting & Brussels PEB preventive maintenance section to `noise` (`bulex-geluid-anderlecht` / `bulex-noise-anderlecht` / `bruit-chaudiere-bulex-anderlecht`, `3` URLs) and set `dateModified` / OG `modifiedTime` to `2026-12-23T00:00:00+01:00`.
+- **`data/communes-nl.json`, `config/bulex/geo-en.json`, `data/communes/{koekelberg,ganshoren,jette,schaerbeek}.json`:** Deepened unique local housing, Brussels PEB servicing, hard-water/plumbing notes, and added a 3rd commune-specific FAQ across `koekelberg`, `ganshoren`, `jette`, and `schaerbeek` (`12` URLs upgraded; total **24 upgraded pages**).
+- **`app/bulex/[locale]/[[...path]]/page.tsx`:** Emitted `WebPage` JSON-LD linked to `#website` and `#organization` on `faq`, `credentials`, and `reviews` (`9` URLs), preserving strict `AGENTS.md` compliance (zero `FAQPage` or `HowTo`).
+- **`config/bulex/sitemap.ts`:** Updated `<lastmod>` to `2026-12-23` strictly for the `27` materially updated URLs (`noise`, `about`, `credentials`, `faq`, `reviews`, and `koekelberg`/`ganshoren`/`jette`/`schaerbeek` across `nl`/`en`/`fr`).
+
+## 3. Build, Test, Crawl & Sitemap/GSC Status (Phase 2 & 3)
+- `npm run test:bulex` (`node --test tests/bulex.test.cjs`): **53/53 PASS**
+- `npx tsc --noEmit`: **PASS (0 errors)**
+- `APP_MODE=production npm run build`: **PASS (0 errors)**
+- **Post-Fix 156-URL Live Crawl (`APP_MODE=production next start`):**
+  - `TOTAL=156`, `UNIQUE=156`, `BAD_HTTP=0`, `BAD_CANON=0`, `NOINDEX=0`, `BAD_VP=0`
+  - `THIN(<300)=0`, `SHORT_T=0`, `CLIP_T=0`, `SHORT_D=0`, `CLIP_D=0`, `DUP_T=0`, `DUP_D=0`, `BAD_H1=0`, `NON_RECIP=0`, `LD_ERR=0`
+  - Upgraded word counts: `/certificeringen` `332w -> 412w`, `/en/credentials` `356w -> 424w`, `/fr/certifications` `327w -> 434w`, `/faq` `319w -> 485w`, `/en/faq` `333w -> 503w`, `/fr/faq` `335w -> 526w`, `/blog/bulex-geluid-anderlecht` `338w -> 407w` (`en` `472w`, `fr` `495w`), and `koekelberg`/`ganshoren`/`jette`/`schaerbeek` lifted from `314–327w` to `375–385w` (NL).
+  - JSON-LD counts: `LocalBusiness` (`156`), `Plumber` (`156`), `HVACBusiness` (`156`), `WebSite` (`156`), `BreadcrumbList` (`153`), `Service` (`90`), `BlogPosting` (`33`), `CollectionPage` (`12`), `WebPage` (`9`), `ContactPage` (`6`), `AboutPage` (`3`); `FAQPage=0`, `HowTo=0` (`AGENTS.md` compliant).
+- **Sitemap & GSC Inspection Status:** `/sitemap.xml` validated (`156` unique 200 OK canonical URLs; `27` updated with `<lastmod>2026-12-23</lastmod>`). Live `scripts/submit-sitemap.mjs --inspect ...` skipped because `GOOGLE_APPLICATION_CREDENTIALS` is not configured.
+- **GSC Manual "Validate Fix" Checklist (post-deploy):**
+  - [ ] Confirm `/sitemap.xml` (`156` URLs, including the newly published `bulex-geluid-anderlecht` / `bulex-noise-anderlecht` / `bruit-chaudiere-bulex-anderlecht` URLs) is re-read in GSC.
+  - [ ] Verify differentiated indexing on `/certificeringen`, `/en/credentials`, `/fr/certifications`, `/faq`, and the enriched Brussels commune pages (`koekelberg`, `ganshoren`, `jette`, `schaerbeek`).
