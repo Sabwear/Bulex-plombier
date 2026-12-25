@@ -193,3 +193,42 @@
 - **GSC Manual "Validate Fix" Checklist (post-deploy):**
   - [ ] Confirm `/sitemap.xml` (`156` URLs, including the newly published `bulex-geluid-anderlecht` / `bulex-noise-anderlecht` / `bruit-chaudiere-bulex-anderlecht` URLs) is re-read in GSC.
   - [ ] Verify differentiated indexing on `/certificeringen`, `/en/credentials`, `/fr/certifications`, `/faq`, and the enriched Brussels commune pages (`koekelberg`, `ganshoren`, `jette`, `schaerbeek`).
+
+
+---
+
+# SEO Automation Run 5 — 2026-12-25 (6 Brussels Commune Profiles & Contact/Booking Conversion Upgrades)
+
+**Branch:** `main` (unrelated untracked user files `Logo Bulex-plombier.png` and `Pasted 2026-12-02 at 12.10.24 AM.textClipping` left untouched and unstaged)  
+**Site:** `Bulex Plombier` (`https://bulex-loodgieter.com`; `nl-BE` default at `/`, `en-BE` at `/en/*`, `fr-BE` at `/fr/*`)  
+**SEO Changes Commit:** `a7957f82788914601f31da728afd8260413484b1`
+
+## 1. Detected Issues (Phase 1 Live Crawl Audit — 156 Sitemap URLs)
+- **GSC / Credentials Check:** No local GSC export CSVs or `GOOGLE_APPLICATION_CREDENTIALS` present in workspace.
+- **Light Local & Conversion Pages (`0` thin pages `<300` words; `78` light pages `300–449` words):**
+  - Six profiled Brussels communes (`forest` `332w`, `saint-gilles` `333w`, `molenbeek` `338w`, `etterbeek` `340w`, `evere` `343w`, `ixelles` `343w` in NL across `nl`/`en`/`fr` — `18` URLs) were the lightest indexed location pages and could deepen genuine local Brussels PEB, housing-stock, and hard-water/plumbing differentiation (reinforcing `AGENTS.md` Section 1's ≥40% unique local content standard).
+  - Both core conversion pages (`booking`: `/demande-offerte` `365w`, `/fr/demande-devis` `383w`, `/en/book-a-technician` `394w`; `contact`: `/contact` `369w`, `/fr/contact` `384w`, `/en/contact` `389w` — `6` URLs) lacked Belgian statutory maintenance/safety-shutoff context and indicative 6% vs. 21% VAT + Bulex fault-code prep copy.
+- **Healthy Baseline Confirmed:** `200 OK` on `/` and `/llms.txt`, valid `robots.txt`, `0` HTTP/redirect/canonical/noindex/hreflang/H1/duplicate/clipped-title/clipped-description/image-dimension/JSON-LD errors, `53/53` unit tests passing, and strict `AGENTS.md` compliance (`FAQPage=0`, `HowTo=0`).
+
+## 2. Fixes Applied (Phase 2 Remediation)
+- **`data/communes/{forest,saint-gilles,molenbeek,etterbeek,evere,ixelles}.json`, `data/communes-nl.json`, `config/bulex/geo-en.json`:**
+  - Deepened unique local `overview`, `heatingNotes`, and `plumbingNotes` across all 3 locales (`nl`, `en`, `fr`) for `forest`, `saint-gilles`, `molenbeek`, `etterbeek`, `evere`, and `ixelles` (18 URLs), adding a 3rd commune-specific FAQ on Brussels PEB two-yearly certificates, shared flues, tenant/landlord responsibility, and local neighbourhood access, and updated FR `last_updated` to `2026-12-25T00:00:00Z`.
+- **`config/bulex/editorial.json`:**
+  - Added a 4th original Belgian E-E-A-T section across `nl`, `en`, and `fr` to `contact` (statutory 2-year Brussels PEB & Flanders / 2–3 year Wallonia gas servicing intervals and safe gas-odour emergency procedure) and `booking` (indicative 6% vs. 21% Belgian VAT rules, safe Bulex `F22`/`F28`/`F29`/`F75` pre-visit checks, and upfront spare-part quoting) — 6 URLs upgraded (total **24 upgraded URLs**).
+- **`config/bulex/sitemap.ts`:**
+  - Updated `<lastmod>` to `2026-12-25` strictly for the `24` materially refreshed URLs (`contact`, `booking`, and `forest`/`saint-gilles`/`molenbeek`/`etterbeek`/`evere`/`ixelles` across `nl`, `en`, and `fr`).
+
+## 3. Build, Test, Crawl & Sitemap/GSC Status (Phase 2 & 3)
+- `npm run test:bulex` (`node --test tests/bulex.test.cjs`): **53/53 PASS**
+- `npx tsc --noEmit`: **PASS (0 errors)**
+- `APP_MODE=production BULEX_SITE_URL=https://bulex-loodgieter.com npm run build`: **PASS (0 errors)**
+- **Post-Fix 156-URL Live Crawl (`APP_MODE=production next start`):**
+  - `ROOT_STATUS=200`, `LLMS_STATUS=200`, `TOTAL=156`, `UNIQUE=156`
+  - `BAD_HTTP=0`, `BAD_CANON=0`, `NOINDEX=0`, `BAD_VP=0`, `BAD_H1=0`, `THIN(<300)=0`, `LIGHT(300-449)=68` (down from `78`)
+  - `SHORT_T=0`, `CLIP_T=0`, `SHORT_D=0`, `CLIP_D=0`, `DUP_T=0`, `DUP_D=0`, `NON_RECIP=0`, `IMGS_BAD=0`, `LD_ERR=0`
+  - Upgraded word counts: `forest`/`saint-gilles`/`molenbeek`/`etterbeek`/`evere`/`ixelles` lifted from `332–343w` to `394–406w` (NL), `403–428w` (EN), and `475–505w` (FR); `contact` lifted to `443–474w` and `booking` lifted to `444–484w`.
+  - JSON-LD counts: `LocalBusiness` (`156`), `Plumber` (`156`), `HVACBusiness` (`156`), `WebSite` (`156`), `BreadcrumbList` (`153`), `Service` (`90`), `BlogPosting` (`33`), `CollectionPage` (`12`), `WebPage` (`9`), `ContactPage` (`6`), `AboutPage` (`3`); `FAQPage=0`, `HowTo=0` (`AGENTS.md` compliant).
+- **Sitemap & GSC Inspection Status:** `/sitemap.xml` validated (`156` unique 200 OK canonical URLs; `24` with `<lastmod>2026-12-25</lastmod>`). Live `scripts/submit-sitemap.mjs --inspect ...` skipped because `GOOGLE_APPLICATION_CREDENTIALS` is not configured.
+- **GSC Manual "Validate Fix" Checklist (post-deploy):**
+  - [ ] Confirm `/sitemap.xml` (`156` URLs) re-read in GSC.
+  - [ ] Verify recrawled depth on `/contact`, `/demande-offerte` (`/fr/demande-devis`, `/en/book-a-technician`) and the 6 enriched Brussels communes (`forest`, `saint-gilles`, `molenbeek`, `etterbeek`, `evere`, `ixelles`).
