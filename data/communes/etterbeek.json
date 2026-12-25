@@ -39,10 +39,14 @@
     {
       "q": "Pouvez-vous intervenir en copropriété à Etterbeek ?",
       "a": "Oui, nos techniciens ont l’habitude de travailler avec les propriétaires et syndics pour les accès techniques et conduits communs."
+    },
+    {
+      "q": "Le locataire ou le propriétaire doit-il planifier l’entretien Bulex à Etterbeek (1040) ?",
+      "a": "À Bruxelles, l’occupant (généralement le locataire) veille à faire réaliser le contrôle périodique PEB tous les deux ans et transmet une copie de l’attestation au propriétaire, tandis que le propriétaire reste responsable des grosses réparations et remplacements."
     }
   ],
-  "last_updated": "2026-12-09T00:00:00Z",
-  "overview": "Etterbeek (1040) mêle maisons de maître du XIXe siècle divisées en appartements autour de La Chasse et de la Place Jourdan et immeubles récents du quartier européen. Les logements morcelés combinent souvent besoins sanitaires simultanés et locaux techniques exigus.",
-  "heatingNotes": "Le choix d’une chaudière Bulex (ThemaFast Condens ou ballon intégré) tient compte du nombre de salles de bain, du tirage simultané et des contraintes de cheminée en copropriété.",
-  "plumbingNotes": "La dureté de l’eau à Etterbeek favorise l’entartrage des échangeurs à plaques et robinetteries, tandis que les anciennes colonnes des maisons de maître exigent un contrôle de pression."
+  "last_updated": "2026-12-25T00:00:00Z",
+  "overview": "Etterbeek (1040) mêle maisons de maître du XIXe siècle divisées en appartements autour de La Chasse, de la Place Jourdan et du Cinquantenaire et immeubles récents du quartier européen. Les logements morcelés combinent souvent besoins sanitaires simultanés, locaux techniques exigus et règles strictes de copropriété.",
+  "heatingNotes": "Le choix et l’entretien périodique PEB tous les deux ans d’une chaudière Bulex (ThemaFast Condens ou modèle à micro-accumulation) à Etterbeek tiennent compte du nombre de salles de bain, du tirage simultané et des contraintes de cheminée collective.",
+  "plumbingNotes": "La dureté de l’eau à Etterbeek favorise l’entartrage des échangeurs à plaques et mitigeurs thermostatiques, tandis que les anciennes colonnes des maisons de maître exigent un contrôle régulier du réducteur de pression et des vannes d’arrêt."
 }

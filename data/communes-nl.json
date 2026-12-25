@@ -119,9 +119,9 @@
       "Jourdanplein",
       "Station Etterbeek"
     ],
-    "overview": "Etterbeek (1040) bestaat uit 19e-eeuwse herenhuizen die vaak opgedeeld zijn in appartementen rond De Jacht en het Jourdanplein, naast moderne residenties in de Europese wijk. Opgesplitste gebouwen vragen een correcte verhouding tussen ketelvermogen en gelijktijdig watergebruik.",
-    "heatingNotes": "Bij ketelvervanging in Etterbeek bekijken we of een compacte Bulex ThemaFast Condens volstaat of een toestel met extra warmwaterbuffer beter aansluit bij de verdiepingen.",
-    "plumbingNotes": "Kalkrijk water in 1040 belast platenwarmtewisselaars en mengkranen, terwijl oudere stijgleidingen in herenhuizen gevoelig zijn voor drukverschillen.",
+    "overview": "Etterbeek (1040) combineert 19e-eeuwse herenhuizen opgesplitst in appartementen rond De Jacht, het Jourdanplein en het Jubelpark met moderne residenties in de Europese wijk. Opgesplitste woningen koppelen vaak compacte technische ruimtes aan gelijktijdig sanitair gebruik en mede-eigendomsregels.",
+    "heatingNotes": "Bij keuze, herstelling en tweejaarlijks Brussels EPB-onderhoud van een Bulex-ketel (zoals ThemaFast Condens of een toestel met micro-accumulatie) in Etterbeek wegen het aantal badkamers, tapcomfort en gemeenschappelijke schoorsteenkanalen mee.",
+    "plumbingNotes": "Hard Brussels water in Etterbeek versnelt kalkaanslag in platenwisselaars en thermostatische kranen, terwijl oudere stijgleidingen in herenhuizen regelmatige controle van drukregelaar en afsluitkranen vragen.",
     "common_issues": [
       "Lekken in appartementsgebouwen in de Europese wijk",
       "Vervanging van ketels in herenhuizen",
@@ -136,6 +136,10 @@
       {
         "q": "Wat als mijn Bulex-ketel in Etterbeek minder warm water levert door kalk?",
         "a": "Meld of het probleem bij alle kranen optreedt en geef uw ketelmodel door, zodat we een gerichte controle inplannen."
+      },
+      {
+        "q": "Moet de huurder of eigenaar het tweejaarlijkse Bulex-onderhoud in Etterbeek (1040) inplannen?",
+        "a": "In Brussel staat de gebruiker (meestal de huurder) in voor het tweejaarlijkse EPB-onderhoud en bezorgt hij een kopie van het attest aan de eigenaar; grote herstellingen en ketelvervanging blijven voor de eigenaar."
       }
     ]
   },
@@ -147,9 +151,9 @@
       "Walckierspark",
       "Wijken Paduwa en Conscience"
     ],
-    "overview": "Evere (1140) wordt gekenmerkt door rijwoningen en middelhoge appartementsgebouwen uit de jaren 60–80 in wijken zoals Paduwa, Conscience en rond de NAVO. Veel ketels hangen in compacte keukenkasten of kleine bergingen.",
-    "heatingNotes": "Bij onderhoud of vervanging van een Bulex-ketel in Evere controleren we naast de verbranding ook de rookgasafvoer en vastzittende thermostatische radiatorkranen in oudere circuits.",
-    "plumbingNotes": "Oudere stijgleidingen en afvoerbuizen in appartementsblokken uit de jaren 60–80 vertonen geregeld verstoppingen of kleine lekken achter keukenkasten.",
+    "overview": "Evere (1140) kenmerkt zich door rijwoningen en appartementsgebouwen uit de jaren 60 tot 80 in wijken zoals Paduwa, Conscience, Platon en rond de NAVO. Gasketels hangen er vaak in een compacte keuken of wasplaats met concentrische gevel- of schachtafvoer.",
+    "heatingNotes": "Tijdens een tweejaarlijks Brussels EPB-onderhoud of Bulex-vervanging in Evere controleren wij de concentrische rookgasafvoer, het expansievat, de circulatiepomp en vastzittende thermostatische radiatorkranen op installaties uit de jaren 70.",
+    "plumbingNotes": "Oudere afvoerstandleidingen en ingebouwde keukenleidingen in appartementsgebouwen van Evere vragen regelmatig preventief ontstoppen, ontkalken van de warmwaterwisselaar en controle van koppelingen in technische kokers.",
     "common_issues": [
       "Vervanging van verouderde ketels in rijwoningen",
       "Ontstoppen van afvoeren in oudere constructies",
@@ -164,6 +168,10 @@
       {
         "q": "Vervangt u oude gasketels in rijwoningen en appartementen in Evere?",
         "a": "Ja. We bekijken het huidige toestel, de beschikbare ruimte en de rookgasafvoer om een passend Bulex-condensatiemodel voor te stellen."
+      },
+      {
+        "q": "Welke gegevens helpen voor een Bulex-depannage in een appartement uit de jaren 70 in Evere (1140)?",
+        "a": "Deel het exacte Bulex-modelnummer, een eventuele foutcode (F22, F28, F75…), uw verdieping en welke radiatoren koud blijven rond Paduwa, Conscience of de NAVO-zone."
       }
     ]
   },
@@ -175,9 +183,9 @@
       "Park van Vorst",
       "Abdijwijk van Vorst"
     ],
-    "overview": "Vorst (1190) kent grote hoogteverschillen tussen de art-decorijwoningen op Hoogte 100 en rond het Dudenpark enerzijds en de lagergelegen straten nabij de abdij en het kanaal anderzijds. Dat reliëf beïnvloedt zowel waterdruk als kelderafvoer.",
-    "heatingNotes": "Hoge burgerhuizen in Vorst vragen om een goed ingeregeld verwarmingscircuit en voldoende pompopvoerhoogte zodat ook de bovenste verdiepingen gelijkmatig warm worden met uw Bulex-ketel.",
-    "plumbingNotes": "Kelders in lagergelegen wijken van Vorst zijn gevoeliger voor terugslag uit de riolering en vocht, terwijl oudere art-decoleidingen nauwkeurig lekonderzoek vergen.",
+    "overview": "Vorst (1190) kent grote hoogteverschillen tussen de art-decorijwoningen op Hoogte 100 en rond het Dudenpark enerzijds en de lagergelegen straten nabij de abdij van Vorst, Sint-Denijs en Wiels anderzijds. Dat reliëf beïnvloedt rechtstreeks de statische waterdruk, het expansievat en de kelderafvoer.",
+    "heatingNotes": "Hoge burgerhuizen in Vorst over drie of vier bouwlagen vragen om een goed ingeregeld verwarmingscircuit, ontluchting en voldoende pompopvoerhoogte op uw Bulex-ketel (Thema Condens, ThemaFast of IsoFast), naast het tweejaarlijkse Brusselse EPB-onderhoud.",
+    "plumbingNotes": "Kelders in lagergelegen wijken van Vorst richting Wiels en de abdij zijn gevoeliger voor terugslag uit de riolering bij hevige regen en vocht, terwijl hogere straten nauwkeurige afstelling van drukreduceerventielen en oudere art-decoleidingen vergen.",
     "common_issues": [
       "Lekken in art-decowoningen met oude leidingen",
       "Vervanging van ketels in rijwoningen",
@@ -192,6 +200,10 @@
       {
         "q": "Helpt u bij koude radiatoren op de bovenste verdieping in een Vorstse woning?",
         "a": "Ja, we controleren keteldruk, expansievat, ontluchting en inregeling van het volledige circuit."
+      },
+      {
+        "q": "Hoe bereid ik een verplicht EPB-ketelonderhoud voor in een art-decowoning in Vorst (1190)?",
+        "a": "Houd uw vorige EPB-attest en exacte Bulex-modelnummer bij de hand, maak de ketelruimte of kelder goed bereikbaar en meld eventuele parkeerregels rond Hoogte 100 of het Dudenpark."
       }
     ]
   },
@@ -235,9 +247,9 @@
       "Louizalaan",
       "Kasteleinswijk & ULB"
     ],
-    "overview": "Elsene (1050) combineert statige art-nouveauherenhuizen rond Kastelein en de Vijvers van Elsene met druk bewoonde appartementen nabij Flagey, Matonge en de ULB. Opgesplitste herenhuizen delen vaak smalle technische kokers en schachten.",
-    "heatingNotes": "In appartementsgebouwen en studio’s in Elsene plaatsen en onderhouden we veel compacte Bulex-ketels zoals ThemaFast Condens, met extra aandacht voor ontkalking en veilige rookgasafvoer.",
-    "plumbingNotes": "Verouderde stijgleidingen, drukverlies op hogere verdiepingen tijdens piekmomenten en kalkaanslag in warmwatertoestellen behoren tot de meest gemelde klachten in 1050.",
+    "overview": "Elsene (1050) combineert statige art-nouveauherenhuizen rond Kastelein en de Vijvers van Elsene met druk bewoonde appartementen nabij Flagey, Matonge, Louiza en de ULB. Opgesplitste herenhuizen delen vaak smalle technische kokers, gemeenschappelijke schachten en oudere stijgleidingen.",
+    "heatingNotes": "In huurappartementen en herenhuizen in Elsene voeren wij het tweejaarlijkse Brusselse EPB-onderhoud uit en plaatsen we compacte Bulex-ketels (ThemaFast Condens of Thema Condens), met aandacht voor ontkalking en gedeelde rookgasafvoeren.",
+    "plumbingNotes": "Verouderde stijgleidingen, drukverlies op hogere verdiepingen tijdens avondpieken en snelle kalkaanslag in kranen en warmwaterwisselaars door hard water behoren tot de meest gemelde klachten in 1050.",
     "common_issues": [
       "Lekken op stijgleidingen in oude gebouwen",
       "Vervanging van Bulex-ketels in appartementen",
@@ -252,6 +264,10 @@
       {
         "q": "Werkt u aan stijgleidingen in oudere appartementsgebouwen in Elsene?",
         "a": "Ja. Vermeld verdieping en contactgegevens van de eigenaar of syndicus wanneer gemeenschappelijke leidingen betrokken zijn."
+      },
+      {
+        "q": "Hoe bereid ik een verplicht EPB-ketelonderhoud voor in een huurappartement in Elsene (1050)?",
+        "a": "Leg het laatste EPB-attest klaar indien beschikbaar, vermeld het exacte Bulex-model en geef toegangs- of parkeertips door rond Flagey, Kastelein, Louiza of de ULB."
       }
     ]
   },
@@ -327,9 +343,9 @@
       "Kanaalzone",
       "Graaf van Vlaanderen"
     ],
-    "overview": "Sint-Jans-Molenbeek (1080) verbindt dichtbebouwde arbeiderswoningen uit de 19e eeuw en moderne lofts langs het kanaal met rustigere woonwijken rond Karreveld en het Scheutbospark.",
-    "heatingNotes": "In gerenoveerde appartementen en rijwoningen in Molenbeek verzorgen we Bulex-onderhoud, storingsdiagnose (F28, F22, F75) en ketelvervanging volgens de huidige normen.",
-    "plumbingNotes": "Vochtige kelders in de kanaalzone en intensief belaste afvoerleidingen vragen vaak gerichte lekdetectie en controle van terugslagkleppen.",
+    "overview": "Sint-Jans-Molenbeek (1080) combineert gerenoveerde arbeiderswoningen en moderne lofts langs het kanaal en het Weststation met groenere woonwijken rond het Kasteel van Karreveld, Machtens en het Scheutbos. Daardoor komen zowel oudere atmosferische ketels als moderne condensatieketels naast elkaar voor.",
+    "heatingNotes": "In woningen en appartementsgebouwen in Molenbeek voeren wij het tweejaarlijkse Brusselse EPB-onderhoud uit, sporen we veelvoorkomende Bulex-storingen (F28, F29, F22, F75) op en adviseren we over vervanging naar condensatietechniek.",
+    "plumbingNotes": "Keldervocht nabij het kanaal, oudere afvoerleidingen en kalkafzetting in warmwaterwisselaars vragen een gerichte controle van lekken, drukregelaars en standleidingen.",
     "common_issues": [
       "Verouderde leidingen in arbeiderswoningen",
       "Vervanging van oude ketels",
@@ -344,6 +360,10 @@
       {
         "q": "Welke informatie geeft u het best door bij een storing in Molenbeek?",
         "a": "Vermeld de foutcode op het Bulex-scherm, het volledige model, uw postcode 1080 en of ook warm water uitvalt."
+      },
+      {
+        "q": "Levert u het verplichte Brusselse EPB-attest af voor Bulex-ketels in Molenbeek (1080)?",
+        "a": "Ja. Na een conform periodiek onderhoud ontvangt u het officiële reinigings- en verbrandingsattest dat in het Brussels Hoofdstedelijk Gewest om de twee jaar verplicht is voor gasketels."
       }
     ]
   },
@@ -355,9 +375,9 @@
       "Bareel van Sint-Gillis",
       "Hallepoort"
     ],
-    "overview": "Sint-Gillis (1060) staat bekend om zijn hoge art-nouveauherenhuizen en opgesplitste appartementsgebouwen tussen de Hallepoort, het Voorplein en Ma Campagne. Hoge plafonds en smalle technische kokers bepalen er het ontwerp.",
-    "heatingNotes": "Bij renovatie of vervanging in Sint-Gillis stemmen we de Bulex-ketel en eventuele micro-accumulatie (ThemaFast Condens) af op hoge radiatorcircuits en gelijktijdig sanitair gebruik.",
-    "plumbingNotes": "Gedeelde verticale afvoeren, oude leidingstukken en kalkaanslag in warmwaterwisselaars zijn typische aandachtspunten in 1060.",
+    "overview": "Sint-Gillis (1060) staat bekend om zijn hoge art-nouveauherenhuizen en opgesplitste appartementsgebouwen tussen de Hallepoort, het Sint-Gillisvoorplein, de Bareel en Ma Campagne. Hoge plafonds, smalle trappenhallen en gedeelde technische kokers vragen om een gerichte voorbereiding.",
+    "heatingNotes": "Dimensionering en het tweejaarlijkse Brusselse EPB-onderhoud van een Bulex-ketel (zoals ThemaFast Condens of Thema Condens) in Sint-Gillis houden rekening met hoge stijgleidingen, gedeelde rookgaskanalen en gelijktijdig warmwaterverbruik.",
+    "plumbingNotes": "Oude afvoerkolommen, verouderde koppelingen in technische schachten en snelle kalkaanslag in platenwisselaars door hard Brussels leidingwater worden gericht gecontroleerd om lekken tussen verdiepingen te voorkomen.",
     "common_issues": [
       "Lekken op oude leidingen in art-nouveauwoningen",
       "Problemen met stijgleidingen in appartementsgebouwen",
@@ -372,6 +392,10 @@
       {
         "q": "Kunt u ook in opgesplitste appartementsgebouwen in Sint-Gillis werken?",
         "a": "Ja, geef bij gemeenschappelijke schachten of stijgleidingen vooraf door wie toegang verleent."
+      },
+      {
+        "q": "Hoe regel ik een Bulex EPB-onderhoud in een opgesplitst appartement in Sint-Gillis (1060)?",
+        "a": "Vermeld uw verdieping, het volledige Bulex-model, of het gebouw een gemeenschappelijk rookgaskanaal heeft en de toegangsinformatie rond het Voorplein, de Bareel of Ma Campagne."
       }
     ]
   },

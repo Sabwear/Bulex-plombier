@@ -119,9 +119,9 @@
       "Place Jourdan",
       "Etterbeek Station"
     ],
-    "overview": "Etterbeek (1040) features dense 19th-century townhouses (maisons de maître) divided into multiple flats around La Chasse and Place Jourdan, alongside modern residences in the European Quarter. Subdivided properties often combine high hot-water demand with compact boiler locations.",
-    "heatingNotes": "Choosing between a compact Bulex ThemaFast Condens combi unit and a higher-storage configuration depends on simultaneous bathroom use across subdivided floors and chimney routing.",
-    "plumbingNotes": "Hard water around 1040 accelerates scale buildup inside plate heat exchangers and taps, while older townhouse risers require careful pressure-balancing checks.",
+    "overview": "Etterbeek (1040) blends 19th-century townhouses subdivided into flats around La Chasse, Place Jourdan and Parc du Cinquantenaire with modern residences in the European Quarter. Converted properties frequently combine simultaneous bathroom demand, tight utility alcoves and co-ownership access rules.",
+    "heatingNotes": "Selecting and maintaining a Bulex boiler (ThemaFast Condens or micro-accumulation models) in Etterbeek accounts for simultaneous hot-water outlets, shared building flues and mandatory two-yearly Brussels PEB combustion checks.",
+    "plumbingNotes": "Hard Brussels water across Etterbeek accelerates scale inside plate heat exchangers and thermostatic mixers, while older townhouse risers require regular pressure-reducer and isolation-valve inspections.",
     "issues": [
       "Leaks in apartment buildings",
       "Boiler replacement in townhouses",
@@ -136,6 +136,10 @@
       {
         "q": "Can you descale or diagnose hot-water flow drops in Etterbeek?",
         "a": "Yes. Share whether the flow drop affects all hot taps or a single outlet along with your Bulex appliance reference."
+      },
+      {
+        "q": "Is the tenant or landlord responsible for two-yearly Bulex servicing in Etterbeek (1040)?",
+        "a": "In Brussels, the occupant (typically the tenant) arranges the two-yearly PEB boiler service and sends a copy of the certificate to the landlord, while major repairs and boiler replacements remain the owner’s responsibility."
       }
     ]
   },
@@ -147,9 +151,9 @@
       "Walckiers Park",
       "Paduwa & Conscience Districts"
     ],
-    "overview": "Evere (1140) is characterized by 1960s–1980s terraced houses and mid-rise apartment residences across Paduwa, Conscience, and the NATO corridor. Many dwellings still operate first-generation condensing or older non-condensing boilers housed in compact kitchen or utility alcoves.",
-    "heatingNotes": "When servicing or replacing Bulex boilers in Evere’s 1970s apartment blocks, technicians verify flue-terminal clearance, concentric air intake, and radiator thermostatic valves that tend to stick after decades of service.",
-    "plumbingNotes": "Older multi-unit drain stacks and cast-iron branch lines in 1960s–1980s buildings frequently suffer from slow drainage and hidden weeping joints behind kitchen cabinetry.",
+    "overview": "Evere (1140) is characterized by 1960s–1980s terraced houses and mid-rise apartment residences across Paduwa, Conscience, Platon and the NATO corridor. Many dwellings house gas boilers inside compact kitchens or laundry alcoves connected to wall terminals or shared shafts.",
+    "heatingNotes": "During two-yearly Brussels PEB servicing or Bulex replacements in Evere’s 1970s apartment blocks, technicians verify concentric flue clearances, expansion vessels, circulation pumps and radiator thermostatic valves prone to sticking.",
+    "plumbingNotes": "Older multi-unit drain stacks and concealed kitchen branch lines in 1960s–1980s buildings benefit from preventive drain clearing, plate heat-exchanger descaling and checks on hidden shaft connections.",
     "issues": [
       "Ageing boilers in terraced homes",
       "Blocked drains in older buildings",
@@ -164,6 +168,10 @@
       {
         "q": "What should I mention when booking a boiler check in Evere?",
         "a": "Share your Bulex model, postcode 1140, whether heating or hot water is affected, and if radiators stay cold in specific rooms."
+      },
+      {
+        "q": "What details help when booking a Bulex repair in a 1970s Evere (1140) apartment?",
+        "a": "Share your exact Bulex model, any displayed fault code (F22, F28, F75…), floor number and which radiators stay cold around Paduwa, Conscience or the NATO corridor."
       }
     ]
   },
@@ -175,9 +183,9 @@
       "Forest Park",
       "Saint-Denis Abbey Quarter"
     ],
-    "overview": "Forest (1190) has dramatic elevation changes between the hilltop Art Deco townhouses of Altitude 100 and Duden Park and the lower-lying residential and industrial streets near Wiels and the abbey. Slope differences directly influence static water pressure and cellar drainage.",
-    "heatingNotes": "Tall Art Deco homes in upper Forest often suffer from uneven radiator heating across three or four levels and benefit from hydraulic balancing alongside modern Bulex condensing controls.",
-    "plumbingNotes": "Lower-lying basements near Forest’s valley floor are prone to drain backflow and dampness, while upper-hill properties require careful pressure-reducer and expansion-vessel calibration.",
+    "overview": "Forest (1190) has dramatic elevation changes between the hilltop Art Deco townhouses of Altitude 100 and Duden Park and the lower-lying residential streets near Saint-Denis Abbey and Wiels. Slope differences directly influence static water pressure, expansion-vessel sizing and cellar drainage.",
+    "heatingNotes": "Tall Art Deco homes in upper Forest spanning three or four floors often suffer from uneven radiator heating and benefit from hydraulic balancing, pump tuning and two-yearly Brussels PEB servicing on Bulex condensing boilers (Thema Condens, ThemaFast or IsoFast).",
+    "plumbingNotes": "Lower-lying basements near Wiels and the abbey face higher sewer backflow and damp risks during heavy rain, while upper-hill properties require careful pressure-reducer checks and gentle repairs on older Art Deco piping.",
     "issues": [
       "Leaks in older Art Deco pipework",
       "Boiler replacement in terraced homes",
@@ -192,6 +200,10 @@
       {
         "q": "Why do top-floor radiators stay cold in tall Forest townhouses?",
         "a": "Air pockets, low system pressure or unbalanced radiator lockshields are common on tall circuits. Share your Bulex model and affected floors when booking."
+      },
+      {
+        "q": "How should I prepare for a Brussels PEB Bulex boiler service in Forest (1190)?",
+        "a": "Keep your previous PEB certificate and full Bulex model number ready, ensure clear boiler or basement access and mention any parking restrictions near Altitude 100 or Duden Park."
       }
     ]
   },
@@ -235,9 +247,9 @@
       "Avenue Louise",
       "Châtelain & ULB Quarter"
     ],
-    "overview": "Ixelles (1050) pairs tall Art Nouveau townhouses around Châtelain and the Ixelles Ponds with high-density subdivided apartments near Flagey, Matonge, and ULB. Multiple independent boilers inside one converted townhouse frequently share technical shafts or narrow rear walls.",
-    "heatingNotes": "High-turnover rental flats and multi-storey townhouses in Ixelles rely on reliable Bulex combi boilers (ThemaFast Condens) with descaled plate heat exchangers and clear syndic access to shared flues.",
-    "plumbingNotes": "Ageing communal risers, multi-floor pressure drops during peak evening showers, and limescale buildup are the primary plumbing issues across 1050.",
+    "overview": "Ixelles (1050) pairs tall Art Nouveau townhouses around Châtelain and the Ixelles Ponds with high-density subdivided apartments near Flagey, Matonge, Avenue Louise and ULB. Multiple independent boilers inside one converted townhouse frequently share technical shafts, flues and ageing risers.",
+    "heatingNotes": "High-turnover rental flats and multi-storey townhouses in Ixelles rely on compact Bulex combi boilers (ThemaFast Condens or Thema Condens) backed by two-yearly Brussels PEB servicing, descaled plate heat exchangers and coordinated syndic flue access.",
+    "plumbingNotes": "Ageing communal risers, evening peak pressure drops on upper floors and rapid limescale buildup in mixers and hot-water exchangers are the primary plumbing challenges across 1050.",
     "issues": [
       "Leaks in communal risers",
       "Boiler replacement in apartments",
@@ -252,6 +264,10 @@
       {
         "q": "Can you work on communal risers or subdivided flats in Ixelles?",
         "a": "Yes. Mention your floor, whether plumbing or flues are shared, and who authorises technical access."
+      },
+      {
+        "q": "How should I prepare for a mandatory PEB Bulex service in a rented Ixelles (1050) flat?",
+        "a": "Keep your latest PEB certificate if available, share the complete Bulex model code and include entry or parking notes around Flagey, Châtelain, Louise or ULB."
       }
     ]
   },
@@ -327,9 +343,9 @@
       "Brussels Canal Basin",
       "Comte de Flandre"
     ],
-    "overview": "Molenbeek-Saint-Jean (1080) spans dense 19th-century workers’ houses in historic lower Molenbeek, newly converted canal-side lofts, and green residential zones near Scheutbos and Karreveld. Basement humidity and multi-family pipe loads require robust installations.",
-    "heatingNotes": "In renovated apartments and older terraced houses in Molenbeek, we service and install Bulex condensing boilers with clear combustion checks and safety-valve diagnostics.",
-    "plumbingNotes": "Damp cellars near the canal corridor and heavily used residential drain lines often benefit from backwater check-valve inspections and riser leak tracing.",
+    "overview": "Molenbeek-Saint-Jean (1080) spans renovated worker townhouses and modern lofts along the Brussels Canal and Gare de l’Ouest alongside greener residential streets around Château du Karreveld, Machtens and Scheutbos. Older atmospheric units and modern condensing boilers therefore sit side by side across the commune.",
+    "heatingNotes": "Across Molenbeek homes and apartment blocks, work covers mandatory two-yearly Brussels PEB Bulex servicing, targeted troubleshooting of recurring codes (F28, F29, F22, F75) and flue-compliant condensing boiler upgrades.",
+    "plumbingNotes": "Basement damp near the canal, older drainage runs and hard-water scale inside hot-water exchangers call for thorough leak diagnostics, pressure-reducer checks and stack clearing.",
     "issues": [
       "Ageing pipework",
       "Older boiler replacement",
@@ -344,6 +360,10 @@
       {
         "q": "What should I include when reporting a boiler lockout in Molenbeek?",
         "a": "Share the displayed Bulex fault code (e.g. F28 or F22), appliance model, floor and whether heating or hot water is still working."
+      },
+      {
+        "q": "Do you issue the official Brussels PEB gas boiler certificate in Molenbeek (1080)?",
+        "a": "Yes. After a compliant periodic inspection in a Molenbeek home or flat, the accredited technician provides the official cleaning and combustion certificate required every two years in Brussels."
       }
     ]
   },
@@ -355,9 +375,9 @@
       "Barrière de Saint-Gilles",
       "Porte de Hal"
     ],
-    "overview": "Saint-Gilles (1060) is famous for tall Art Nouveau townhouses and vibrant multi-unit conversions between Porte de Hal, the Parvis, and Ma Campagne. High ceilings, stacked bathrooms, and shared narrow shafts define most heating and plumbing layouts.",
-    "heatingNotes": "Converting or upgrading heating in Saint-Gilles townhouses requires matching Bulex boiler capacity and micro-accumulation (ThemaFast Condens) to tall radiator risers and multi-bathroom usage.",
-    "plumbingNotes": "Communal vertical drain stacks, legacy lead branches, and limescale in hard-water zones are frequent reasons for preventive descaling and riser repairs in 1060.",
+    "overview": "Saint-Gilles (1060) is known for tall Art Nouveau townhouses converted into multi-unit flats between Porte de Hal, the Parvis, Barrière and Ma Campagne. High ceilings, narrow stairwells and shared service shafts require careful pre-visit planning for heating and plumbing work.",
+    "heatingNotes": "Sizing and two-yearly Brussels PEB servicing for Bulex boilers (such as ThemaFast Condens or Thema Condens) in Saint-Gilles properties account for tall radiator risers, shared chimney flues and simultaneous hot-water demand.",
+    "plumbingNotes": "Ageing communal waste stacks, concealed duct fittings and fast limescale build-up inside plate heat exchangers caused by hard Brussels water are routinely checked to prevent inter-floor leaks and weak flow.",
     "issues": [
       "Leaks in older townhouse pipework",
       "Communal riser problems",
@@ -372,6 +392,10 @@
       {
         "q": "Can you assess communal riser or flue issues in Saint-Gilles?",
         "a": "Yes, provided the building manager or co-owners grant access to shared shafts and basement meters."
+      },
+      {
+        "q": "How do I book a Bulex PEB inspection in a subdivided Saint-Gilles (1060) apartment?",
+        "a": "Share your floor, exact Bulex model reference, whether your flue connects to a shared stack, and any access details around Parvis, Barrière or Ma Campagne."
       }
     ]
   },

@@ -40,10 +40,14 @@
     {
       "q": "Faut-il prévenir le syndic avant une intervention sur colonne à Saint-Gilles ?",
       "a": "Oui, si la fuite ou le conduit de fumées concerne une partie commune, l’accord et l’accès du syndic doivent être organisés."
+    },
+    {
+      "q": "Comment organiser un entretien PEB Bulex dans un appartement divisé à Saint-Gilles (1060) ?",
+      "a": "Précisez l’étage, le modèle exact de votre chaudière Bulex, la présence éventuelle d’un conduit collectif et les consignes d’accès autour du Parvis, de la Barrière ou de Ma Campagne."
     }
   ],
-  "last_updated": "2026-12-09T00:00:00Z",
-  "overview": "Saint-Gilles (1060) se caractérise par ses hautes maisons Art nouveau souvent divisées en appartements entre la Porte de Hal, le Parvis et Ma Campagne. Les hauts plafonds et gaines techniques étroites demandent une approche adaptée.",
-  "heatingNotes": "Le dimensionnement d’une chaudière Bulex (notamment ThemaFast Condens) dans les immeubles saint-gillois tient compte des colonnes hautes, des conduits partagés et des besoins sanitaires simultanés.",
-  "plumbingNotes": "Les colonnes descendantes anciennes, les raccords vétustes et le calcaire sont régulièrement contrôlés pour éviter les fuites entre étages et les pertes de débit."
+  "last_updated": "2026-12-25T00:00:00Z",
+  "overview": "Saint-Gilles (1060) se caractérise par ses hautes maisons de maître Art nouveau souvent divisées en appartements entre la Porte de Hal, le Parvis, la Barrière et Ma Campagne. Les hauts plafonds, cages d’escalier étroites et gaines techniques partagées demandent une préparation rigoureuse avant toute intervention chauffage ou sanitaire.",
+  "heatingNotes": "Le dimensionnement et l’entretien périodique PEB (tous les deux ans) d’une chaudière Bulex (notamment ThemaFast Condens ou Thema Condens) dans les immeubles saint-gillois tiennent compte des colonnes hautes, des conduits de fumées partagés et des besoins simultanés en eau chaude.",
+  "plumbingNotes": "Les colonnes descendantes anciennes, les raccords vétustes dissimulés en gaine et l’entartrage rapide des échangeurs à plaques lié à l’eau calcaire bruxelloise sont contrôlés pour éviter les infiltrations entre étages et les pertes de débit."
 }

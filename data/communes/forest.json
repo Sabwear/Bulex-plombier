@@ -39,10 +39,14 @@
     {
       "q": "Que faire si les radiateurs des étages supérieurs chauffent mal à Forest ?",
       "a": "Relevez la pression à froid sur votre chaudière Bulex et décrivez les étages concernés afin de préparer un contrôle complet du circuit."
+    },
+    {
+      "q": "Comment préparer un entretien PEB Bulex dans une maison Art déco à Forest (1190) ?",
+      "a": "Gardez la dernière attestation PEB, la référence complète de votre chaudière Bulex et l’accès dégagé autour de la chaufferie ou de la cave, en signalant tout stationnement réglementé près d’Altitude 100 ou du Parc Duden."
     }
   ],
-  "last_updated": "2026-12-09T00:00:00Z",
-  "overview": "Forest (1190) présente un fort dénivelé entre les maisons Art déco d’Altitude 100 et du Parc Duden et les quartiers plus bas vers l’abbaye et Wiels. Cette topographie influence directement la pression statique d’eau et l’évacuation en sous-sol.",
-  "heatingNotes": "Dans les maisons hautes de Forest, l’équilibrage hydraulique des radiateurs et le bon réglage du circulateur Bulex sont essentiels pour chauffer uniformément les derniers étages.",
-  "plumbingNotes": "Les caves des rues basses sont plus exposées aux refoulements d’égout et à l’humidité, tandis que les conduites Art déco anciennes demandent des réparations soignées."
+  "last_updated": "2026-12-25T00:00:00Z",
+  "overview": "Forest (1190) présente un fort dénivelé entre les maisons Art déco d’Altitude 100 et du Parc Duden et les quartiers plus bas vers l’abbaye de Forest, Saint-Denis et Wiels. Cette topographie marquée influence directement la pression statique du réseau d’eau, le comportement des vases d’expansion et l’évacuation en sous-sol.",
+  "heatingNotes": "Dans les maisons hautes de Forest réparties sur trois ou quatre niveaux, l’équilibrage hydraulique des radiateurs, la purge et le réglage du circulateur Bulex (Thema Condens, ThemaFast ou IsoFast) sont essentiels pour chauffer uniformément jusqu’aux combles tout en respectant le contrôle périodique PEB bruxellois tous les deux ans.",
+  "plumbingNotes": "Les caves des rues basses vers Wiels et l’abbaye sont plus exposées aux refoulements d’égout par forte pluie et à l’humidité, tandis que les conduites Art déco anciennes et les réducteurs de pression en haut de colline demandent un contrôle rigoureux."
 }

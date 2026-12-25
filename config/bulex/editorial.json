@@ -256,6 +256,10 @@
       {
         "title": "For owners, tenants and building managers",
         "text": "Tell us who can authorise the work and provide access. Tenants should coordinate with the owner where approval is required. In a shared building, describe whether the fault concerns one dwelling or communal equipment. This helps avoid a visit without access to the part of the installation that needs assessment."
+      },
+      {
+        "title": "Statutory certificates and urgent safety steps",
+        "text": "In Brussels (PEB/EPB) and Flanders, gas boilers require statutory servicing every two years by an accredited technician, with an official cleaning and combustion certificate issued on compliant completion (and every two to three years in Wallonia depending on output). If you ever smell natural gas or suspect flue fumes indoors, turn off no electrical switches, ventilate, leave the property and call the Belgian gas emergency line from outside before contacting a heating engineer."
       }
     ],
     "nl": [
@@ -270,6 +274,10 @@
       {
         "title": "Voor eigenaars, huurders en syndici",
         "text": "Vermeld wie toestemming voor de werken kan geven en toegang kan regelen. Huurders stemmen waar nodig af met de eigenaar. Beschrijf in een gedeeld gebouw of één woning of de gemeenschappelijke installatie getroffen is. Zo vermijden we een bezoek zonder toegang tot het te beoordelen onderdeel."
+      },
+      {
+        "title": "Wettelijke attesten en dringende veiligheidsregels",
+        "text": "In Brussel (EPB/PEB) en Vlaanderen is voor centrale gasketels een tweejaarlijks onderhoud door een erkend technicus verplicht, inclusief officieel reinigings- en verbrandingsattest bij goedgekeurde controle (in Wallonië om de twee tot drie jaar volgens het vermogen). Ruikt u aardgas of vermoedt u rookgassen binnenshuis, raak dan geen elektrische schakelaars aan, verlucht, verlaat het gebouw en bel buiten eerst de noodlijn voor gasreuk vóór u een technicus contacteert."
       }
     ],
     "fr": [
@@ -284,6 +292,10 @@
       {
         "title": "Propriétaires, locataires et syndics",
         "text": "Précisez qui autorise les travaux et donne accès aux équipements. En copropriété ou location, indiquez si le problème concerne un appareil privatif ou des colonnes communes afin d’éviter un déplacement sans accès aux vannes ou conduits."
+      },
+      {
+        "title": "Attestations légales et réflexes de sécurité",
+        "text": "À Bruxelles (PEB) et en Flandre, une chaudière gaz centrale doit faire l’objet d’un contrôle périodique tous les deux ans par un technicien agréé avec délivrance de l’attestation officielle de nettoyage et de combustion (tous les deux à trois ans en Wallonie selon la puissance). En cas d’odeur de gaz ou de suspicion de fumées, n’actionnez aucun interrupteur, aérez, quittez le bâtiment et appelez le numéro d’urgence gaz depuis l’extérieur avant toute prise de rendez-vous."
       }
     ]
   },
@@ -300,6 +312,10 @@
       {
         "title": "Before work is agreed",
         "text": "Clarify the proposed labour, materials, travel costs, VAT and any diagnostic charge with the team. Ask which work is included and how an unexpected finding will be handled. Your service conditions and any applicable consumer information are supplied when a quotation or contract is arranged; the enquiry form itself does not conclude a service contract."
+      },
+      {
+        "title": "Indicative Belgian VAT rules and Bulex fault preparation",
+        "text": "Routine boiler servicing, fault repairs and plumbing work in private Belgian homes over 10 years old generally qualify for 6% VAT under statutory rules, whereas newer dwellings, commercial premises and fossil-fuel boiler installations carry 21% VAT. For recurring Bulex display codes such as F22 (low water pressure), F28/F29 (ignition or flame loss) or F75 (pressure sensor/pump), note the cold gauge reading without opening the sealed casing and confirm any replacement part quote before work proceeds."
       }
     ],
     "nl": [
@@ -314,6 +330,10 @@
       {
         "title": "Voordat u werken overeenkomt",
         "text": "Verduidelijk met het team werkuren, materialen, verplaatsingskosten, btw en eventuele diagnosekosten. Vraag wat inbegrepen is en hoe een onverwachte vaststelling wordt behandeld. Dienstvoorwaarden en toepasselijke consumenteninformatie volgen bij de offerte of overeenkomst; het aanvraagformulier sluit zelf geen dienstenovereenkomst."
+      },
+      {
+        "title": "Indicatieve btw-regels en voorbereiding bij Bulex-foutcodes",
+        "text": "Periodiek ketelonderhoud, herstellingen en loodgieterswerk in Belgische privéwoningen ouder dan 10 jaar komen onder de wettelijke voorwaarden doorgaans in aanmerking voor 6% btw, terwijl jongere woningen, handelsruimten en de plaatsing van fossiele verwarmingsketels onder 21% btw vallen. Noteer bij terugkerende Bulex-foutcodes zoals F22 (lage druk), F28/F29 (ontsteking of vlamverlies) of F75 (druksensor of pomp) de koude manometerstand zonder de gesloten mantel te openen en bespreek wisselstukken steeds vooraf."
       }
     ],
     "fr": [
@@ -328,6 +348,10 @@
       {
         "title": "Avant de confirmer les travaux",
         "text": "Demandez le détail du tarif horaire, du déplacement, des pièces, de la TVA applicable (6 % pour logement privé de plus de 10 ans, sinon 21 %) et de la gestion d’éventuels imprévus. Le formulaire de demande ne vaut pas conclusion d’un contrat de service."
+      },
+      {
+        "title": "TVA en Belgique et préparation en cas de code erreur Bulex",
+        "text": "L’entretien périodique, le dépannage et les réparations courantes dans un logement privé belge de plus de 10 ans relèvent généralement de la TVA à 6 % sous conditions légales, contre 21 % pour les logements plus récents, les locaux professionnels et la pose de chaudières à combustibles fossiles. En cas de code Bulex récurrent tel que F22 (pression basse), F28/F29 (allumage ou perte de flamme) ou F75 (capteur de pression ou pompe), relevez la pression à froid sans ouvrir le capot et validez tout devis de pièce avant remplacement."
       }
     ]
   },

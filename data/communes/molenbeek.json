@@ -40,10 +40,14 @@
     {
       "q": "Que préparer avant la venue d’un technicien Bulex à Molenbeek ?",
       "a": "Notez le modèle exact de votre chaudière, le code erreur affiché et les contraintes d’accès ou d’étage."
+    },
+    {
+      "q": "Délivrez-vous l’attestation PEB obligatoire pour les chaudières gaz à Molenbeek (1080) ?",
+      "a": "Oui, lors d’un entretien périodique conforme dans une maison ou un appartement de Molenbeek, le technicien agréé remet l’attestation officielle de nettoyage et de combustion exigée tous les deux ans à Bruxelles."
     }
   ],
-  "last_updated": "2026-12-09T00:00:00Z",
-  "overview": "Molenbeek-Saint-Jean (1080) regroupe des maisons ouvrières rénovées et des lofts récents côté canal, ainsi que des quartiers résidentiels plus verts autour du Château du Karreveld et du Scheutbos.",
-  "heatingNotes": "Dans les immeubles et maisons de Molenbeek, nos interventions couvrent l’entretien périodique Bulex, la recherche de pannes (F28, F22, F75) et le remplacement vers la condensation.",
-  "plumbingNotes": "L’humidité en sous-sol près du canal et les conduites anciennes exigent un diagnostic précis des fuites, des réducteurs de pression et des évacuations."
+  "last_updated": "2026-12-25T00:00:00Z",
+  "overview": "Molenbeek-Saint-Jean (1080) regroupe des maisons ouvrières rénovées et des lofts récents côté canal et Gare de l’Ouest, ainsi que des quartiers résidentiels plus verts autour du Château du Karreveld, de Machtens et du Scheutbos. Cette diversité d’immeubles explique la coexistence de chaudières atmosphériques anciennes et de systèmes à condensation modernes.",
+  "heatingNotes": "Dans les immeubles et maisons de Molenbeek, nos interventions couvrent le contrôle périodique PEB Bulex tous les deux ans, la recherche de pannes fréquentes (F28, F29, F22, F75) et le remplacement vers des chaudières Bulex à condensation adaptées au conduit existant.",
+  "plumbingNotes": "L’humidité en sous-sol près du canal, les conduites d’évacuation anciennes et les dépôts calcaires dans les échangeurs sanitaires exigent un diagnostic précis des fuites, des réducteurs de pression et des colonnes d’évacuation."
 }

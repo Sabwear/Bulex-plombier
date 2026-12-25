@@ -36,12 +36,16 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
     const refreshedPostIds20261219 = new Set(['f29', 'replacement', 'radiators', 'controls']);
     const refreshedPostIds20261223 = new Set(['noise']);
-    const refreshedHubKeys20261219 = new Set<PageKey>(['home', 'services', 'solutions', 'areas', 'blog', 'contact', 'booking']);
+    const refreshedHubKeys20261219 = new Set<PageKey>(['home', 'services', 'solutions', 'areas', 'blog']);
     const refreshedPageKeys20261223 = new Set<PageKey>(['about', 'credentials', 'faq', 'reviews']);
+    const refreshedPageKeys20261225 = new Set<PageKey>(['contact', 'booking']);
     const refreshedAreas20261223 = new Set(['koekelberg', 'ganshoren', 'jette', 'schaerbeek']);
+    const refreshedAreas20261225 = new Set(['forest', 'saint-gilles', 'molenbeek', 'etterbeek', 'evere', 'ixelles']);
     const articles = getAdvice(locale);
     return [...new Set(paths)].map((path) => {
       const article = articles.find((a) => href(locale, 'blog', a.slug) === path);
+      const isRefreshed20261225 = [...refreshedPageKeys20261225].some((k) => href(locale, k) === path)
+        || [...refreshedAreas20261225].some((slug) => href(locale, 'areas', slug) === path);
       const isRefreshed20261223 = (article?.blogPost && refreshedPostIds20261223.has(article.blogPost.id))
         || [...refreshedPageKeys20261223].some((k) => href(locale, k) === path)
         || [...refreshedAreas20261223].some((slug) => href(locale, 'areas', slug) === path);
@@ -57,11 +61,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
             'x-default': bulexOrigin + alternatePath(path, 'nl'),
           },
         },
-        lastModified: isRefreshed20261223
-          ? '2026-12-23'
-          : isRefreshed20261219
-            ? '2026-12-19'
-            : (article?.blogPost?.publishAt || '2026-12-18'),
+        lastModified: isRefreshed20261225
+          ? '2026-12-25'
+          : isRefreshed20261223
+            ? '2026-12-23'
+            : isRefreshed20261219
+              ? '2026-12-19'
+              : (article?.blogPost?.publishAt || '2026-12-18'),
       };
     });
   });

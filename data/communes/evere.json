@@ -39,10 +39,14 @@
     {
       "q": "Remplacez-vous les anciennes chaudières dans les maisons et appartements d’Evere ?",
       "a": "Oui, nous proposons des modèles Bulex à condensation adaptés à votre conduit existant et au nombre de points d’eau."
+    },
+    {
+      "q": "Quels détails partager pour un dépannage Bulex dans un immeuble des années 70 à Evere (1140) ?",
+      "a": "Indiquez la référence exacte de votre chaudière Bulex, le code affiché (F22, F28, F75…), l’étage et si les radiateurs restent froids dans certaines pièces autour de Paduwa, Conscience ou du secteur OTAN."
     }
   ],
-  "last_updated": "2026-12-09T00:00:00Z",
-  "overview": "Evere (1140) se distingue par ses maisons mitoyennes et immeubles résidentiels des années 60 à 80 dans les quartiers Paduwa, Conscience et aux abords de l’OTAN. Les chaudières y sont souvent intégrées en cuisine ou en buanderie étroite.",
-  "heatingNotes": "Lors d’un entretien ou d’un remplacement Bulex à Evere, nous contrôlons particulièrement le conduit concentrique, le circulateur et les vannes thermostatiques de radiateurs parfois grippées sur les réseaux des années 70.",
-  "plumbingNotes": "Les colonnes d’évacuation anciennes des immeubles d’Evere nécessitent régulièrement un débouchage préventif et une vérification des raccords sous évier ou en gaine."
+  "last_updated": "2026-12-25T00:00:00Z",
+  "overview": "Evere (1140) se distingue par ses maisons mitoyennes et immeubles résidentiels des années 60 à 80 dans les quartiers Paduwa, Conscience, Platon et aux abords de l’OTAN. Les chaudières gaz y sont fréquemment installées en cuisine ou dans une buanderie compacte avec évacuation murale ou en gaine.",
+  "heatingNotes": "Lors d’un entretien périodique PEB (tous les deux ans à Bruxelles) ou d’un remplacement Bulex à Evere, nous contrôlons le conduit concentrique, le vase d’expansion, le circulateur et les vannes thermostatiques de radiateurs souvent grippées sur les réseaux des années 70.",
+  "plumbingNotes": "Les colonnes d’évacuation anciennes et tuyauteries encastrées des immeubles d’Evere nécessitent régulièrement un débouchage préventif, le détartrage des échangeurs sanitaires et une vérification des raccords sous évier ou en gaine technique."
 }
